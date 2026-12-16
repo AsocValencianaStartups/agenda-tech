@@ -102,6 +102,20 @@ LOCATION:Hackerspace Valencia\, Valencia
 URL:https://www.meetup.com/hackerspace-valencia/events/317726388/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Co-working Session for Entrepreneurs
+DTSTART;TZID="UTC+01:00":20261223T094500
+DTEND;TZID="UTC+01:00":20261223T114500
+UID:7dd2669be846@startupvalencia.org
+DESCRIPTION:Welcome back to the most dynamic co-working session in Valenci
+ a for entrepreneurs! (OBS: This event is not for people trying to figure o
+ ut what they want to do or want to become an entrepreneur) Working from ho
+ me every day can get monotonous and isolating. That’s why we’ve create
+ d a weekly…\n\nhttps://www.meetup.com/valencia-entrepreneurs/events/3176
+ 59970/
+LOCATION:Edom Coworking\, Valencia
+URL:https://www.meetup.com/valencia-entrepreneurs/events/317659970/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Valencia Founders Brunch
 DTSTART;TZID="UTC+01:00":20261226T110000
 DTEND;TZID="UTC+01:00":20261226T130000

@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-16T15:59:51.718131+01:00",
- "total": 36,
+ "generado": "2026-12-16T16:02:53.663363+01:00",
+ "total": 37,
  "eventos": [
   {
    "id": "a99f5f508f8e",
@@ -303,6 +303,44 @@
    "en": {
     "titulo": "Open-house Tuesdays",
     "descripcion": "Every other Tuesday, Hackerspace Valencia holds an open day where members meet to work on different projects. Non-members are also welcome to come and see the space, the association and what we're working on. Opening hours are…"
+   }
+  },
+  {
+   "id": "7dd2669be846",
+   "titulo": "Co-working Session for Entrepreneurs",
+   "inicio": "2026-12-23T09:45:00+01:00",
+   "fin": null,
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/valencia-entrepreneurs/events/317659970/",
+   "descripcion": "Welcome back to the most dynamic co-working session in Valencia for entrepreneurs! (OBS: This event is not for people trying to figure out what they want to do or want to become an entrepreneur) Working from home every day can get monotonous and isolating. That’s why we’ve created a weekly…",
+   "organizador": "Valencia Entrepreneurs",
+   "lugar": "Edom Coworking",
+   "direccion": "Pça. del Xúquer, 4, Algirós, 46021 València, Valencia",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Congreso o feria"
+   ],
+   "imagen": "https://secure.meetupstatic.com/photos/event/a/7/c/9/highres_535962953.jpeg",
+   "fuentes": [
+    "Meetup – Negocios Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Sesión de trabajo conjunta para los empresarios",
+    "descripcion": "¡Bienvenido a la sesión de trabajo más dinámica de Valencia para empresarios! (OBS: Este evento no es para las personas que tratan de averiguar qué quieren hacer o quieren convertirse en un empresario) Trabajar desde casa todos los días puede ser monótono y aislante. Por eso hemos creado un semanario…"
+   },
+   "en": {
+    "titulo": "Co-working Session for Entrepreneurs",
+    "descripcion": "Welcome back to the most dynamic co-working session in Valencia for entrepreneurs! (OBS: This event is not for people trying to figure out what they want to do or want to become an entrepreneur) Working from home every day can get monotonous and isolating. That’s why we’ve created a weekly…"
    }
   },
   {
