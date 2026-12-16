@@ -43,7 +43,7 @@ def traducir(eventos: list[dict], cache: dict) -> None:
                     if d.get("k") and d.get("es") and d.get("en"):
                         cache[d["k"]] = {"es": d["es"], "en": d["en"]}
             except Exception as ex:  # noqa: BLE001
-                print(f"  ⚠ Traducción no disponible en este lote: {ex}")
+                print(f"  ⚠ Traducción no disponible en este lote: {ex} | respuesta: {texto[:300]!r}" if "texto" in locals() else f"  ⚠ Traducción no disponible en este lote: {ex}")
     elif pendientes:
         print(f"  ℹ {len(pendientes)} eventos sin traducir (IA no disponible): se muestran en su idioma original")
 

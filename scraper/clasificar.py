@@ -228,4 +228,4 @@ def clasificar_con_ia(pendientes: list[dict], cache: dict) -> None:
                     "temas": [t for t in d.get("temas", []) if t in temas_validos],
                 }
         except Exception as e:  # noqa: BLE001
-            print(f"  ⚠ Clasificación con IA no disponible en este lote: {e}")
+            print(f"  ⚠ Clasificación con IA no disponible en este lote: {e} | respuesta: {texto[:300]!r}" if "texto" in locals() else f"  ⚠ Clasificación con IA no disponible en este lote: {e}")
