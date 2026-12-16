@@ -51,9 +51,14 @@ jobs:
         run: |
           git config user.name "agenda-bot"
           git config user.email "agenda-bot@users.noreply.github.com"
+          # Guardar sobre la última versión del repositorio (por si ha cambiado mientras se ejecutaba)
+          cp -r data /tmp/data_nueva
+          git fetch -q origin main
+          git checkout -q -B main origin/main
+          cp -r /tmp/data_nueva/. data/
           git add data/
           git diff --cached --quiet || git commit -m "Agenda actualizada $(date +'%Y-%m-%d')"
-          git push
+          git push origin main
 
       - name: Preparar la web
         run: |
