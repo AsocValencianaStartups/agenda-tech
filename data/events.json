@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T12:50:15.530146+01:00",
+ "generado": "2026-12-16T12:52:25.775197+01:00",
  "total": 38,
  "eventos": [
   {
@@ -31,7 +31,15 @@
    "fuentes": [
     "Calendario de Startup Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "EDOS 2026: València acoge la cumbre europea de operadores de drones y nuevas tecnologías",
+    "descripcion": "Los próximos 16 y 17 de diciembre de 2026, Feria Valencia acogerá el European Drone Operator Summit (EDOS 2026), un encuentro internacional que reunirá a operadores profesionales de drones, empresas tecnológicas, fabricantes, administraciones públicas, inversores y especialistas del sector para…"
+   },
+   "en": {
+    "titulo": "EDOS 2026: València hosts the European summit of drone operators and new technologies",
+    "descripcion": "On 16 and 17 December 2026, Feria Valencia will host the European Drone Operator Summit (EDOS 2026), an international event bringing together professional drone operators, tech companies, manufacturers, public administrations, investors and industry specialists to…"
+   }
   },
   {
    "id": "98145f01eb5c",
@@ -59,7 +67,15 @@
    "fuentes": [
     "Luma – Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Whales AI en Criscolor",
+    "descripcion": ""
+   },
+   "en": {
+    "titulo": "Whales AI at Criscolor",
+    "descripcion": ""
+   }
   },
   {
    "id": "1c01ca7533ba",
@@ -90,7 +106,15 @@
    "fuentes": [
     "Calendario de Startup Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Horizonte Tech 2026",
+    "descripcion": "Veremos usos de tecnología (que desconocíamos) aplicados a las startups. Desde cómo se usa la IA en el fútbol con Alejandro Sánchez para gestionar talento, a como la tokenización de activos abre nuevas vías de financiación con Cristina Carrascosa. También entrevistamos a David Villalón, CEO de…"
+   },
+   "en": {
+    "titulo": "Horizonte Tech 2026",
+    "descripcion": "We'll look at uses of technology (we didn't know about) applied to startups. From how AI is used in football to manage talent, with Alejandro Sánchez, to how asset tokenisation opens new funding routes, with Cristina Carrascosa. We'll also interview David Villalón, CEO of…"
+   }
   },
   {
    "id": "a99f5f508f8e",
@@ -121,7 +145,15 @@
    "fuentes": [
     "Calendario de Startup Valencia"
    ],
-   "serie": "ed183f3aec"
+   "serie": "ed183f3aec",
+   "es": {
+    "titulo": "Foro de Inversión de Angels",
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…"
+   },
+   "en": {
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and needs. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short…"
+   }
   },
   {
    "id": "7728422b6d27",
@@ -151,7 +183,15 @@
    "fuentes": [
     "Meetup – Negocios Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Networking de emprendedores en una azotea",
+    "descripcion": "¡Hola, emprendedores de Valencia! Esta semana organizamos un evento de networking en el increíble Palau Alameda. Para quienes no hayáis estado, tiene una gran (y enorme) terraza en la azotea con vistas al parque. Ven a tomar algo y a pasar el rato con otros emprendedores y empresarios…"
+   },
+   "en": {
+    "titulo": "Entrepreneur Rooftop Bar Networking",
+    "descripcion": "Hello fellow Valencia Entrepreneurs! We will be hosting a networking event this week at the amazing Palau Alameda. For those of you who have not been there, it has a great (and huge) rooftop bar with a view of the park. Come for drinks and to hang out with other entrepreneurs and business owners…"
+   }
   },
   {
    "id": "641495579c80",
@@ -179,7 +219,15 @@
    "fuentes": [
     "Luma – Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Automatiza tu presencia digital",
+    "descripcion": ""
+   },
+   "en": {
+    "titulo": "Automate your digital presence",
+    "descripcion": ""
+   }
   },
   {
    "id": "e64e3e7190ec",
@@ -208,7 +256,15 @@
    "fuentes": [
     "Meetup – Negocios Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Invertir en acciones de IA: ¿demasiado tarde o es el momento?",
+    "descripcion": "«No tocan una campana en la cima», dice un viejo refrán de Wall Street. La inteligencia artificial ha sido el gran motor de la bolsa en los últimos 4 años. Y, sin embargo, las mayores acciones de IA se han tambaleado en los últimos meses. Entre las salidas a bolsa de Anthropic y SpaceX, la saga de Jensen Huang en…"
+   },
+   "en": {
+    "titulo": "Investing in AI Stocks: Too Late, or Is Now The Time?",
+    "descripcion": "\"They Don't Ring A Bell At The Top\" - Old Wall Street saying. Artificial Intelligence has been the driving theme for stock market returns for the last 4 years. And yet, the biggest AI stocks have been wobbling the last few months. Between the Anthropic and SpaceX's IPOs, the Jensen Huang saga at…"
+   }
   },
   {
    "id": "aa6f99eada4c",
@@ -240,7 +296,15 @@
     "Awakatech",
     "Meetup – Tecnología Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Awakatech #31 | Lo que guardan los sistemas y las palabras",
+    "descripcion": "¡Cerramos 2026 por todo lo alto con la última edición de Awakatech del año! Y antes de las vacaciones, toca quedarse con lo que realmente merece la pena \"guardar\". El próximo jueves 17 de diciembre cerramos temporada con \"Lo que guardan los sistemas y las palabras\". Dos charlas que parten de…"
+   },
+   "en": {
+    "titulo": "Awakatech #31 | What systems and words keep",
+    "descripcion": "We're closing 2026 in style with the last Awakatech of the year! And before the holidays, it's time to hold on to what's really worth \"keeping\". Next Thursday, 17 December, we end the season with \"What systems and words keep\". Two talks that start from…"
+   }
   },
   {
    "id": "27550374865a",
@@ -268,7 +332,15 @@
    "fuentes": [
     "Luma – Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Founders Running Club :: Valencia",
+    "descripcion": ""
+   },
+   "en": {
+    "titulo": "Founders Running Club :: Valencia",
+    "descripcion": ""
+   }
   },
   {
    "id": "844115c17f73",
@@ -300,7 +372,15 @@
     "Eventbrite – Ciencia y tecnología Castellón",
     "Eventbrite – Ciencia y tecnología Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Charlas de inteligencia artificial de los martes para nómadas digitales y expats",
+    "descripcion": "Relájate con otros nómadas digitales y expats mientras exploráis las últimas tendencias e ideas en IA."
+   },
+   "en": {
+    "titulo": "Tuesday Artificial Intelligence Talks for Digital Nomads & Expats",
+    "descripcion": "Chill with fellow digital nomads and expats while diving into the latest AI trends and ideas."
+   }
   },
   {
    "id": "98a59b3a5a9a",
@@ -329,7 +409,15 @@
     "Hackerspace Valencia",
     "Meetup – Tecnología Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Martes de puertas abiertas",
+    "descripcion": "Los martes cada 2 semanas, el Hackerspace Valencia celebra su jornada de puertas abiertas donde l@s soci@s se reúnen para trabajar en diferentes proyectos. Además, tod@s l@s no soci@s son bienvenid@s para conocer el espacio, la Asociación y en lo que estamos trabajando. El horario de apertura es…"
+   },
+   "en": {
+    "titulo": "Open-house Tuesdays",
+    "descripcion": "Every other Tuesday, Hackerspace Valencia holds an open day where members meet to work on different projects. Non-members are also welcome to come and see the space, the association and what we're working on. Opening hours are…"
+   }
   },
   {
    "id": "8ab0f03e86c0",
@@ -359,7 +447,15 @@
    "fuentes": [
     "Meetup – Negocios Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Brunch de fundadores de Valencia",
+    "descripcion": "El Valencia Founders Brunch es un brunch mensual e íntimo para fundadores que están construyendo y haciendo crecer un negocio. (Nota: este evento no es para quienes están pensando qué hacer o quieren llegar a emprender, sino para fundadores en activo.) No es una sesión de coworking, un…"
+   },
+   "en": {
+    "titulo": "Valencia Founders Brunch",
+    "descripcion": "Valencia Founders Brunch is an intimate monthly brunch for founders who are actively building and growing a business. (Note: this event is not for people trying to figure out what they want to do or want to become an entrepreneur - it's for current founders.) This is not a co-working session, a…"
+   }
   },
   {
    "id": "aa1f69f1a598",
@@ -390,7 +486,15 @@
    "fuentes": [
     "Meetup – Negocios Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Brunch de coworking para fundadores",
+    "descripcion": "¡Bienvenidos a la sesión de coworking más sabrosa de Valencia para fundadores! (Nota: este evento no es para quienes están pensando qué hacer o quieren llegar a emprender.) Trabajar desde casa todos los días puede volverse monótono y solitario. Por eso hemos creado otra sesión de coworking…"
+   },
+   "en": {
+    "titulo": "Co-working Brunch for Founders",
+    "descripcion": "Welcome to the tastiest co-working session in Valencia for founders! (Note: this event is not for people trying to figure out what they want to do or want to become an entrepreneur.) Working from home every day can get monotonous and isolating. That's why we've created another co-working session…"
+   }
   },
   {
    "id": "41c58994f7ab",
@@ -421,7 +525,15 @@
    "fuentes": [
     "Alicante Tech Vibes"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Networking en Alicante – 16 de enero de 2027 🎉",
+    "descripcion": "ALICANTE NETWORKING — 16 de enero de 2027 🎉 ¡Únete a la próxima edición de Alicante Tech Vibes! 🌊 Volvemos después de las vacaciones. Sin charlas, sin demos, sin agenda. Solo la comunidad tech de Alicante reunida…"
+   },
+   "en": {
+    "titulo": "Alicante Networking – 16 January 2027 🎉",
+    "descripcion": "ALICANTE NETWORKING — 16 January 2027 🎉 Join the next edition of Alicante Tech Vibes! 🌊 After the holidays, we're back. No talks, no demos, no agenda. Just the Alicante tech community coming together…"
+   }
   },
   {
    "id": "2aa6e8e46e43",
@@ -452,7 +564,15 @@
    "fuentes": [
     "Calendario de Startup Valencia"
    ],
-   "serie": "ed183f3aec"
+   "serie": "ed183f3aec",
+   "es": {
+    "titulo": "Foro de Inversión de Angels",
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…"
+   },
+   "en": {
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and needs. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short…"
+   }
   },
   {
    "id": "6fa1c2079f5f",
@@ -481,7 +601,15 @@
    "fuentes": [
     "Eventbrite – Ciencia y tecnología Alicante"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "SDLC nativo de IA: ¡de las señales a producción!",
+    "descripcion": "Ven a descubrir cómo llevar tus proyectos de IA desde la idea hasta la producción sin complicaciones."
+   },
+   "en": {
+    "titulo": "AI-Native SDLC: from signals to production!",
+    "descripcion": "Come and find out how to take your AI projects from idea to production without the hassle."
+   }
   },
   {
    "id": "b34e3aab1cbd",
@@ -511,7 +639,15 @@
    "fuentes": [
     "dev.events – Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "GenAI Workshop Fest",
+    "descripcion": "Masterclass tech en Valencia"
+   },
+   "en": {
+    "titulo": "GenAI Workshop Fest",
+    "descripcion": "Tech masterclass in Valencia, Spain"
+   }
   },
   {
    "id": "2bacae9491e9",
@@ -542,7 +678,15 @@
    "fuentes": [
     "Calendario de Startup Valencia"
    ],
-   "serie": "ed183f3aec"
+   "serie": "ed183f3aec",
+   "es": {
+    "titulo": "Foro de Inversión de Angels",
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…"
+   },
+   "en": {
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and needs. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short…"
+   }
   },
   {
    "id": "bf3ae8091be9",
@@ -573,7 +717,15 @@
    "fuentes": [
     "dev.events – Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Power Platform Bootcamp - Valencia 2027",
+    "descripcion": "Congreso tech en Valencia"
+   },
+   "en": {
+    "titulo": "Power Platform Bootcamp - Valencia 2027",
+    "descripcion": "Tech conference in Valencia, Spain"
+   }
   },
   {
    "id": "4525fe136f98",
@@ -605,7 +757,15 @@
     "Eventbrite – Ciencia y tecnología Castellón",
     "Eventbrite – Ciencia y tecnología Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Global Power Platform Bootcamp & Global AI Bootcamp - Castellón 2027",
+    "descripcion": "Vente al Global Power Platform Bootcamp & Global AI Bootcamp 2027 en Castellón. Con mucha diversión y más conocimiento."
+   },
+   "en": {
+    "titulo": "Global Power Platform Bootcamp & Global AI Bootcamp - Castellón 2027",
+    "descripcion": "Come to the Global Power Platform Bootcamp & Global AI Bootcamp 2027 in Castellón. Lots of fun and even more learning."
+   }
   },
   {
    "id": "28171b252655",
@@ -637,7 +797,15 @@
     "Alicante Tech Vibes",
     "Luma – Alicante"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Grok Build Hackathon Alicante",
+    "descripcion": "⚠️ IMPORTANTE: INSCRIPCIÓN SOLO EN LUMA ⚠️ Confirmar asistencia aquí en Meetup no basta. La inscripción se hace solo en Luma. 👉 Escribe al administrador para conseguir el enlace de Luma. Tu plaza solo queda confirmada cuando te inscribes en Luma. 🛠️ Grok Build Hackathon Alicante: builders, devs y makers de Alicante, venid a construir con Grok Build…"
+   },
+   "en": {
+    "titulo": "Grok Build Hackathon Alicante",
+    "descripcion": "⚠️ IMPORTANT: LUMA REGISTRATION ONLY ⚠️ RSVP here on Meetup is not enough. Registration happens on Luma only. 👉 DM the admin for the Luma link. Your spot is only confirmed once you register on Luma. 🛠️ Grok Build Hackathon Alicante: builders, devs and makers in Alicante, come build with Grok Build…"
+   }
   },
   {
    "id": "a80202fc75a5",
@@ -668,7 +836,15 @@
    "fuentes": [
     "dev.events – Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Global AI Bootcamp 2027 Valencia",
+    "descripcion": "Congreso tech en Valencia"
+   },
+   "en": {
+    "titulo": "Global AI Bootcamp 2027 Valencia",
+    "descripcion": "Tech conference in Valencia, Spain"
+   }
   },
   {
    "id": "d48909b23363",
@@ -698,7 +874,15 @@
    "fuentes": [
     "dev.events – Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "INTED",
+    "descripcion": "Congreso tech en Valencia y online"
+   },
+   "en": {
+    "titulo": "INTED",
+    "descripcion": "Tech conference in Valencia, Spain and online"
+   }
   },
   {
    "id": "1014b57b6871",
@@ -729,7 +913,15 @@
    "fuentes": [
     "Calendario de Startup Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Horizonte Tech, Innovation Day",
+    "descripcion": "Un encuentro dedicado a la innovación que tiene como objetivo mostrar cómo el conocimiento y la tecnología se convierten en soluciones que mejoran la competitividad de las empresas y generan valor para la sociedad. Para ello, reuniremos a empresas, startups, universidades, centros tecnológicos y…"
+   },
+   "en": {
+    "titulo": "Horizonte Tech, Innovation Day",
+    "descripcion": "An event dedicated to innovation that aims to show how knowledge and technology become solutions that make companies more competitive and create value for society. To do this, we'll bring together companies, startups, universities, technology centres and…"
+   }
   },
   {
    "id": "357666ce2a16",
@@ -760,7 +952,15 @@
    "fuentes": [
     "Calendario de Startup Valencia"
    ],
-   "serie": "ed183f3aec"
+   "serie": "ed183f3aec",
+   "es": {
+    "titulo": "Foro de Inversión de Angels",
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…"
+   },
+   "en": {
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and needs. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short…"
+   }
   },
   {
    "id": "da1a81da0e56",
@@ -790,7 +990,15 @@
    "fuentes": [
     "dev.events – Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "GenAI Summit EU",
+    "descripcion": "Congreso tech en Valencia"
+   },
+   "en": {
+    "titulo": "GenAI Summit EU",
+    "descripcion": "Tech conference in Valencia, Spain"
+   }
   },
   {
    "id": "4c4d3ad2d889",
@@ -821,7 +1029,15 @@
    "fuentes": [
     "Calendario de Startup Valencia"
    ],
-   "serie": "ed183f3aec"
+   "serie": "ed183f3aec",
+   "es": {
+    "titulo": "Foro de Inversión de Angels",
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…"
+   },
+   "en": {
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and needs. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short…"
+   }
   },
   {
    "id": "d0db2d57cf9f",
@@ -851,7 +1067,15 @@
    "fuentes": [
     "dev.events – Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Spring I/O 2027",
+    "descripcion": "Congreso tech en Valencia"
+   },
+   "en": {
+    "titulo": "Spring I/O 2027",
+    "descripcion": "Tech conference in Valencia, Spain"
+   }
   },
   {
    "id": "b3e22ad85bbd",
@@ -882,7 +1106,15 @@
    "fuentes": [
     "Calendario de Startup Valencia"
    ],
-   "serie": "ed183f3aec"
+   "serie": "ed183f3aec",
+   "es": {
+    "titulo": "Foro de Inversión de Angels",
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…"
+   },
+   "en": {
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and needs. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short…"
+   }
   },
   {
    "id": "45a2fea49d3e",
@@ -912,7 +1144,15 @@
    "fuentes": [
     "dev.events – Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "The Principal Dev – Masterclass para tech leads",
+    "descripcion": "Masterclass tech online"
+   },
+   "en": {
+    "titulo": "The Principal Dev – Masterclass for Tech Leads",
+    "descripcion": "Tech masterclass online"
+   }
   },
   {
    "id": "dd8a2d81fd10",
@@ -942,7 +1182,15 @@
    "fuentes": [
     "dev.events – Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "Drupal Developer Days Valencia 2027",
+    "descripcion": "Congreso tech en Valencia"
+   },
+   "en": {
+    "titulo": "Drupal Developer Days Valencia 2027",
+    "descripcion": "Tech conference in Valencia, Spain"
+   }
   },
   {
    "id": "d4a194a0293c",
@@ -973,7 +1221,15 @@
    "fuentes": [
     "Calendario de Startup Valencia"
    ],
-   "serie": "ed183f3aec"
+   "serie": "ed183f3aec",
+   "es": {
+    "titulo": "Foro de Inversión de Angels",
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…"
+   },
+   "en": {
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and needs. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short…"
+   }
   },
   {
    "id": "197c12889021",
@@ -1001,7 +1257,15 @@
    "fuentes": [
     "Calendario de Startup Valencia"
    ],
-   "serie": null
+   "serie": null,
+   "es": {
+    "titulo": "10º aniversario de Startup Valencia",
+    "descripcion": ""
+   },
+   "en": {
+    "titulo": "Startup Valencia 10th Anniversary",
+    "descripcion": ""
+   }
   },
   {
    "id": "400998b43fdb",
@@ -1032,7 +1296,15 @@
    "fuentes": [
     "Calendario de Startup Valencia"
    ],
-   "serie": "ed183f3aec"
+   "serie": "ed183f3aec",
+   "es": {
+    "titulo": "Foro de Inversión de Angels",
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…"
+   },
+   "en": {
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and needs. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short…"
+   }
   },
   {
    "id": "c2369bc7ce92",
@@ -1063,7 +1335,15 @@
    "fuentes": [
     "Calendario de Startup Valencia"
    ],
-   "serie": "ed183f3aec"
+   "serie": "ed183f3aec",
+   "es": {
+    "titulo": "Foro de Inversión de Angels",
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…"
+   },
+   "en": {
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and needs. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short…"
+   }
   },
   {
    "id": "f3382f0578a0",
@@ -1094,7 +1374,15 @@
    "fuentes": [
     "Calendario de Startup Valencia"
    ],
-   "serie": "ed183f3aec"
+   "serie": "ed183f3aec",
+   "es": {
+    "titulo": "Foro de Inversión de Angels",
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…"
+   },
+   "en": {
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and needs. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short…"
+   }
   },
   {
    "id": "d31e489b6904",
@@ -1125,7 +1413,15 @@
    "fuentes": [
     "Calendario de Startup Valencia"
    ],
-   "serie": "ed183f3aec"
+   "serie": "ed183f3aec",
+   "es": {
+    "titulo": "Foro de Inversión de Angels",
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…"
+   },
+   "en": {
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and needs. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short…"
+   }
   },
   {
    "id": "9fdbf01e2629",
@@ -1156,7 +1452,15 @@
    "fuentes": [
     "Calendario de Startup Valencia"
    ],
-   "serie": "ed183f3aec"
+   "serie": "ed183f3aec",
+   "es": {
+    "titulo": "Foro de Inversión de Angels",
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…"
+   },
+   "en": {
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and needs. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short…"
+   }
   }
  ]
 }
