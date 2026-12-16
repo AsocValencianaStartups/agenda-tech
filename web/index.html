@@ -28,6 +28,16 @@
   <p class="intro">Los eventos tech de la Comunitat Valenciana: charlas, meetups, hackathons, foros de inversión y networking en Valencia, Alicante y Castellón.</p>
   <div id="sv-agenda"></div>
 </main>
+<script>
+  // Versión en inglés: ?lang=en
+  if (/[?&]lang=en\b/.test(location.search)) {
+    document.documentElement.lang = "en";
+    document.title = "Tech events calendar · Startup Valencia";
+    document.querySelector("h1").textContent = "Calendar";
+    document.querySelector(".intro").textContent = "Tech events across the Valencia Region: talks, meetups, hackathons, investor forums and networking in Valencia, Alicante and Castellón.";
+    document.querySelector(".unete").textContent = "Join us";
+  }
+</script>
 <script src="agenda.js" defer></script>
 </body>
 </html>
