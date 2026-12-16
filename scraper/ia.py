@@ -30,14 +30,18 @@ def preguntar(prompt: str, max_tokens: int = 6000) -> str:
     token = os.environ.get("GITHUB_TOKEN")
     if not token:
         raise RuntimeError("No hay GITHUB_TOKEN ni ANTHROPIC_API_KEY")
+    url = "https://models.github.ai/inference/chat/completions"
     r = requests.post(
-        "https://models.github.ai/inference/chat/completions",
+        url,
         headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
                  "Accept": "application/json", "X-GitHub-Api-Version": "2022-11-28"},
         json={"model": os.environ.get("GITHUB_MODEL", "openai/gpt-4o-mini"), "max_tokens": min(max_tokens, 4000),
               "temperature": 0.2, "messages": [{"role": "user", "content": prompt}]},
         timeout=120,
+        allow_redirects=False,
     )
+    if r.is_redirect or r.status_code in (301, 302, 303, 307, 308):
+        raise RuntimeError(f"GitHub Models redirige ({r.status_code}) a {r.headers.get('Location')}")
     r.raise_for_status()
     try:
         return r.json()["choices"][0]["message"]["content"]
