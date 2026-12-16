@@ -154,6 +154,17 @@ LOCATION:La Inocente - Healthy Restaurant\, Valencia
 URL:https://www.meetup.com/valencia-entrepreneurs/events/317604968/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:HUSTLE Valencia Entrepreneur Networking Event
+DTSTART;VALUE=DATE:20270107
+UID:f285107415ac@startupvalencia.org
+DESCRIPTION:HUSTLE London Liverpool St Entrepreneur Networking Event\n\nht
+ tps://www.eventbrite.co.uk/e/hustle-valencia-entrepreneur-networking-event
+ -tickets-2000057226003
+LOCATION:Café Berlín\, Valencia
+URL:https://www.eventbrite.co.uk/e/hustle-valencia-entrepreneur-networking
+ -event-tickets-2000057226003
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Co-working Brunch for Founders
 DTSTART;TZID="UTC+01:00":20270109T110000
 DTEND;TZID="UTC+01:00":20270109T130000

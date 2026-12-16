@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-16T13:12:28.273100+01:00",
- "total": 38,
+ "generado": "2026-12-16T13:26:07.621848+01:00",
+ "total": 39,
  "eventos": [
   {
    "id": "193e14ddee84",
@@ -455,6 +455,44 @@
    "en": {
     "titulo": "Valencia Founders Brunch",
     "descripcion": "Valencia Founders Brunch is an intimate monthly brunch for founders who are actively building and growing a business. (Note: this event is not for people trying to figure out what they want to do or want to become an entrepreneur - it's for current founders.) This is not a co-working session, a…"
+   }
+  },
+  {
+   "id": "f285107415ac",
+   "titulo": "HUSTLE Valencia Entrepreneur Networking Event",
+   "inicio": "2027-01-07T00:00:00+01:00",
+   "fin": null,
+   "todo_el_dia": true,
+   "sin_hora": true,
+   "url": "https://www.eventbrite.co.uk/e/hustle-valencia-entrepreneur-networking-event-tickets-2000057226003",
+   "descripcion": "HUSTLE London Liverpool St Entrepreneur Networking Event",
+   "organizador": null,
+   "lugar": "Café Berlín",
+   "direccion": "Carrer de Cadis, 46006, València",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Networking"
+   ],
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193485261%2F138789452760%2F1%2Foriginal.20260914-200716?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=847b375ec8c66afb9731a16a68cf4bf6",
+   "fuentes": [
+    "Eventbrite – Negocios Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "HUSTLE Valencia Entrepreneur Networking Event",
+    "descripcion": "HUSTLE London Liverpool St Entrepreneur Networking Event"
+   },
+   "en": {
+    "titulo": "HUSTLE Valencia Entrepreneur Networking Event",
+    "descripcion": "HUSTLE London Liverpool St Entrepreneur Networking Event"
    }
   },
   {
