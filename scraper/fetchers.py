@@ -122,6 +122,8 @@ def leer_ical(fuente: dict, desde: datetime, hasta: datetime) -> list[dict]:
     con_repeticion = {str(c.get("UID")) for c in cal.walk("VEVENT") if c.get("RRULE")}
     salida = []
     for comp in recurring_ical_events.of(cal).between(desde, hasta):
+        if str(comp.get("STATUS", "")).upper() == "CANCELLED":
+            continue  # cancelado por el organizador
         inicio, todo_dia = a_datetime(comp.decoded("DTSTART") if comp.get("DTSTART") else None)
         if not inicio:
             continue
@@ -207,6 +209,8 @@ def _meetup_eventos(estado: dict) -> list[dict]:
     for clave, v in estado.items():
         if not clave.startswith("Event:") or not v.get("title") or not v.get("dateTime"):
             continue
+        if str(v.get("status", "")).upper() in ("CANCELLED", "CANCELED", "DELETED"):
+            continue  # cancelado por el organizador
         ven = ref(v.get("venue")) or {}
         grp = ref(v.get("group")) or {}
         foto = ref(v.get("featuredEventPhoto")) or ref(v.get("displayPhoto")) or {}
@@ -270,6 +274,8 @@ def leer_jsonld(fuente: dict, desde, hasta) -> list[dict]:
             continue
     salida = []
     for e in nodos:
+        if re.search(r"Cancelled|Postponed", str(e.get("eventStatus", "")), re.I):
+            continue  # cancelado o aplazado sin fecha
         loc = e.get("location") or {}
         if isinstance(loc, list):
             loc = loc[0] if loc else {}

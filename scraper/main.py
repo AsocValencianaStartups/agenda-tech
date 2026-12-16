@@ -116,6 +116,8 @@ def main(config: Path | None = None, datos: Path | None = None) -> int:
         fin = (c.get("fin") or inicio + timedelta(hours=2)).astimezone(TZ)
         if fin < ahora or inicio > hasta:
             continue                                            # pasado o demasiado lejos
+        if re.search(r"\b(cancelad[oa]|cancel·lat|cancell?ed|suspendid[oa]|aplazad[oa]|postponed)\b", sin_acentos(c["titulo"])):
+            continue                                            # el título dice que está cancelado
         if c["_confianza"] != "alta" and re.search(r"[\u0400-\u04ff\u0600-\u06ff\u4e00-\u9fff]", c["titulo"]):
             continue                                            # títulos en otros alfabetos (otro público)
         texto_todo = sin_acentos(" ".join(str(c.get(k) or "") for k in ("titulo", "organizador", "descripcion")))
