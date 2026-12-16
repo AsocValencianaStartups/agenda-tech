@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T12:59:32.721279+01:00",
+ "generado": "2026-12-16T13:00:56.001350+01:00",
  "fuentes": [
   {
    "nombre": "Calendario de Startup Valencia",
@@ -7,8 +7,8 @@
    "ok": true,
    "eventos": 17,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
-   "ultima_vez_con_eventos": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T13:00:56.001350+01:00",
    "primer_fallo": null
   },
   {
@@ -17,8 +17,8 @@
    "ok": true,
    "eventos": 16,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
-   "ultima_vez_con_eventos": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T13:00:56.001350+01:00",
    "primer_fallo": null
   },
   {
@@ -27,8 +27,8 @@
    "ok": true,
    "eventos": 3,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
-   "ultima_vez_con_eventos": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T13:00:56.001350+01:00",
    "primer_fallo": null
   },
   {
@@ -37,8 +37,8 @@
    "ok": true,
    "eventos": 1,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
-   "ultima_vez_con_eventos": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T13:00:56.001350+01:00",
    "primer_fallo": null
   },
   {
@@ -47,7 +47,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   },
@@ -57,8 +57,8 @@
    "ok": true,
    "eventos": 2,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
-   "ultima_vez_con_eventos": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T13:00:56.001350+01:00",
    "primer_fallo": null
   },
   {
@@ -67,8 +67,8 @@
    "ok": true,
    "eventos": 11,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
-   "ultima_vez_con_eventos": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T13:00:56.001350+01:00",
    "primer_fallo": null
   },
   {
@@ -77,8 +77,8 @@
    "ok": true,
    "eventos": 1,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
-   "ultima_vez_con_eventos": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T13:00:56.001350+01:00",
    "primer_fallo": null
   },
   {
@@ -87,8 +87,8 @@
    "ok": true,
    "eventos": 3,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
-   "ultima_vez_con_eventos": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T13:00:56.001350+01:00",
    "primer_fallo": null
   },
   {
@@ -97,7 +97,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   },
@@ -107,7 +107,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   },
@@ -117,7 +117,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   },
@@ -127,7 +127,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   },
@@ -137,7 +137,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   },
@@ -147,7 +147,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   },
@@ -157,7 +157,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   },
@@ -167,7 +167,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   },
@@ -177,8 +177,8 @@
    "ok": true,
    "eventos": 1,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
-   "ultima_vez_con_eventos": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T13:00:56.001350+01:00",
    "primer_fallo": null
   },
   {
@@ -187,8 +187,8 @@
    "ok": true,
    "eventos": 1,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
-   "ultima_vez_con_eventos": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T13:00:56.001350+01:00",
    "primer_fallo": null
   },
   {
@@ -197,8 +197,8 @@
    "ok": true,
    "eventos": 3,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
-   "ultima_vez_con_eventos": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T13:00:56.001350+01:00",
    "primer_fallo": null
   },
   {
@@ -207,8 +207,8 @@
    "ok": true,
    "eventos": 7,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
-   "ultima_vez_con_eventos": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T13:00:56.001350+01:00",
    "primer_fallo": null
   },
   {
@@ -217,8 +217,8 @@
    "ok": true,
    "eventos": 8,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
-   "ultima_vez_con_eventos": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T13:00:56.001350+01:00",
    "primer_fallo": null
   },
   {
@@ -227,8 +227,8 @@
    "ok": true,
    "eventos": 5,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
-   "ultima_vez_con_eventos": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T13:00:56.001350+01:00",
    "primer_fallo": null
   },
   {
@@ -237,8 +237,8 @@
    "ok": true,
    "eventos": 6,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
-   "ultima_vez_con_eventos": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T13:00:56.001350+01:00",
    "primer_fallo": null
   },
   {
@@ -247,8 +247,8 @@
    "ok": true,
    "eventos": 9,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
-   "ultima_vez_con_eventos": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T13:00:56.001350+01:00",
    "primer_fallo": null
   },
   {
@@ -257,7 +257,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-16T12:59:32.721279+01:00",
+   "ultima_vez_ok": "2026-12-16T13:00:56.001350+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   }
