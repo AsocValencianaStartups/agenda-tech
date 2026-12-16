@@ -200,7 +200,7 @@
       var gen = new Date(datos.generado);
       raiz.innerHTML =
         '<div class="sva-top"><span class="sva-act">' + t.actualizado + fmt(gen, { day: "numeric", month: "long" }) + ", " + fmt(gen, { hour: "2-digit", minute: "2-digit" }) + "</span>" +
-        '<a class="sva-link" href="' + webcal + '">' + I.cal + t.suscribir + "</a></div>" +
+        "</div>" +
         '<div class="sva-filtros">' +
         '<label class="sva-buscar">' + I.lupa + '<input type="search" data-f="texto" placeholder="' + t.buscar + '" aria-label="' + t.buscar + '"></label>' +
         '<select class="sva-sel" data-f="lugar" aria-label="' + t.lugares + '"><option value="">' + t.lugares + "</option>" + lugares +
