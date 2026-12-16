@@ -12,7 +12,9 @@
 (function () {
   "use strict";
   var script = document.currentScript || [].slice.call(document.scripts).filter(function (s) { return /agenda\.js/.test(s.src); })[0];
-  var BASE = script ? script.src.replace(/agenda\.js(\?.*)?$/, "") : "./";
+  // Los datos siempre se leen de GitHub Pages, aunque un plugin de caché (p. ej. WP Rocket) sirva una copia de este archivo
+  var OFICIAL = "https://asocvalencianastartups.github.io/agenda-tech/";
+  var BASE = script && /github\.io\/|localhost|127\.0\.0\.1/.test(script.src) ? script.src.replace(/agenda\.js(\?.*)?$/, "") : OFICIAL;
   var TZ = "Europe/Madrid";
   var FORM_DEFECTO = "https://startupvalencia.org/contact/";
 
