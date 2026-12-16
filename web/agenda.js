@@ -214,9 +214,8 @@
         '</option><option value="semana">' + t.semana + '</option><option value="7">' + t.d7 + '</option><option value="30">' + t.d30 + "</option></select>" +
         '<select class="sva-sel" data-f="tema" aria-label="' + t.temas + '"><option value="">' + t.temas + "</option>" +
         temas.map(function (x) { return '<option value="' + esc(x) + '">' + esc(tema(x)) + "</option>"; }).join("") + "</select></div>" +
-        '<div data-lista aria-live="polite"></div>' +
-        '<div class="sva-cta"><div><h3>' + t.ctaT + "</h3><p>" + t.ctaP + '</p></div><a class="sva-btn" href="' + esc(form) + '" target="_blank" rel="noopener"><span class="sva-r">' + I.rayo + "</span>" + t.enviar + "</a></div>" +
-        '<p class="sva-nota">' + t.nota + "</p>";
+        '<div data-lista aria-live="polite"></div>';
+
       eventosUI();
       pintar();
     }
