@@ -197,11 +197,7 @@
         if (e.provincia) { porProv[e.provincia] = porProv[e.provincia] || {}; porProv[e.provincia][e.ciudad || e.provincia] = 1; }
         (e.temas || []).forEach(function (x) { cuenta[x] = (cuenta[x] || 0) + 1; });
       });
-      var lugares = ["Valencia", "Alicante", "Castellón"].filter(function (p) { return porProv[p]; }).map(function (p) {
-        var cs = Object.keys(porProv[p]).sort(function (a, b) { return a.localeCompare(b, "es"); });
-        return '<optgroup label="' + p + '"><option value="p:' + p + '">' + t.provincia + p + "</option>" +
-          cs.map(function (c) { return '<option value="c:' + esc(c) + '">' + esc(c) + "</option>"; }).join("") + "</optgroup>";
-      }).join("");
+      var lugares = ["Valencia", "Alicante", "Castellón"].map(function (p) { return '<option value="p:' + p + '">' + p + "</option>"; }).join("");
       var temas = Object.keys(cuenta).sort(function (a, b) { return cuenta[b] - cuenta[a]; });
       var ics = BASE + "data/events.ics", webcal = ics.replace(/^https?:/, "webcal:");
       var gen = new Date(datos.generado);
@@ -209,7 +205,7 @@
         '<div class="sva-filtros">' +
         '<label class="sva-buscar">' + I.lupa + '<input type="search" data-f="texto" placeholder="' + t.buscar + '" aria-label="' + t.buscar + '"></label>' +
         '<select class="sva-sel" data-f="lugar" aria-label="' + t.lugares + '"><option value="">' + t.lugares + "</option>" + lugares +
-        (EV.some(function (e) { return e.modalidad === "online"; }) ? '<option value="online">' + t.online + "</option>" : "") + "</select>" +
+        '<option value="online">' + t.online + "</option></select>" +
         '<select class="sva-sel" data-f="fecha" aria-label="' + t.fecha + '"><option value="">' + t.fecha + '</option><option value="hoy">' + t.hoy +
         '</option><option value="semana">' + t.semana + '</option><option value="7">' + t.d7 + '</option><option value="30">' + t.d30 + "</option></select>" +
         '<select class="sva-sel" data-f="tema" aria-label="' + t.temas + '"><option value="">' + t.temas + "</option>" +
