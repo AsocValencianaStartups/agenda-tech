@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.publicar.outputs.page_url }}
+      url: ${{ steps.publicar.outputs.page_url || steps.publicar2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -70,7 +70,16 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      - name: Esperar a que GitHub registre el paquete
+        run: sleep 15
       - id: publicar
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Segundo intento de publicación (fallos temporales de GitHub)
+        if: steps.publicar.outcome == 'failure'
+        run: sleep 60
+      - id: publicar2
+        if: steps.publicar.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
       - name: Comprobar que todas las fuentes funcionan
