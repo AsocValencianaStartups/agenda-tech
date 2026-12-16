@@ -16,6 +16,7 @@ import yaml
 
 from .clasificar import clasificar_con_ia, idioma, sin_acentos, temas_y_formatos, ubicar
 from .fetchers import LECTORES, TZ
+from .traducir import traducir
 
 RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / "data"
@@ -187,8 +188,13 @@ def main(config: Path | None = None, datos: Path | None = None) -> int:
         ev.pop("_confianza", None)
         ev.pop("_puntos", None)
 
+    # ── Traducir títulos y descripciones (página en español / página en inglés) ──
+    cache_tr = cargar_json(DATOS / "cache_traducciones.json", {})
+    traducir(unicos, cache_tr)
+
     # ── Guardar ──
     DATOS.mkdir(exist_ok=True)
+    (DATOS / "cache_traducciones.json").write_text(json.dumps(cache_tr, ensure_ascii=False), encoding="utf-8")
     salida = {"generado": ahora.isoformat(), "total": len(unicos), "eventos": unicos}
     (DATOS / "events.json").write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")
     (DATOS / "events.ics").write_bytes(generar_ics(unicos))

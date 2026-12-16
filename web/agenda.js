@@ -102,12 +102,12 @@
     ".sva-chip:hover{border-color:var(--sva-borde-h)}",
     ".sva-chip[aria-pressed=true]{background:var(--sva-azul);border-color:var(--sva-azul);color:#fff}",
     /* pestañas */
-    ".sva-barra{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:28px 0 4px;border-bottom:1.5px solid var(--sva-borde)}",
+    ".sva-barra{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:24px 0 4px;padding-bottom:12px;border-bottom:1.5px solid var(--sva-borde)}",
     ".sva-tabs{display:flex;gap:24px}",
     ".sva-tab{background:none;border:0;border-bottom:2px solid transparent;padding:10px 0;margin-bottom:-1.5px;font-size:16px;cursor:pointer;color:var(--sva-gris)}",
     ".sva-tab[aria-selected=true]{color:var(--sva-tinta);border-bottom-color:var(--sva-tinta)}",
     ".sva-tab b{font-weight:500;color:var(--sva-azul);margin-left:4px}",
-    ".sva-res{font-size:14px;color:var(--sva-gris);padding:10px 0}",
+    ".sva-res{font-size:16px;color:var(--sva-tinta)}",
     ".sva-res .sva-link{margin-left:10px}",
     /* lista */
     ".sva-dia{margin-top:36px}",
@@ -178,7 +178,7 @@
     fetch(BASE + "data/events.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (datos) {
       EV = datos.eventos.map(function (e) {
         e._ini = new Date(e.inicio); e._fin = e.fin ? new Date(e.fin) : null;
-        e._txt = norm([e.titulo, e.organizador, e.lugar, e.ciudad, e.descripcion, (e.temas || []).join(" "), (e.temas || []).map(tema).join(" ")].join(" "));
+        e._txt = norm([e.titulo, e.organizador, e.lugar, e.ciudad, e.descripcion, e.es && e.es.titulo, e.en && e.en.titulo, e.es && e.es.descripcion, e.en && e.en.descripcion, (e.temas || []).join(" "), (e.temas || []).map(tema).join(" ")].join(" "));
         return e;
       });
       montar(datos);
@@ -212,11 +212,8 @@
         '<select class="sva-sel" data-f="precio" aria-label="' + t.precio + '"><option value="">' + t.precio + '</option><option value="gratis">' + t.gratis +
         '</option><option value="pago">' + t.pago + "</option></select></div>" +
         '<div class="sva-chips">' + temas.map(function (x) { return '<button type="button" class="sva-chip" aria-pressed="false" data-tema="' + esc(x) + '">' + esc(tema(x)) + "</button>"; }).join("") + "</div>" +
-        '<div class="sva-barra"><div class="sva-tabs" role="tablist">' +
-        '<button type="button" class="sva-tab" role="tab" aria-selected="true" data-vista="agenda">' + t.agenda + "</button>" +
-        '<button type="button" class="sva-tab" role="tab" aria-selected="false" data-vista="en">' + t.ingles + "</button>" +
-        '<button type="button" class="sva-tab" role="tab" aria-selected="false" data-vista="guardados">' + t.guardados + '<b data-ng></b></button></div>' +
-        '<div class="sva-res"><span data-res></span><button type="button" class="sva-link" data-limpiar hidden>' + t.quitar + "</button></div></div>" +
+        '<div class="sva-barra">' +
+        '<div class="sva-res"><span data-res></span></div><button type="button" class="sva-link" data-limpiar hidden>' + t.quitar + "</button></div>" +
         '<div data-lista aria-live="polite"></div>' +
         '<div class="sva-cta"><div><h3>' + t.ctaT + "</h3><p>" + t.ctaP + '</p></div><a class="sva-btn" href="' + esc(form) + '" target="_blank" rel="noopener"><span class="sva-r">' + I.rayo + "</span>" + t.enviar + "</a></div>" +
         '<p class="sva-nota">' + t.nota + "</p>";
@@ -232,8 +229,6 @@
       var lista = EV.filter(function (e) {
         var fin = e._fin || new Date(e._ini.getTime() + 2 * 36e5);
         if (fin < ahora) return false;
-        if (st.vista === "guardados" && guard.indexOf(e.id) < 0) return false;
-        if (st.vista === "en" && e.idioma !== "en") return false;
         if (st.fecha === "hoy" && dia(e._ini) !== hoy) return false;
         if (lim && e._ini > lim) return false;
         if (st.lugar === "online" && e.modalidad !== "online") return false;
@@ -248,7 +243,7 @@
       });
       var vistos = {};
       return lista.filter(function (e) {
-        if (!e.serie || st.series[e.serie] || st.vista === "guardados") return true;
+        if (!e.serie || st.series[e.serie]) return true;
         vistos[e.serie] = (vistos[e.serie] || 0) + 1;
         return vistos[e.serie] === 1;
       });
@@ -276,25 +271,23 @@
       document.body.appendChild(a); a.click(); a.remove();
     }
 
+    function tx(e) { return e[lang] || { titulo: e.titulo, descripcion: e.descripcion }; }
+
     function tarjeta(e) {
+      var X = tx(e);
       var hora = e.sin_hora ? t.verHorario : e.todo_el_dia ? t.todoDia : fmt(e._ini, { hour: "2-digit", minute: "2-digit" }) + (e._fin && !e.todo_el_dia ? " – " + fmt(e._fin, { hour: "2-digit", minute: "2-digit" }) : "");
       var lugar = e.modalidad === "online" ? "<span>" + I.online + t.online + "</span>"
         : (e.lugar || e.ciudad) ? "<span>" + I.lugar + esc([e.lugar, e.ciudad].filter(Boolean).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(", ")) + "</span>" : "";
       var precio = e.gratis === true ? '<span class="sva-etq g">' + t.gratis + "</span>" : e.gratis === false ? '<span class="sva-etq p">' + esc(e.precio || t.pago) + "</span>" : "";
       var otras = e.serie ? EV.filter(function (x) { return x.serie === e.serie && x.id !== e.id && x._ini > e._ini; }).length : 0;
       var serie = otras && !st.series[e.serie] ? '<button type="button" class="sva-etq s" data-serie="' + e.serie + '">' + t.repite(otras) + "</button>" : "";
-      var g = guard.indexOf(e.id) >= 0;
-      var titulo = e.url ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(e.titulo) + "</a>" : esc(e.titulo);
+      var titulo = e.url ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(X.titulo) + "</a>" : esc(X.titulo);
       return '<article class="sva-ev"><div>' +
         "<h4>" + titulo + "</h4>" +
-        (e.descripcion ? '<p class="sva-desc">' + esc(e.descripcion) + "</p>" : "") +
+        (X.descripcion ? '<p class="sva-desc">' + esc(X.descripcion) + "</p>" : "") +
         '<div class="sva-meta"><span>' + I.reloj + hora + "</span>" + lugar + (e.organizador ? "<span>" + I.org + esc(e.organizador) + "</span>" : "") + "</div>" +
-        '<div class="sva-etqs">' + precio + (e.modalidad === "online" ? '<span class="sva-etq o">' + t.online + "</span>" : "") + (e.idioma === "en" && lang === "es" ? '<span class="sva-etq en">En inglés</span>' : "") +
-        (e.temas || []).map(function (x) { return '<button type="button" class="sva-etq" data-tema="' + esc(x) + '">' + esc(tema(x)) + "</button>"; }).join("") + serie + "</div></div>" +
-        '<div class="sva-acc"><div class="sva-iconos">' +
-        '<button type="button" class="sva-ico" data-guardar="' + e.id + '" aria-pressed="' + g + '" title="' + (g ? t.quitarGuardado : t.guardar) + '" aria-label="' + t.guardar + '">' + I.estrella + "</button>" +
-        '<div style="position:relative"><button type="button" class="sva-ico" data-menu="' + e.id + '" title="' + t.anadirCal + '" aria-label="' + t.anadirCal + '">' + I.cal + "</button>" +
-        '<div class="sva-menu" data-menu-de="' + e.id + '"><a href="' + gcal(e) + '" target="_blank" rel="noopener">Google Calendar</a><a href="#" data-ics="' + e.id + '">Apple / Outlook (.ics)</a></div></div></div>' +
+        '<div class="sva-etqs">' + precio + (e.modalidad === "online" ? '<span class="sva-etq o">' + t.online + "</span>" : "") +         (e.temas || []).map(function (x) { return '<button type="button" class="sva-etq" data-tema="' + esc(x) + '">' + esc(tema(x)) + "</button>"; }).join("") + serie + "</div></div>" +
+        '<div class="sva-acc">' +
         (e.url ? '<a class="sva-btn" href="' + esc(e.url) + '" target="_blank" rel="noopener">' + t.masInfo + " " + I.flecha + "</a>" : "") +
         "</div></article>";
     }
@@ -305,13 +298,10 @@
       var hay = st.texto || st.lugar || st.fecha || st.modalidad || st.precio || Object.keys(st.temas).length;
       $("[data-limpiar]").hidden = !hay;
       $("[data-res]").textContent = t.eventos(lista.length);
-      $("[data-ng]").textContent = guard.length ? guard.length : "";
       [].forEach.call(raiz.querySelectorAll(".sva-sel"), function (s) { s.classList.toggle("on", !!s.value); });
       var cont = $("[data-lista]");
       if (!lista.length) {
-        cont.innerHTML = st.vista === "guardados" && !guard.length
-          ? '<div class="sva-vacio"><strong>' + t.vacioG + "</strong>" + t.vacioGt + "</div>"
-          : '<div class="sva-vacio"><strong>' + t.vacio + "</strong>" + t.vaciot + "</div>";
+        cont.innerHTML = '<div class="sva-vacio"><strong>' + t.vacio + "</strong>" + t.vaciot + "</div>";
         return;
       }
       var hoy = dia(new Date()), man = dia(new Date(Date.now() + 864e5)), grupos = [], idx = {};

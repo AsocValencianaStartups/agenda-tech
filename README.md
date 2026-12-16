@@ -53,9 +53,10 @@ quita duplicados y eventos pasados; y lo publica en una web que se incrusta en s
    La agenda se integra en la página (sin iframe), usa sus tipografías y sale en inglés o en español según la página.
 4. Actualiza la página. Listo.
 
-### 6. (Opcional) Clasificación con IA
-Por defecto el filtro tech funciona con palabras clave. Para que una IA revise los eventos dudosos
-(más precisión, unos céntimos al mes):
+### 6. Traducción y clasificación con IA (recomendado)
+Con una clave de Anthropic, cada evento nuevo se traduce al español y al inglés (la página en inglés sale
+entera en inglés y la española entera en español) y la IA revisa los eventos dudosos del filtro tech.
+Sin la clave, los eventos nuevos se muestran en su idioma original. Cuesta unos céntimos al mes:
 1. Crea una clave en https://console.anthropic.com → **API Keys**.
 2. En GitHub: **Settings → Secrets and variables → Actions → New repository secret**.
 3. Nombre `ANTHROPIC_API_KEY`, valor: la clave. Guardar.
