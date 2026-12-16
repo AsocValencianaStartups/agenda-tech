@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T12:52:25.775197+01:00",
+ "generado": "2026-12-16T12:59:32.721279+01:00",
  "total": 38,
  "eventos": [
   {
@@ -67,15 +67,7 @@
    "fuentes": [
     "Luma – Valencia"
    ],
-   "serie": null,
-   "es": {
-    "titulo": "Whales AI en Criscolor",
-    "descripcion": ""
-   },
-   "en": {
-    "titulo": "Whales AI at Criscolor",
-    "descripcion": ""
-   }
+   "serie": null
   },
   {
    "id": "1c01ca7533ba",
@@ -409,15 +401,7 @@
     "Hackerspace Valencia",
     "Meetup – Tecnología Valencia"
    ],
-   "serie": null,
-   "es": {
-    "titulo": "Martes de puertas abiertas",
-    "descripcion": "Los martes cada 2 semanas, el Hackerspace Valencia celebra su jornada de puertas abiertas donde l@s soci@s se reúnen para trabajar en diferentes proyectos. Además, tod@s l@s no soci@s son bienvenid@s para conocer el espacio, la Asociación y en lo que estamos trabajando. El horario de apertura es…"
-   },
-   "en": {
-    "titulo": "Open-house Tuesdays",
-    "descripcion": "Every other Tuesday, Hackerspace Valencia holds an open day where members meet to work on different projects. Non-members are also welcome to come and see the space, the association and what we're working on. Opening hours are…"
-   }
+   "serie": null
   },
   {
    "id": "8ab0f03e86c0",
