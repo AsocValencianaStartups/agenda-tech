@@ -1,46 +1,7 @@
 {
- "generado": "2026-12-16T13:41:55.288720+01:00",
- "total": 37,
+ "generado": "2026-12-16T15:40:00.659621+01:00",
+ "total": 36,
  "eventos": [
-  {
-   "id": "193e14ddee84",
-   "titulo": "EDOS 2026: València acoge la cumbre europea de operadores de drones y nuevas tecnologías",
-   "inicio": "2026-12-16T09:00:00+01:00",
-   "fin": "2026-12-16T14:00:00+01:00",
-   "todo_el_dia": false,
-   "sin_hora": false,
-   "url": "https://europeandroneoperatorsummit.com/entradas",
-   "descripcion": "Los próximos 16 y 17 de diciembre de 2026 , Feria Valencia acogerá el European Drone Operator Summit (EDOS 2026) , un encuentro internacional que reunirá a operadores profesionales de drones, empresas tecnológicas, fabricantes, administraciones públicas, inversores y especialistas del sector para…",
-   "organizador": null,
-   "lugar": "Feria Valencia",
-   "direccion": "Feria Valencia, Av. de les Fires, s/n, Pobles de l'Oest, 46035 València, Valencia, España",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": null,
-   "precio": null,
-   "idioma": "es",
-   "temas": [
-    "Hardware, robótica e industria"
-   ],
-   "formato": [
-    "Networking",
-    "Taller o formación"
-   ],
-   "imagen": null,
-   "fuentes": [
-    "Calendario de Startup Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "EDOS 2026: València acoge la cumbre europea de operadores de drones y nuevas tecnologías",
-    "descripcion": "Los próximos 16 y 17 de diciembre de 2026, Feria Valencia acogerá el European Drone Operator Summit (EDOS 2026), un encuentro internacional que reunirá a operadores profesionales de drones, empresas tecnológicas, fabricantes, administraciones públicas, inversores y especialistas del sector para…"
-   },
-   "en": {
-    "titulo": "EDOS 2026: València hosts the European summit of drone operators and new technologies",
-    "descripcion": "On 16 and 17 December 2026, Feria Valencia will host the European Drone Operator Summit (EDOS 2026), an international event bringing together professional drone operators, tech companies, manufacturers, public administrations, investors and industry specialists to…"
-   }
-  },
   {
    "id": "a99f5f508f8e",
    "titulo": "Foro de Inversión de Angels",

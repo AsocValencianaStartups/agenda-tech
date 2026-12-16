@@ -4,21 +4,6 @@ PRODID:-//Startup Valencia//Calendario tech Comunitat Valenciana//ES
 X-WR-CALNAME:Eventos tech · Comunitat Valenciana
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-SUMMARY:EDOS 2026: València acoge la cumbre europea de operadores de dron
- es y nuevas tecnologías
-DTSTART;TZID="UTC+01:00":20261216T090000
-DTEND;TZID="UTC+01:00":20261216T140000
-UID:193e14ddee84@startupvalencia.org
-DESCRIPTION:Los próximos 16 y 17 de diciembre de 2026 \, Feria Valencia a
- cogerá el European Drone Operator Summit (EDOS 2026) \, un encuentro inte
- rnacional que reunirá a operadores profesionales de drones\, empresas tec
- nológicas\, fabricantes\, administraciones públicas\, inversores y espec
- ialistas del sector para…\n\nhttps://europeandroneoperatorsummit.com/ent
- radas
-LOCATION:Feria Valencia\, Valencia
-URL:https://europeandroneoperatorsummit.com/entradas
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels
 DTSTART;TZID="UTC+01:00":20261216T170000
 DTEND;TZID="UTC+01:00":20261216T183000
