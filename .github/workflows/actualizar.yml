@@ -14,7 +14,6 @@ permissions:
   contents: write
   pages: write
   id-token: write
-  models: read      # IA gratis de GitHub (GitHub Models) para traducir y clasificar
 
 concurrency:
   group: agenda
@@ -37,10 +36,15 @@ jobs:
       - name: Instalar dependencias
         run: pip install -r requirements.txt
 
+      - name: Recordar los modelos de traducción (Argos Translate)
+        uses: actions/cache@v4
+        with:
+          path: ~/.local/share/argos-translate
+          key: argos-es-en-v1
+
       - name: Recoger eventos
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}             # GitHub Models (gratis)
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # opcional: si existe, usa Claude
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # opcional: si existe, traduce y clasifica con Claude
         run: python -m scraper.main
 
       - name: Guardar los datos en el repositorio

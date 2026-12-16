@@ -53,12 +53,12 @@ quita duplicados y eventos pasados; y lo publica en una web que se incrusta en s
    La agenda se integra en la página (sin iframe), usa sus tipografías y sale en inglés o en español según la página.
 4. Actualiza la página. Listo.
 
-### 6. Traducción y clasificación con IA (gratis, ya configurado)
-Cada evento nuevo se traduce al español y al inglés (la página en inglés sale entera en inglés y la española
-entera en español), y la IA revisa los eventos dudosos del filtro tech. Usa **GitHub Models**, gratuito desde
-GitHub Actions con el token de la propia tarea: no hay que crear cuentas ni claves.
-Si algún día se quisiera usar Claude en su lugar, basta con añadir el secreto `ANTHROPIC_API_KEY`
-(**Settings → Secrets and variables → Actions**).
+### 6. Traducción (gratis, ya configurada)
+Cada evento nuevo se traduce al español y al inglés, para que la página en inglés salga entera en inglés y la
+española entera en español. Lo hace **Argos Translate**, un traductor de código abierto que se ejecuta dentro de la
+propia tarea diaria de GitHub: gratis, sin cuentas ni claves.
+Opcional: si se añade el secreto `ANTHROPIC_API_KEY` (**Settings → Secrets and variables → Actions**), las
+traducciones las hace Claude (más naturales) y la IA revisa también los eventos dudosos del filtro tech.
 
 ---
 
