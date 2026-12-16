@@ -25,7 +25,7 @@
       fecha: "Cualquier fecha", hoy: "Hoy", manana: "Mañana", semana: "Esta semana", d7: "Próximos 7 días", d30: "Próximos 30 días",
       modalidad: "Presencial y online", presencial: "Presencial", online: "Online",
       precio: "Gratis y de pago", gratis: "Gratis", pago: "De pago",
-      agenda: "Agenda", ingles: "En inglés", guardados: "Guardados",
+      agenda: "Agenda", ingles: "En inglés", guardados: "Guardados", temas: "Todas las temáticas",
       eventos: function (n) { return n === 1 ? "1 evento" : n + " eventos"; },
       quitar: "Quitar filtros", masInfo: "Más info", verHorario: "Ver horario", todoDia: "Todo el día",
       repite: function (n) { return "Se repite · ver " + n + " fechas más"; },
@@ -42,7 +42,7 @@
       fecha: "Any date", hoy: "Today", manana: "Tomorrow", semana: "This week", d7: "Next 7 days", d30: "Next 30 days",
       modalidad: "In person & online", presencial: "In person", online: "Online",
       precio: "Free & paid", gratis: "Free", pago: "Paid",
-      agenda: "All events", ingles: "In English", guardados: "Saved",
+      agenda: "All events", ingles: "In English", guardados: "Saved", temas: "All topics",
       eventos: function (n) { return n === 1 ? "1 event" : n + " events"; },
       quitar: "Clear filters", masInfo: "More info", verHorario: "See schedule", todoDia: "All day",
       repite: function (n) { return "Recurring · see " + n + " more dates"; },
@@ -92,11 +92,11 @@
     ".sva-link:hover{text-decoration:underline!important}",
     /* filtros */
     ".sva-filtros{display:flex;flex-wrap:wrap;gap:10px}",
-    ".sva-buscar{position:relative;flex:1 1 200px}",
+    ".sva-buscar{position:relative;flex:1 1 260px}",
     ".sva-buscar svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--sva-gris)}",
     ".sva-buscar input{width:100%;height:46px;border:1.5px solid var(--sva-borde)!important;border-radius:160px!important;background:#fff!important;padding:0 18px 0 44px!important;outline:none;box-shadow:none!important;font-size:15px}",
     ".sva-buscar input:focus{border-color:var(--sva-azul)!important}",
-    ".sva-sel{height:46px;appearance:none;-webkit-appearance:none;border:1.5px solid var(--sva-borde)!important;border-radius:160px!important;background:#fff url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23000' stroke-width='1.6'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E\") no-repeat right 16px center!important;padding:0 40px 0 18px!important;font-size:15px;cursor:pointer;outline:none;box-shadow:none!important;width:auto;flex:0 1 auto;max-width:200px;text-overflow:ellipsis}",
+    ".sva-sel{height:46px;appearance:none;-webkit-appearance:none;border:1.5px solid var(--sva-borde)!important;border-radius:160px!important;background:#fff url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23000' stroke-width='1.6'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E\") no-repeat right 16px center!important;padding:0 40px 0 18px!important;font-size:15px;cursor:pointer;outline:none;box-shadow:none!important;width:auto;flex:0 1 auto;max-width:230px;text-overflow:ellipsis}",
     ".sva-sel:focus{border-color:var(--sva-azul)!important}",
     ".sva-sel.on{border-color:var(--sva-azul)!important;color:var(--sva-azul)}",
     ".sva-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}",
@@ -113,6 +113,7 @@
     ".sva-res .sva-link{margin-left:10px}",
     /* lista */
     ".sva-dia{margin-top:36px}",
+    ".sva-dia:first-child{margin-top:28px}",
     ".sva-dia h3{font-family:'Aeonik Pro','Plus Jakarta Sans',sans-serif;font-weight:400;font-size:26px;line-height:1.2;margin:0 0 14px;color:var(--sva-tinta)}",
     ".sva-dia h3 span{color:var(--sva-gris)}",
     ".sva-ev{display:grid;grid-template-columns:1fr auto;gap:20px;border:1.5px solid var(--sva-borde);border-radius:16px;background:#fff;padding:22px 24px;margin-bottom:12px;transition:border-color .15s}",
@@ -168,13 +169,17 @@
     var fmt = function (d, o) { var opts = { timeZone: TZ }; for (var k in o) opts[k] = o[k]; return new Intl.DateTimeFormat(t.locale, opts).format(d); };
     var dia = function (d) { var p = new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(d); return p; };
     var form = raiz.getAttribute("data-form") || FORM_DEFECTO;
-    var st = { vista: "agenda", texto: "", lugar: "", fecha: "", modalidad: "", precio: "", temas: {}, series: {} };
+    var st = { texto: "", lugar: "", fecha: "", tema: "", series: {} };
     var EV = [], guard = leer("sv-guardados", []);
 
     if (!document.getElementById("sva-css")) {
       var s = document.createElement("style"); s.id = "sva-css"; s.textContent = CSS; document.head.appendChild(s);
     }
     raiz.classList.add("sva");
+    if (raiz.getAttribute("data-compacto") !== "no") {
+      var fila = raiz.closest && raiz.closest(".row");
+      if (fila) fila.style.paddingTop = "0px";
+    }
     raiz.innerHTML = '<div class="sva-vacio">…</div>';
 
     fetch(BASE + "data/events.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (datos) {
@@ -201,21 +206,14 @@
       var ics = BASE + "data/events.ics", webcal = ics.replace(/^https?:/, "webcal:");
       var gen = new Date(datos.generado);
       raiz.innerHTML =
-        '<div class="sva-top"><span class="sva-act">' + t.actualizado + fmt(gen, { day: "numeric", month: "long" }) + ", " + fmt(gen, { hour: "2-digit", minute: "2-digit" }) + "</span>" +
-        "</div>" +
         '<div class="sva-filtros">' +
         '<label class="sva-buscar">' + I.lupa + '<input type="search" data-f="texto" placeholder="' + t.buscar + '" aria-label="' + t.buscar + '"></label>' +
         '<select class="sva-sel" data-f="lugar" aria-label="' + t.lugares + '"><option value="">' + t.lugares + "</option>" + lugares +
         (EV.some(function (e) { return e.modalidad === "online"; }) ? '<option value="online">' + t.online + "</option>" : "") + "</select>" +
         '<select class="sva-sel" data-f="fecha" aria-label="' + t.fecha + '"><option value="">' + t.fecha + '</option><option value="hoy">' + t.hoy +
         '</option><option value="semana">' + t.semana + '</option><option value="7">' + t.d7 + '</option><option value="30">' + t.d30 + "</option></select>" +
-        '<select class="sva-sel" data-f="modalidad" aria-label="' + t.modalidad + '"><option value="">' + t.modalidad + '</option><option value="presencial">' +
-        t.presencial + '</option><option value="online">' + t.online + "</option></select>" +
-        '<select class="sva-sel" data-f="precio" aria-label="' + t.precio + '"><option value="">' + t.precio + '</option><option value="gratis">' + t.gratis +
-        '</option><option value="pago">' + t.pago + "</option></select></div>" +
-        '<div class="sva-chips">' + temas.map(function (x) { return '<button type="button" class="sva-chip" aria-pressed="false" data-tema="' + esc(x) + '">' + esc(tema(x)) + "</button>"; }).join("") + "</div>" +
-        '<div class="sva-barra">' +
-        '<div class="sva-res"><span data-res></span></div><button type="button" class="sva-link" data-limpiar hidden>' + t.quitar + "</button></div>" +
+        '<select class="sva-sel" data-f="tema" aria-label="' + t.temas + '"><option value="">' + t.temas + "</option>" +
+        temas.map(function (x) { return '<option value="' + esc(x) + '">' + esc(tema(x)) + "</option>"; }).join("") + "</select></div>" +
         '<div data-lista aria-live="polite"></div>' +
         '<div class="sva-cta"><div><h3>' + t.ctaT + "</h3><p>" + t.ctaP + '</p></div><a class="sva-btn" href="' + esc(form) + '" target="_blank" rel="noopener"><span class="sva-r">' + I.rayo + "</span>" + t.enviar + "</a></div>" +
         '<p class="sva-nota">' + t.nota + "</p>";
@@ -227,7 +225,7 @@
       var ahora = new Date(), hoy = dia(ahora), lim = null;
       if (st.fecha === "7" || st.fecha === "30") lim = new Date(ahora.getTime() + Number(st.fecha) * 864e5);
       if (st.fecha === "semana") { var d = new Date(ahora); d.setDate(d.getDate() + (6 - (d.getDay() + 6) % 7)); d.setHours(23, 59, 59); lim = d; }
-      var pal = norm(st.texto).split(/\s+/).filter(Boolean), temasSel = Object.keys(st.temas);
+      var pal = norm(st.texto).split(/\s+/).filter(Boolean);
       var lista = EV.filter(function (e) {
         var fin = e._fin || new Date(e._ini.getTime() + 2 * 36e5);
         if (fin < ahora) return false;
@@ -236,10 +234,7 @@
         if (st.lugar === "online" && e.modalidad !== "online") return false;
         if (st.lugar.indexOf("p:") === 0 && e.provincia !== st.lugar.slice(2)) return false;
         if (st.lugar.indexOf("c:") === 0 && e.ciudad !== st.lugar.slice(2)) return false;
-        if (st.modalidad && e.modalidad !== st.modalidad) return false;
-        if (st.precio === "gratis" && e.gratis !== true) return false;
-        if (st.precio === "pago" && e.gratis !== false) return false;
-        if (temasSel.length && !(e.temas || []).some(function (x) { return st.temas[x]; })) return false;
+        if (st.tema && (e.temas || []).indexOf(st.tema) < 0) return false;
         for (var i = 0; i < pal.length; i++) if (e._txt.indexOf(pal[i]) < 0) return false;
         return true;
       });
@@ -297,9 +292,6 @@
     function $(sel) { return raiz.querySelector(sel); }
     function pintar() {
       var lista = filtrar();
-      var hay = st.texto || st.lugar || st.fecha || st.modalidad || st.precio || Object.keys(st.temas).length;
-      $("[data-limpiar]").hidden = !hay;
-      $("[data-res]").textContent = t.eventos(lista.length);
       [].forEach.call(raiz.querySelectorAll(".sva-sel"), function (s) { s.classList.toggle("on", !!s.value); });
       var cont = $("[data-lista]");
       if (!lista.length) {
@@ -331,9 +323,10 @@
         [].forEach.call(raiz.querySelectorAll(".sva-menu.on"), function (m) { if (!el || m.getAttribute("data-menu-de") !== el.getAttribute("data-menu")) m.classList.remove("on"); });
         if (!el) return;
         if (el.hasAttribute("data-tema")) {
-          var x = el.getAttribute("data-tema"); if (st.temas[x]) delete st.temas[x]; else st.temas[x] = 1;
-          [].forEach.call(raiz.querySelectorAll(".sva-chip"), function (c) { c.setAttribute("aria-pressed", !!st.temas[c.getAttribute("data-tema")]); });
+          st.tema = el.getAttribute("data-tema");
+          var sel = raiz.querySelector('[data-f="tema"]'); if (sel) sel.value = st.tema;
           pintar();
+          raiz.scrollIntoView({ behavior: "smooth", block: "start" });
         } else if (el.hasAttribute("data-guardar")) {
           var id = el.getAttribute("data-guardar"), i = guard.indexOf(id);
           if (i >= 0) guard.splice(i, 1); else guard.push(id);
