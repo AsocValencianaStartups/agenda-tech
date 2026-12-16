@@ -19,29 +19,6 @@ LOCATION:Feria Valencia\, Valencia
 URL:https://europeandroneoperatorsummit.com/entradas
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Whales AI en Criscolor
-DTSTART;TZID="UTC+01:00":20261216T093000
-DTEND;TZID="UTC+01:00":20261216T133000
-UID:98145f01eb5c@startupvalencia.org
-DESCRIPTION:\n\nhttps://luma.com/d851925e
-LOCATION:Paterna
-URL:https://luma.com/d851925e
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horizonte Tech 2026
-DTSTART;TZID="UTC+01:00":20261216T100000
-DTEND;TZID="UTC+01:00":20261216T133000
-UID:1c01ca7533ba@startupvalencia.org
-DESCRIPTION:Veremos usos de tecnología (que desconocíamos) aplicados a l
- as startups. Desde cómo se usa la IA en el fútbol con Alejandro Sánchez
-  para gestionar talento\, a como la tokenización de activos abre nuevas v
- ías de financiación con Cristina Carrascosa. También entrevistamos a Da
- vid Villalón\, CEO de…\n\nhttps://ceeivalencia.emprenemjunts.es/?op=14&
- n=27558
-LOCATION:Innsomnia Group\, Valencia
-URL:https://ceeivalencia.emprenemjunts.es/?op=14&n=27558
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels
 DTSTART;TZID="UTC+01:00":20261216T170000
 DTEND;TZID="UTC+01:00":20261216T183000

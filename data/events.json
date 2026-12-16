@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-16T13:29:10.637510+01:00",
- "total": 39,
+ "generado": "2026-12-16T13:32:18.162506+01:00",
+ "total": 37,
  "eventos": [
   {
    "id": "193e14ddee84",
@@ -39,81 +39,6 @@
    "en": {
     "titulo": "EDOS 2026: València hosts the European summit of drone operators and new technologies",
     "descripcion": "On 16 and 17 December 2026, Feria Valencia will host the European Drone Operator Summit (EDOS 2026), an international event bringing together professional drone operators, tech companies, manufacturers, public administrations, investors and industry specialists to…"
-   }
-  },
-  {
-   "id": "98145f01eb5c",
-   "titulo": "Whales AI en Criscolor",
-   "inicio": "2026-12-16T09:30:00+01:00",
-   "fin": "2026-12-16T13:30:00+01:00",
-   "todo_el_dia": false,
-   "sin_hora": false,
-   "url": "https://luma.com/d851925e",
-   "descripcion": "",
-   "organizador": "Juan José Hernández",
-   "lugar": null,
-   "direccion": null,
-   "ciudad": "Paterna",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": true,
-   "precio": null,
-   "idioma": "es",
-   "temas": [
-    "Inteligencia artificial"
-   ],
-   "formato": [],
-   "imagen": "https://images.lumacdn.com/uploads/t2/22038966-aa17-447c-b193-9c740df3c704.png",
-   "fuentes": [
-    "Luma – Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "Whales AI en Criscolor",
-    "descripcion": ""
-   },
-   "en": {
-    "titulo": "Whales AI at Criscolor",
-    "descripcion": ""
-   }
-  },
-  {
-   "id": "1c01ca7533ba",
-   "titulo": "Horizonte Tech 2026",
-   "inicio": "2026-12-16T10:00:00+01:00",
-   "fin": "2026-12-16T13:30:00+01:00",
-   "todo_el_dia": false,
-   "sin_hora": false,
-   "url": "https://ceeivalencia.emprenemjunts.es/?op=14&n=27558",
-   "descripcion": "Veremos usos de tecnología (que desconocíamos) aplicados a las startups. Desde cómo se usa la IA en el fútbol con Alejandro Sánchez para gestionar talento, a como la tokenización de activos abre nuevas vías de financiación con Cristina Carrascosa. También entrevistamos a David Villalón, CEO de…",
-   "organizador": null,
-   "lugar": "Innsomnia Group",
-   "direccion": "Innsomnia Group, C. de la Travesía, 15b, base 2, Poblados Marítimos, 46024 Valencia, España",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": null,
-   "precio": null,
-   "idioma": "es",
-   "temas": [
-    "Inteligencia artificial",
-    "Startups e inversión"
-   ],
-   "formato": [
-    "Taller o formación"
-   ],
-   "imagen": null,
-   "fuentes": [
-    "Calendario de Startup Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "Horizonte Tech 2026",
-    "descripcion": "Veremos usos de tecnología (que desconocíamos) aplicados a las startups. Desde cómo se usa la IA en el fútbol con Alejandro Sánchez para gestionar talento, a como la tokenización de activos abre nuevas vías de financiación con Cristina Carrascosa. También entrevistamos a David Villalón, CEO de…"
-   },
-   "en": {
-    "titulo": "Horizonte Tech 2026",
-    "descripcion": "We'll look at uses of technology (we didn't know about) applied to startups. From how AI is used in football to manage talent, with Alejandro Sánchez, to how asset tokenisation opens new funding routes, with Cristina Carrascosa. We'll also interview David Villalón, CEO of…"
    }
   },
   {
