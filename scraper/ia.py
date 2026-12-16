@@ -32,10 +32,14 @@ def preguntar(prompt: str, max_tokens: int = 6000) -> str:
         raise RuntimeError("No hay GITHUB_TOKEN ni ANTHROPIC_API_KEY")
     r = requests.post(
         "https://models.github.ai/inference/chat/completions",
-        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
+                 "Accept": "application/json", "X-GitHub-Api-Version": "2022-11-28"},
         json={"model": os.environ.get("GITHUB_MODEL", "openai/gpt-4o-mini"), "max_tokens": min(max_tokens, 4000),
               "temperature": 0.2, "messages": [{"role": "user", "content": prompt}]},
         timeout=120,
     )
     r.raise_for_status()
-    return r.json()["choices"][0]["message"]["content"]
+    try:
+        return r.json()["choices"][0]["message"]["content"]
+    except ValueError as e:
+        raise RuntimeError(f"GitHub Models respondió {r.status_code} sin JSON: {r.text[:300]!r}") from e
