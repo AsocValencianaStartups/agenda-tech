@@ -1,17 +1,17 @@
 """Traduce el título y la descripción de cada evento al español y al inglés.
 
 Así la página en español sale entera en español y la página en inglés entera en inglés.
-Usa Claude (ANTHROPIC_API_KEY). Las traducciones se guardan en data/cache_traducciones.json,
-de modo que cada evento solo se traduce una vez. Sin clave, los eventos nuevos se muestran
-en su idioma original hasta que se añada.
+Usa GitHub Models (gratis desde GitHub Actions) o Claude si hay ANTHROPIC_API_KEY (ver ia.py).
+Las traducciones se guardan en data/cache_traducciones.json, de modo que cada evento solo se
+traduce una vez. Si la IA no está disponible un día, esos eventos salen en su idioma original
+y se traducen en la siguiente actualización.
 """
 from __future__ import annotations
 
 import hashlib
 import json
-import os
 
-import requests
+from . import ia
 
 
 def clave(titulo: str, descripcion: str) -> str:
@@ -25,11 +25,9 @@ def traducir(eventos: list[dict], cache: dict) -> None:
         if k not in cache and k not in vistos:
             vistos.add(k)
             pendientes.append((k, e))
-    api = os.environ.get("ANTHROPIC_API_KEY")
-    if pendientes and api:
-        modelo = os.environ.get("ANTHROPIC_MODEL", "claude-haiku-5-5")
-        for i in range(0, len(pendientes), 15):
-            lote = pendientes[i : i + 15]
+    if pendientes and ia.disponible():
+        for i in range(0, len(pendientes), 10):
+            lote = pendientes[i : i + 10]
             entrada = [{"k": k, "titulo": e["titulo"], "descripcion": e.get("descripcion") or ""} for k, e in lote]
             prompt = (
                 "Traduce el título y la descripción de estos eventos tech al español de España y al inglés británico. "
@@ -40,21 +38,14 @@ def traducir(eventos: list[dict], cache: dict) -> None:
                 '"en": {"titulo": "...", "descripcion": "..."}}]\n\n' + json.dumps(entrada, ensure_ascii=False)
             )
             try:
-                r = requests.post(
-                    "https://api.anthropic.com/v1/messages",
-                    headers={"x-api-key": api, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-                    json={"model": modelo, "max_tokens": 8000, "messages": [{"role": "user", "content": prompt}]},
-                    timeout=120,
-                )
-                r.raise_for_status()
-                texto = r.json()["content"][0]["text"]
+                texto = ia.preguntar(prompt)
                 for d in json.loads(texto[texto.find("[") : texto.rfind("]") + 1]):
                     if d.get("k") and d.get("es") and d.get("en"):
                         cache[d["k"]] = {"es": d["es"], "en": d["en"]}
             except Exception as ex:  # noqa: BLE001
                 print(f"  ⚠ Traducción no disponible en este lote: {ex}")
     elif pendientes:
-        print(f"  ℹ {len(pendientes)} eventos sin traducir (falta ANTHROPIC_API_KEY): se muestran en su idioma original")
+        print(f"  ℹ {len(pendientes)} eventos sin traducir (IA no disponible): se muestran en su idioma original")
 
     for e in eventos:
         t = cache.get(clave(e["titulo"], e.get("descripcion") or ""))

@@ -196,12 +196,12 @@ def idioma(titulo: str, descripcion: str) -> str:
 # ───────────────────────── IA (opcional) ─────────────────────────
 
 def clasificar_con_ia(pendientes: list[dict], cache: dict) -> None:
-    """Para eventos dudosos, pregunta a Claude si son relevantes. Solo si hay ANTHROPIC_API_KEY.
+    """Para eventos dudosos, pregunta a la IA (GitHub Models gratis, o Claude) si son relevantes.
     Guarda la respuesta en `cache` (id → {relevante, temas}) para no volver a preguntar."""
-    clave = os.environ.get("ANTHROPIC_API_KEY")
-    if not clave:
+    from . import ia
+
+    if not ia.disponible():
         return
-    modelo = os.environ.get("ANTHROPIC_MODEL", "claude-haiku-5-5")
     nuevos = [e for e in pendientes if e["id"] not in cache]
     temas_validos = list(TEMAS)
     for i in range(0, len(nuevos), 30):
@@ -220,14 +220,7 @@ def clasificar_con_ia(pendientes: list[dict], cache: dict) -> None:
             'Responde solo con JSON: [{"id": "...", "relevante": true/false, "temas": ["..."]}]\n\n' + lista
         )
         try:
-            r = requests.post(
-                "https://api.anthropic.com/v1/messages",
-                headers={"x-api-key": clave, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-                json={"model": modelo, "max_tokens": 4000, "messages": [{"role": "user", "content": prompt}]},
-                timeout=90,
-            )
-            r.raise_for_status()
-            texto = r.json()["content"][0]["text"]
+            texto = ia.preguntar(prompt, 4000)
             datos = json.loads(texto[texto.find("[") : texto.rfind("]") + 1])
             for d in datos:
                 cache[str(d["id"])] = {

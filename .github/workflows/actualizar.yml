@@ -14,6 +14,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  models: read      # IA gratis de GitHub (GitHub Models) para traducir y clasificar
 
 concurrency:
   group: agenda
@@ -38,7 +39,8 @@ jobs:
 
       - name: Recoger eventos
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # opcional
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}             # GitHub Models (gratis)
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # opcional: si existe, usa Claude
         run: python -m scraper.main
 
       - name: Guardar los datos en el repositorio
