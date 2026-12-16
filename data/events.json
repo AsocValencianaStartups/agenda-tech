@@ -1,0 +1,1162 @@
+{
+ "generado": "2026-12-16T12:30:38.819940+01:00",
+ "total": 38,
+ "eventos": [
+  {
+   "id": "193e14ddee84",
+   "titulo": "EDOS 2026: València acoge la cumbre europea de operadores de drones y nuevas tecnologías",
+   "inicio": "2026-12-16T09:00:00+01:00",
+   "fin": "2026-12-16T14:00:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://europeandroneoperatorsummit.com/entradas",
+   "descripcion": "Los próximos 16 y 17 de diciembre de 2026 , Feria Valencia acogerá el European Drone Operator Summit (EDOS 2026) , un encuentro internacional que reunirá a operadores profesionales de drones, empresas tecnológicas, fabricantes, administraciones públicas, inversores y especialistas del sector para…",
+   "organizador": null,
+   "lugar": "Feria Valencia",
+   "direccion": "Feria Valencia, Av. de les Fires, s/n, Pobles de l'Oest, 46035 València, Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Hardware, robótica e industria"
+   ],
+   "formato": [
+    "Networking",
+    "Taller o formación"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "98145f01eb5c",
+   "titulo": "Whales AI en Criscolor",
+   "inicio": "2026-12-16T09:30:00+01:00",
+   "fin": "2026-12-16T13:30:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://luma.com/d851925e",
+   "descripcion": "",
+   "organizador": "Juan José Hernández",
+   "lugar": null,
+   "direccion": null,
+   "ciudad": "Paterna",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Inteligencia artificial"
+   ],
+   "formato": [],
+   "imagen": "https://images.lumacdn.com/uploads/t2/22038966-aa17-447c-b193-9c740df3c704.png",
+   "fuentes": [
+    "Luma – Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "1c01ca7533ba",
+   "titulo": "Horizonte Tech 2026",
+   "inicio": "2026-12-16T10:00:00+01:00",
+   "fin": "2026-12-16T13:30:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://ceeivalencia.emprenemjunts.es/?op=14&n=27558",
+   "descripcion": "Veremos usos de tecnología (que desconocíamos) aplicados a las startups. Desde cómo se usa la IA en el fútbol con Alejandro Sánchez para gestionar talento, a como la tokenización de activos abre nuevas vías de financiación con Cristina Carrascosa. También entrevistamos a David Villalón, CEO de…",
+   "organizador": null,
+   "lugar": "Innsomnia Group",
+   "direccion": "Innsomnia Group, C. de la Travesía, 15b, base 2, Poblados Marítimos, 46024 Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Inteligencia artificial",
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Taller o formación"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "a99f5f508f8e",
+   "titulo": "Foro de Inversión de Angels",
+   "inicio": "2026-12-16T17:00:00+01:00",
+   "fin": "2026-12-16T18:30:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.angelscapital.es/foro-de-inversion-de-angels/",
+   "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…",
+   "organizador": null,
+   "lugar": "Lanzadera",
+   "direccion": "Lanzadera, La Marina de, Edificio Lanzadera, C. Mlle. de la Aduana, s/n, Poblados Marítimos, 46024 Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Charla o mesa redonda",
+    "Demo day o pitch"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": "ed183f3aec"
+  },
+  {
+   "id": "7728422b6d27",
+   "titulo": "Entrepreneur Rooftop Bar Networking",
+   "inicio": "2026-12-16T20:00:00+01:00",
+   "fin": null,
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/valencia-entrepreneurs/events/317597386/",
+   "descripcion": "Hello fellow Valencia Entrepreneurs! We will be hosting a networking event this week at the amazing Palau Alameda. For those of you who have not been there, it has a great (and huge) rooftop bar with a view of the park. Come for drinks and to hang out with other entrepreneurs and business owners…",
+   "organizador": "Valencia Entrepreneurs",
+   "lugar": "Palau Alameda",
+   "direccion": "Carrer de Muñoz Seca, 2",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Networking"
+   ],
+   "imagen": "https://secure.meetupstatic.com/photos/event/3/4/9/a/highres_506053466.jpeg",
+   "fuentes": [
+    "Meetup – Negocios Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "641495579c80",
+   "titulo": "Automatiza tu presencia digital",
+   "inicio": "2026-12-17T18:30:00+01:00",
+   "fin": "2026-12-17T20:30:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://luma.com/94q58p9q",
+   "descripcion": "",
+   "organizador": "V-IA",
+   "lugar": "CISMA",
+   "direccion": "CISMA, C/ de la Trinitat, 10, La Saïdia, 46009 València, Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Inteligencia artificial"
+   ],
+   "formato": [],
+   "imagen": "https://images.lumacdn.com/uploads/dn/64f6e440-06ba-4622-80ea-ec569984d14c.png",
+   "fuentes": [
+    "Luma – Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "e64e3e7190ec",
+   "titulo": "Investing in AI Stocks: Too Late, or Is Now The Time?",
+   "inicio": "2026-12-17T18:30:00+01:00",
+   "fin": null,
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/finance-valencia/events/317657560/",
+   "descripcion": "\"They Don't Ring A Bell At The Top\" - Old Wall Street saying. Artificial Intelligence has been the driving theme for stock market returns for the last 4 years. And yet, the biggest AI stocks have been wobbling the last few months. Between the Anthropic and SpaceX's IPOs, the Jensen Huang saga at…",
+   "organizador": "Finance Valencia",
+   "lugar": "ExpresHub coworking",
+   "direccion": "Carrer de l'Alcalde Cano Coloma, 4, Camins al Grau, 46022 València, Valencia, Spain",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Inteligencia artificial",
+    "Startups e inversión"
+   ],
+   "formato": [],
+   "imagen": "https://secure.meetupstatic.com/photos/event/8/d/8/2/highres_537396226.jpeg",
+   "fuentes": [
+    "Meetup – Negocios Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "aa6f99eada4c",
+   "titulo": "Awakatech #31 | Lo que guardan los sistemas y las palabras",
+   "inicio": "2026-12-17T18:45:00+01:00",
+   "fin": "2026-12-17T21:00:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/awakatech/events/317670829/",
+   "descripcion": "¡Cerramos 2026 por todo lo alto con la última edición de Awakatech del año! Y antes de las vacaciones, toca quedarse con lo que realmente merece la pena \"guardar\". El próximo jueves 17 de diciembre cerramos temporada con \"Lo que guardan los sistemas y las palabras\". Dos charlas que parten de…",
+   "organizador": "Awakatech",
+   "lugar": "Pl. d'Amèrica, 2",
+   "direccion": "Pl. d'Amèrica, 2",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Inteligencia artificial",
+    "Desarrollo de software"
+   ],
+   "formato": [
+    "Charla o mesa redonda"
+   ],
+   "imagen": "https://secure.meetupstatic.com/photos/event/c/e/e/e/highres_537592974.jpeg",
+   "fuentes": [
+    "Awakatech",
+    "Meetup – Tecnología Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "27550374865a",
+   "titulo": "Founders Running Club :: Valencia",
+   "inicio": "2026-12-19T09:00:00+01:00",
+   "fin": "2026-12-19T11:30:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://luma.com/founders-qty6",
+   "descripcion": "",
+   "organizador": "Founders Running Club",
+   "lugar": "Sam's Café",
+   "direccion": "Sam's Café, C/ del Cronista Carreres, 4, Ciutat Vella, 46003 València, Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [],
+   "imagen": "https://images.lumacdn.com/uploads/n2/816ec883-0cae-4e01-aa9a-9ce32965715d.jpg",
+   "fuentes": [
+    "Luma – Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "844115c17f73",
+   "titulo": "Tuesday Artificial Intelligence Talks for Digital Nomads & Expats",
+   "inicio": "2026-12-22T00:00:00+01:00",
+   "fin": null,
+   "todo_el_dia": true,
+   "sin_hora": true,
+   "url": "https://www.eventbrite.es/e/tuesday-artificial-intelligence-talks-for-digital-nomads-expats-tickets-2006071345396",
+   "descripcion": "Chill with fellow digital nomads and expats while diving into the latest AI trends and ideas.",
+   "organizador": null,
+   "lugar": "MR Cafe",
+   "direccion": "6 Plaça d'Espanya, 46007, València",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Inteligencia artificial"
+   ],
+   "formato": [
+    "Charla o mesa redonda"
+   ],
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199343261%2F1170861657193%2F1%2Foriginal.20261207-163752?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=28e7377e8ed46b6c6c97e3d6df3bdfd4",
+   "fuentes": [
+    "Eventbrite – Ciencia y tecnología Alicante",
+    "Eventbrite – Ciencia y tecnología Castellón",
+    "Eventbrite – Ciencia y tecnología Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "98a59b3a5a9a",
+   "titulo": "Martes de puertas abiertas",
+   "inicio": "2026-12-22T18:30:00+01:00",
+   "fin": "2026-12-22T20:30:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/hackerspace-valencia/events/317726388/",
+   "descripcion": "Los martes cada 2 semanas, el Hackerspace Valencia celebra su jornada de puertas abiertas donde l@s soci@s se reúnen para trabajar en diferentes proyectos. Además, tod@s l@s no soci@s son bienvenid@s para conocer el espacio, la Asociación y en lo que estamos trabajando. El horario de apertura es…",
+   "organizador": "Hackerspace Valencia",
+   "lugar": "Hackerspace Valencia",
+   "direccion": "Calle Francisco Martínez, 19, bajo",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Hardware, robótica e industria"
+   ],
+   "formato": [],
+   "imagen": "https://secure.meetupstatic.com/photos/event/3/d/d/6/highres_511995830.jpeg",
+   "fuentes": [
+    "Hackerspace Valencia",
+    "Meetup – Tecnología Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "8ab0f03e86c0",
+   "titulo": "Valencia Founders Brunch",
+   "inicio": "2026-12-26T11:00:00+01:00",
+   "fin": null,
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/valencia-entrepreneurs/events/317604968/",
+   "descripcion": "Valencia Founders Brunch is an intimate monthly brunch for founders who are actively building and growing a business. (OBS: This event is not for people trying to figure out what they want to do or want to become an entrepreneur - it's for current founders) This is not a co-working session, a…",
+   "organizador": "Valencia Entrepreneurs",
+   "lugar": "La Inocente - Healthy Restaurant",
+   "direccion": "Pg. de l'Albereda, 15, El Pla del Real, 46010 València, Valencia, Spain",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Networking"
+   ],
+   "imagen": "https://secure.meetupstatic.com/photos/event/b/9/e/7/highres_536267591.jpeg",
+   "fuentes": [
+    "Meetup – Negocios Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "aa1f69f1a598",
+   "titulo": "Co-working Brunch for Founders",
+   "inicio": "2027-01-09T11:00:00+01:00",
+   "fin": null,
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/valencia-entrepreneurs/events/317347244/",
+   "descripcion": "Welcome to the tastiest co-working session in Valencia for founders! (OBS: This event is not for people trying to figure out what they want to do or want to become an entrepreneur) Working from home every day can get monotonous and isolating. That’s why we’ve created another co-working session…",
+   "organizador": "Valencia Entrepreneurs",
+   "lugar": "La Inocente - Gastrobar",
+   "direccion": "Pg. de l'Albereda, 15, El Pla del Real, 46010 València, Valencia, Spain",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Networking",
+    "Congreso o feria"
+   ],
+   "imagen": "https://secure.meetupstatic.com/photos/event/a/5/d/6/highres_536082454.jpeg",
+   "fuentes": [
+    "Meetup – Negocios Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "41c58994f7ab",
+   "titulo": "Alicante Networking January 16 - 2027🎉",
+   "inicio": "2027-01-16T18:00:00+01:00",
+   "fin": "2027-01-16T21:00:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/alicante-tech-vibes/events/317702917/",
+   "descripcion": "ALICANTE NETWORKING — January 16 2027 🎉 Website: https://alicantetechvibes.com/ WhatsApp group: https://chat.whatsapp.com/IHlwSBJOxE6AH5NhCkAIfr Join the next edition of Alicante Tech Vibes! 🌊 After the holidays, we're back. No talks, no demos, no agenda. Just the Alicante tech community coming…",
+   "organizador": "Alicante Tech Vibes",
+   "lugar": "Mala Mama Bar",
+   "direccion": "C. Virgen de Belén, 23, 03002 Alicante, Spain",
+   "ciudad": "Alicante",
+   "provincia": "Alicante",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Networking",
+    "Charla o mesa redonda"
+   ],
+   "imagen": "https://secure.meetupstatic.com/photos/event/2/7/9/highres_537420633.jpeg",
+   "fuentes": [
+    "Alicante Tech Vibes"
+   ],
+   "serie": null
+  },
+  {
+   "id": "2aa6e8e46e43",
+   "titulo": "Foro de Inversión de Angels",
+   "inicio": "2027-01-20T17:00:00+01:00",
+   "fin": "2027-01-20T18:30:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.angelscapital.es/foro-de-inversion-de-angels/",
+   "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…",
+   "organizador": null,
+   "lugar": "Lanzadera",
+   "direccion": "Lanzadera, La Marina de, Edificio Lanzadera, C. Mlle. de la Aduana, s/n, Poblados Marítimos, 46024 Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Charla o mesa redonda",
+    "Demo day o pitch"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": "ed183f3aec"
+  },
+  {
+   "id": "6fa1c2079f5f",
+   "titulo": "AI-Native SDLC: de señales a prod!",
+   "inicio": "2027-01-25T00:00:00+01:00",
+   "fin": null,
+   "todo_el_dia": true,
+   "sin_hora": true,
+   "url": "https://www.eventbrite.es/e/ai-native-sdlc-de-senales-a-prod-tickets-2004446539558",
+   "descripcion": "Ven a descubrir cómo llevar tus proyectos AI desde la idea hasta la producción sin complicaciones.",
+   "organizador": null,
+   "lugar": "ULab",
+   "direccion": "14 Plaça de San Cristóbal, 03002, Alacant",
+   "ciudad": "Alicante",
+   "provincia": "Alicante",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Inteligencia artificial",
+    "Desarrollo de software"
+   ],
+   "formato": [],
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197371824%2F382886207445%2F1%2Foriginal.20261105-192122?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.08&fp-y=0.48&s=47d95afebe22d08d3d00cf1a72d49fff",
+   "fuentes": [
+    "Eventbrite – Ciencia y tecnología Alicante"
+   ],
+   "serie": null
+  },
+  {
+   "id": "b34e3aab1cbd",
+   "titulo": "GenAI Workshop Fest",
+   "inicio": "2027-02-04T00:00:00+01:00",
+   "fin": "2027-02-05T23:59:59+01:00",
+   "todo_el_dia": true,
+   "sin_hora": true,
+   "url": "https://dev.events/conferences/gen-ai-workshop-fest-wjpwpqj7",
+   "descripcion": "Tech masterclass in Valencia, Spain",
+   "organizador": null,
+   "lugar": "Valencia, Spain",
+   "direccion": "Valencia",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Inteligencia artificial"
+   ],
+   "formato": [
+    "Taller o formación"
+   ],
+   "imagen": "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:GenAI%2520Workshop%2520Fest,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%25204-5%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Valencia%252C%2520Spain,g_north_west,x_100,y_430/devevents-og_o00xcs.png",
+   "fuentes": [
+    "dev.events – Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "2bacae9491e9",
+   "titulo": "Foro de Inversión de Angels",
+   "inicio": "2027-02-17T17:00:00+01:00",
+   "fin": "2027-02-17T18:30:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.angelscapital.es/foro-de-inversion-de-angels/",
+   "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…",
+   "organizador": null,
+   "lugar": "Lanzadera",
+   "direccion": "Lanzadera, La Marina de, Edificio Lanzadera, C. Mlle. de la Aduana, s/n, Poblados Marítimos, 46024 Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Charla o mesa redonda",
+    "Demo day o pitch"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": "ed183f3aec"
+  },
+  {
+   "id": "bf3ae8091be9",
+   "titulo": "Powerplatform Bootcamp - Valencia 2027",
+   "inicio": "2027-02-19T00:00:00+01:00",
+   "fin": "2027-02-20T23:59:59+01:00",
+   "todo_el_dia": true,
+   "sin_hora": true,
+   "url": "https://dev.events/conferences/powerplatform-bootcamp-valencia-2027-6b0iiuz4",
+   "descripcion": "Tech conference in Valencia, Spain",
+   "organizador": null,
+   "lugar": "Valencia, Spain",
+   "direccion": "Valencia",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Tecnología e innovación"
+   ],
+   "formato": [
+    "Taller o formación",
+    "Congreso o feria"
+   ],
+   "imagen": "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Powerplatform%2520Bootcamp%2520-%2520Valencia%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%252019-20%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Valencia%252C%2520Spain,g_north_west,x_100,y_430/devevents-og_o00xcs.png",
+   "fuentes": [
+    "dev.events – Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "4525fe136f98",
+   "titulo": "Global Power Platform Bootcamp & Global AI Bootcamp - Castellón 2027",
+   "inicio": "2027-02-20T00:00:00+01:00",
+   "fin": null,
+   "todo_el_dia": true,
+   "sin_hora": true,
+   "url": "https://www.eventbrite.es/e/entradas-global-power-platform-bootcamp-global-ai-bootcamp-castellon-2027-2004278286308",
+   "descripcion": "Vente al Global Power Platform Bootcamp & Global AI Bootcamp 2027 en Castellón. Con mucha diversión y más conocimiento.",
+   "organizador": null,
+   "lugar": "Espaitec 2",
+   "direccion": "Avenida de Vicente Sos Banyat sn, 12006, Castellón",
+   "ciudad": "Castellón",
+   "provincia": "Castellón",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Inteligencia artificial",
+    "Desarrollo de software"
+   ],
+   "formato": [
+    "Taller o formación"
+   ],
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197157276%2F2988715405789%2F1%2Foriginal.20261103-100103?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.983&fp-y=0.509&s=e47a893433df5a5f53e25e2661329794",
+   "fuentes": [
+    "Eventbrite – Ciencia y tecnología Castellón",
+    "Eventbrite – Ciencia y tecnología Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "28171b252655",
+   "titulo": "Grok Build Hackathon Alicante",
+   "inicio": "2027-02-20T15:00:00+01:00",
+   "fin": "2027-02-20T19:00:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://luma.com/spacexai-yc1v",
+   "descripcion": "⚠️ IMPORTANT: LUMA REGISTRATION ONLY ⚠️ RSVP here on Meetup is not enough. Registration happens on Luma only. 👉 DM the admin for the Luma link. Your spot is only confirmed once you register on Luma. 🛠️ Grok Build Hackathon Alicante Builders, devs and makers in Alicante, come build with Grok Build…",
+   "organizador": "SpaceXSI for Alicante, Spain",
+   "lugar": "ULab",
+   "direccion": "ULab, Plaça de San Cristóbal, 14, 03002 Alacant, Alicante, España",
+   "ciudad": "Alicante",
+   "provincia": "Alicante",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Hardware, robótica e industria",
+    "Tecnología e innovación"
+   ],
+   "formato": [
+    "Hackathon"
+   ],
+   "imagen": "https://images.lumacdn.com/api-uploads/53/4a7476b6-a9a2-4d1d-a36f-7b50b4060a11.png",
+   "fuentes": [
+    "Alicante Tech Vibes",
+    "Luma – Alicante"
+   ],
+   "serie": null
+  },
+  {
+   "id": "a80202fc75a5",
+   "titulo": "Global AI Bootcamp 2027 Valencia",
+   "inicio": "2027-03-06T00:00:00+01:00",
+   "fin": null,
+   "todo_el_dia": true,
+   "sin_hora": true,
+   "url": "https://dev.events/conferences/global-ai-bootcamp-2027-valencia-7ymrqmdi",
+   "descripcion": "Tech conference in Valencia, Spain",
+   "organizador": null,
+   "lugar": "Valencia, Spain",
+   "direccion": "Valencia",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Inteligencia artificial"
+   ],
+   "formato": [
+    "Taller o formación",
+    "Congreso o feria"
+   ],
+   "imagen": "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Global%2520AI%2520Bootcamp%25202027%2520Valencia,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Mar%25206%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Valencia%252C%2520Spain,g_north_west,x_100,y_430/devevents-og_o00xcs.png",
+   "fuentes": [
+    "dev.events – Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "d48909b23363",
+   "titulo": "INTED",
+   "inicio": "2027-03-09T00:00:00+01:00",
+   "fin": "2027-03-11T23:59:59+01:00",
+   "todo_el_dia": true,
+   "sin_hora": true,
+   "url": "https://dev.events/conferences/inted-gzjoi-hd",
+   "descripcion": "Tech conference in Valencia, Spain and Online",
+   "organizador": null,
+   "lugar": "Valencia, Spain",
+   "direccion": "Valencia",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Tecnología e innovación"
+   ],
+   "formato": [
+    "Congreso o feria"
+   ],
+   "imagen": "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:INTED,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Mar%25209-11%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Valencia%252C%2520Spain%2520and%2520Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png",
+   "fuentes": [
+    "dev.events – Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "1014b57b6871",
+   "titulo": "Horizonte Tech, Innovation DAY",
+   "inicio": "2027-03-15T09:00:00+01:00",
+   "fin": "2027-03-15T14:00:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://ceeielche.emprenemjunts.es/?op=14&n=27691",
+   "descripcion": "Un encuentro dedicado a la innovación que tiene como objetivo mostrar cómo el conocimiento y la tecnología se convierten en soluciones que mejoran la competitividad de las empresas y generan valor para la sociedad . Para ello, reuniremos a empresas, startups, universidades, centros tecnológicos y…",
+   "organizador": null,
+   "lugar": "Huerto del Gato",
+   "direccion": "Huerto del Gato, Cam. del Gato, 03203 Elche, Alicante, España",
+   "ciudad": "Alicante",
+   "provincia": "Alicante",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Tecnología e innovación"
+   ],
+   "formato": [
+    "Networking",
+    "Congreso o feria"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "357666ce2a16",
+   "titulo": "Foro de Inversión de Angels",
+   "inicio": "2027-03-17T17:00:00+01:00",
+   "fin": "2027-03-17T18:30:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.angelscapital.es/foro-de-inversion-de-angels/",
+   "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…",
+   "organizador": null,
+   "lugar": "Lanzadera",
+   "direccion": "Lanzadera, La Marina de, Edificio Lanzadera, C. Mlle. de la Aduana, s/n, Poblados Marítimos, 46024 Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Charla o mesa redonda",
+    "Demo day o pitch"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": "ed183f3aec"
+  },
+  {
+   "id": "da1a81da0e56",
+   "titulo": "GenAI Summit EU",
+   "inicio": "2027-04-13T00:00:00+02:00",
+   "fin": "2027-04-14T23:59:59+02:00",
+   "todo_el_dia": true,
+   "sin_hora": true,
+   "url": "https://dev.events/conferences/gen-ai-summit-eu-h-idgnc7",
+   "descripcion": "Tech conference in Valencia, Spain",
+   "organizador": null,
+   "lugar": "Valencia, Spain",
+   "direccion": "Valencia",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Inteligencia artificial"
+   ],
+   "formato": [
+    "Congreso o feria"
+   ],
+   "imagen": "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:GenAI%2520Summit%2520EU,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Apr%252013-14%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Valencia%252C%2520Spain,g_north_west,x_100,y_430/devevents-og_o00xcs.png",
+   "fuentes": [
+    "dev.events – Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "4c4d3ad2d889",
+   "titulo": "Foro de Inversión de Angels",
+   "inicio": "2027-04-21T17:00:00+02:00",
+   "fin": "2027-04-21T18:30:00+02:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.angelscapital.es/foro-de-inversion-de-angels/",
+   "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…",
+   "organizador": null,
+   "lugar": "Lanzadera",
+   "direccion": "Lanzadera, La Marina de, Edificio Lanzadera, C. Mlle. de la Aduana, s/n, Poblados Marítimos, 46024 Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Charla o mesa redonda",
+    "Demo day o pitch"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": "ed183f3aec"
+  },
+  {
+   "id": "d0db2d57cf9f",
+   "titulo": "Spring I/O 2027",
+   "inicio": "2027-04-28T00:00:00+02:00",
+   "fin": "2027-04-30T23:59:59+02:00",
+   "todo_el_dia": true,
+   "sin_hora": true,
+   "url": "https://dev.events/conferences/spring-i-o-2027-jf4qaglb",
+   "descripcion": "Tech conference in Valencia, Spain",
+   "organizador": null,
+   "lugar": "Valencia, Spain",
+   "direccion": "Valencia",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Tecnología e innovación"
+   ],
+   "formato": [
+    "Congreso o feria"
+   ],
+   "imagen": "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Spring%2520I%252FO%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Apr%252028-30%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Valencia%252C%2520Spain,g_north_west,x_100,y_430/devevents-og_o00xcs.png",
+   "fuentes": [
+    "dev.events – Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "b3e22ad85bbd",
+   "titulo": "Foro de Inversión de Angels",
+   "inicio": "2027-05-19T17:00:00+02:00",
+   "fin": "2027-05-19T18:30:00+02:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.angelscapital.es/foro-de-inversion-de-angels/",
+   "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…",
+   "organizador": null,
+   "lugar": "Lanzadera",
+   "direccion": "Lanzadera, La Marina de, Edificio Lanzadera, C. Mlle. de la Aduana, s/n, Poblados Marítimos, 46024 Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Charla o mesa redonda",
+    "Demo day o pitch"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": "ed183f3aec"
+  },
+  {
+   "id": "45a2fea49d3e",
+   "titulo": "The Principal Dev – Masterclass for Tech Leads",
+   "inicio": "2027-05-20T00:00:00+02:00",
+   "fin": "2027-05-21T23:59:59+02:00",
+   "todo_el_dia": true,
+   "sin_hora": true,
+   "url": "https://dev.events/conferences/principal-developer-online-5-2022",
+   "descripcion": "Tech masterclass Online",
+   "organizador": null,
+   "lugar": null,
+   "direccion": null,
+   "ciudad": null,
+   "provincia": null,
+   "modalidad": "online",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Tecnología e innovación"
+   ],
+   "formato": [
+    "Taller o formación"
+   ],
+   "imagen": "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:The%2520Principal%2520Dev%2520%25E2%2580%2593%2520Masterclass%2520for%2520Tech%2520Leads,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:May%252020-21%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png",
+   "fuentes": [
+    "dev.events – Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "dd8a2d81fd10",
+   "titulo": "Drupal Developer Days Valencia 2027",
+   "inicio": "2027-05-25T00:00:00+02:00",
+   "fin": "2027-05-29T23:59:59+02:00",
+   "todo_el_dia": true,
+   "sin_hora": true,
+   "url": "https://dev.events/conferences/drupal-developer-days-valencia-2027-0zi1jeha",
+   "descripcion": "Tech conference in Valencia, Spain",
+   "organizador": null,
+   "lugar": "Valencia, Spain",
+   "direccion": "Valencia",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Desarrollo de software"
+   ],
+   "formato": [
+    "Congreso o feria"
+   ],
+   "imagen": "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Drupal%2520Developer%2520Days%2520Valencia%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:May%252025-29%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Valencia%252C%2520Spain,g_north_west,x_100,y_430/devevents-og_o00xcs.png",
+   "fuentes": [
+    "dev.events – Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "d4a194a0293c",
+   "titulo": "Foro de Inversión de Angels",
+   "inicio": "2027-06-16T17:00:00+02:00",
+   "fin": "2027-06-16T18:30:00+02:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.angelscapital.es/foro-de-inversion-de-angels/",
+   "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…",
+   "organizador": null,
+   "lugar": "Lanzadera",
+   "direccion": "Lanzadera, La Marina de, Edificio Lanzadera, C. Mlle. de la Aduana, s/n, Poblados Marítimos, 46024 Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Charla o mesa redonda",
+    "Demo day o pitch"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": "ed183f3aec"
+  },
+  {
+   "id": "197c12889021",
+   "titulo": "Startup Valencia 10th Anniversary",
+   "inicio": "2027-06-17T19:00:00+02:00",
+   "fin": "2027-06-17T22:00:00+02:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": null,
+   "descripcion": "",
+   "organizador": null,
+   "lugar": "Base 2",
+   "direccion": "Base 2, C. de la Travesía, 15B, Poblados Marítimos, 46024 Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": null
+  },
+  {
+   "id": "400998b43fdb",
+   "titulo": "Foro de Inversión de Angels",
+   "inicio": "2027-07-21T17:00:00+02:00",
+   "fin": "2027-07-21T18:30:00+02:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.angelscapital.es/foro-de-inversion-de-angels/",
+   "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…",
+   "organizador": null,
+   "lugar": "Lanzadera",
+   "direccion": "Lanzadera, La Marina de, Edificio Lanzadera, C. Mlle. de la Aduana, s/n, Poblados Marítimos, 46024 Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Charla o mesa redonda",
+    "Demo day o pitch"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": "ed183f3aec"
+  },
+  {
+   "id": "c2369bc7ce92",
+   "titulo": "Foro de Inversión de Angels",
+   "inicio": "2027-08-18T17:00:00+02:00",
+   "fin": "2027-08-18T18:30:00+02:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.angelscapital.es/foro-de-inversion-de-angels/",
+   "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…",
+   "organizador": null,
+   "lugar": "Lanzadera",
+   "direccion": "Lanzadera, La Marina de, Edificio Lanzadera, C. Mlle. de la Aduana, s/n, Poblados Marítimos, 46024 Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Charla o mesa redonda",
+    "Demo day o pitch"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": "ed183f3aec"
+  },
+  {
+   "id": "f3382f0578a0",
+   "titulo": "Foro de Inversión de Angels",
+   "inicio": "2027-09-15T17:00:00+02:00",
+   "fin": "2027-09-15T18:30:00+02:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.angelscapital.es/foro-de-inversion-de-angels/",
+   "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…",
+   "organizador": null,
+   "lugar": "Lanzadera",
+   "direccion": "Lanzadera, La Marina de, Edificio Lanzadera, C. Mlle. de la Aduana, s/n, Poblados Marítimos, 46024 Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Charla o mesa redonda",
+    "Demo day o pitch"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": "ed183f3aec"
+  },
+  {
+   "id": "d31e489b6904",
+   "titulo": "Foro de Inversión de Angels",
+   "inicio": "2027-10-20T17:00:00+02:00",
+   "fin": "2027-10-20T18:30:00+02:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.angelscapital.es/foro-de-inversion-de-angels/",
+   "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…",
+   "organizador": null,
+   "lugar": "Lanzadera",
+   "direccion": "Lanzadera, La Marina de, Edificio Lanzadera, C. Mlle. de la Aduana, s/n, Poblados Marítimos, 46024 Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Charla o mesa redonda",
+    "Demo day o pitch"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": "ed183f3aec"
+  },
+  {
+   "id": "9fdbf01e2629",
+   "titulo": "Foro de Inversión de Angels",
+   "inicio": "2027-11-17T17:00:00+01:00",
+   "fin": "2027-11-17T18:30:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.angelscapital.es/foro-de-inversion-de-angels/",
+   "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…",
+   "organizador": null,
+   "lugar": "Lanzadera",
+   "direccion": "Lanzadera, La Marina de, Edificio Lanzadera, C. Mlle. de la Aduana, s/n, Poblados Marítimos, 46024 Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Charla o mesa redonda",
+    "Demo day o pitch"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": "ed183f3aec"
+  }
+ ]
+}

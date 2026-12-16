@@ -1,0 +1,265 @@
+{
+ "generado": "2026-12-16T12:30:38.819940+01:00",
+ "fuentes": [
+  {
+   "nombre": "Calendario de Startup Valencia",
+   "tipo": "ical",
+   "ok": true,
+   "eventos": 17,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T12:30:38.819940+01:00",
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Luma – Valencia",
+   "tipo": "luma_cercanos",
+   "ok": true,
+   "eventos": 16,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T12:30:38.819940+01:00",
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Luma – Alicante",
+   "tipo": "luma_cercanos",
+   "ok": true,
+   "eventos": 3,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T12:30:38.819940+01:00",
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Luma – Castellón",
+   "tipo": "luma_cercanos",
+   "ok": true,
+   "eventos": 1,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T12:30:38.819940+01:00",
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Cowork Up Events",
+   "tipo": "ical",
+   "ok": true,
+   "eventos": 0,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": null,
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Meetup – Tecnología Valencia",
+   "tipo": "meetup_buscar",
+   "ok": true,
+   "eventos": 2,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T12:30:38.819940+01:00",
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Meetup – Negocios Valencia",
+   "tipo": "meetup_buscar",
+   "ok": true,
+   "eventos": 11,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T12:30:38.819940+01:00",
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Meetup – Tecnología Alicante",
+   "tipo": "meetup_buscar",
+   "ok": true,
+   "eventos": 1,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T12:30:38.819940+01:00",
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Meetup – Negocios Alicante",
+   "tipo": "meetup_buscar",
+   "ok": true,
+   "eventos": 3,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T12:30:38.819940+01:00",
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Meetup – Tecnología Castellón",
+   "tipo": "meetup_buscar",
+   "ok": true,
+   "eventos": 0,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": null,
+   "primer_fallo": null
+  },
+  {
+   "nombre": "VlcTechHub",
+   "tipo": "meetup_grupo",
+   "ok": true,
+   "eventos": 0,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": null,
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Valencia Codes",
+   "tipo": "meetup_grupo",
+   "ok": true,
+   "eventos": 0,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": null,
+   "primer_fallo": null
+  },
+  {
+   "nombre": "AI Tinkerers Valencia",
+   "tipo": "meetup_grupo",
+   "ok": true,
+   "eventos": 0,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": null,
+   "primer_fallo": null
+  },
+  {
+   "nombre": "HackNight Valencia",
+   "tipo": "meetup_grupo",
+   "ok": true,
+   "eventos": 0,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": null,
+   "primer_fallo": null
+  },
+  {
+   "nombre": "AWS User Group Valencia",
+   "tipo": "meetup_grupo",
+   "ok": true,
+   "eventos": 0,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": null,
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Cloud Native Valencia",
+   "tipo": "meetup_grupo",
+   "ok": true,
+   "eventos": 0,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": null,
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Tech Sisters Valencia",
+   "tipo": "meetup_grupo",
+   "ok": true,
+   "eventos": 0,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": null,
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Awakatech",
+   "tipo": "meetup_grupo",
+   "ok": true,
+   "eventos": 1,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T12:30:38.819940+01:00",
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Hackerspace Valencia",
+   "tipo": "meetup_grupo",
+   "ok": true,
+   "eventos": 1,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T12:30:38.819940+01:00",
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Alicante Tech Vibes",
+   "tipo": "meetup_grupo",
+   "ok": true,
+   "eventos": 3,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T12:30:38.819940+01:00",
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Eventbrite – Ciencia y tecnología Valencia",
+   "tipo": "eventbrite",
+   "ok": true,
+   "eventos": 7,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T12:30:38.819940+01:00",
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Eventbrite – Negocios Valencia",
+   "tipo": "eventbrite",
+   "ok": true,
+   "eventos": 8,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T12:30:38.819940+01:00",
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Eventbrite – Ciencia y tecnología Alicante",
+   "tipo": "eventbrite",
+   "ok": true,
+   "eventos": 5,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T12:30:38.819940+01:00",
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Eventbrite – Ciencia y tecnología Castellón",
+   "tipo": "eventbrite",
+   "ok": true,
+   "eventos": 6,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T12:30:38.819940+01:00",
+   "primer_fallo": null
+  },
+  {
+   "nombre": "dev.events – Valencia",
+   "tipo": "web",
+   "ok": true,
+   "eventos": 9,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": "2026-12-16T12:30:38.819940+01:00",
+   "primer_fallo": null
+  },
+  {
+   "nombre": "Espaitec (UJI)",
+   "tipo": "web",
+   "ok": true,
+   "eventos": 0,
+   "error": null,
+   "ultima_vez_ok": "2026-12-16T12:30:38.819940+01:00",
+   "ultima_vez_con_eventos": null,
+   "primer_fallo": null
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+# ─────────────────────────────────────────────────────────────
+#  FUENTES DEL CALENDARIO TECH DE LA COMUNITAT VALENCIANA
+#  Para añadir una fuente: copia un bloque, cambia los datos y guarda.
+#  Para quitarla: bórrala o pon "activa: false".
+#
+#  tipo:
+#    ical            → cualquier calendario con enlace .ics (Google Calendar, Luma, Outlook…)
+#    luma_cercanos   → todos los eventos de Luma cerca de unas coordenadas
+#    meetup_buscar   → búsqueda de Meetup por ciudad y categoría
+#    meetup_grupo    → un grupo concreto de Meetup
+#    eventbrite      → una página de búsqueda de Eventbrite
+#    web             → cualquier web que publique sus eventos con datos estándar (schema.org)
+#
+#  confianza:
+#    alta   → todo lo que publica es relevante: entra sin pasar el filtro tech
+#    normal → pasa por el filtro tech (palabras clave + IA si hay clave de Anthropic)
+# ─────────────────────────────────────────────────────────────
+
+fuentes:
+
+  # ── Calendario propio (lo que el equipo añade a mano) ──
+  - nombre: Calendario de Startup Valencia
+    tipo: ical
+    url: https://calendar.google.com/calendar/ical/ek9rre48bolt6f0t77o25ovu14%40group.calendar.google.com/public/basic.ics
+    confianza: alta
+
+  # ── Luma ──
+  - nombre: Luma – Valencia
+    tipo: luma_cercanos
+    lat: 39.4699
+    lon: -0.3763
+    confianza: normal
+  - nombre: Luma – Alicante
+    tipo: luma_cercanos
+    lat: 38.3452
+    lon: -0.4810
+    confianza: normal
+  - nombre: Luma – Castellón
+    tipo: luma_cercanos
+    lat: 39.9864
+    lon: -0.0513
+    confianza: normal
+  - nombre: Cowork Up Events
+    tipo: ical
+    url: https://api.lu.ma/ics/get?entity=calendar&id=cal-8GL7sjolwl65juk
+    confianza: alta
+
+  # ── Meetup: búsquedas por zona (Tecnología = 546, Negocios = 405) ──
+  - nombre: Meetup – Tecnología Valencia
+    tipo: meetup_buscar
+    ubicacion: es--Valencia
+    categoria: 546
+    confianza: normal
+  - nombre: Meetup – Negocios Valencia
+    tipo: meetup_buscar
+    ubicacion: es--Valencia
+    categoria: 405
+    confianza: normal
+  - nombre: Meetup – Tecnología Alicante
+    tipo: meetup_buscar
+    ubicacion: es--Alicante
+    categoria: 546
+    confianza: normal
+  - nombre: Meetup – Negocios Alicante
+    tipo: meetup_buscar
+    ubicacion: es--Alicante
+    categoria: 405
+    confianza: normal
+  - nombre: Meetup – Tecnología Castellón
+    tipo: meetup_buscar
+    ubicacion: es--Castellon de la Plana
+    categoria: 546
+    confianza: normal
+
+  # ── Meetup: grupos tech conocidos (todo lo que publican entra) ──
+  - {nombre: VlcTechHub,            tipo: meetup_grupo, grupo: vlctechhub,            confianza: alta}
+  - {nombre: Valencia Codes,        tipo: meetup_grupo, grupo: valencia-codes,        confianza: alta}
+  - {nombre: AI Tinkerers Valencia, tipo: meetup_grupo, grupo: ai-tinkerers-valencia, confianza: alta}
+  - {nombre: HackNight Valencia,    tipo: meetup_grupo, grupo: hacknight-valencia,    confianza: alta}
+  - {nombre: AWS User Group Valencia, tipo: meetup_grupo, grupo: aws-valencia,        confianza: alta}
+  - {nombre: Cloud Native Valencia, tipo: meetup_grupo, grupo: cloud-native-valencia, confianza: alta}
+  - {nombre: Tech Sisters Valencia, tipo: meetup_grupo, grupo: tech-sisters-valencia, confianza: alta}
+  - {nombre: Awakatech,             tipo: meetup_grupo, grupo: awakatech,             confianza: alta}
+  - {nombre: Hackerspace Valencia,  tipo: meetup_grupo, grupo: hackerspace-valencia,  confianza: alta}
+  - {nombre: Alicante Tech Vibes,   tipo: meetup_grupo, grupo: alicante-tech-vibes,   confianza: normal}
+
+  # ── Eventbrite (páginas /b/: las de búsqueda /d/ bloquean a GitHub) ──
+  - {nombre: Eventbrite – Ciencia y tecnología Valencia,  tipo: eventbrite, url: "https://www.eventbrite.es/b/spain--valencia/science-and-tech/", confianza: normal}
+  - {nombre: Eventbrite – Negocios Valencia,              tipo: eventbrite, url: "https://www.eventbrite.es/b/spain--valencia/business/",         confianza: normal}
+  - {nombre: Eventbrite – Ciencia y tecnología Alicante,  tipo: eventbrite, url: "https://www.eventbrite.es/b/spain--alicante/science-and-tech/", confianza: normal}
+  - {nombre: Eventbrite – Ciencia y tecnología Castellón, tipo: eventbrite, url: "https://www.eventbrite.es/b/spain--castellon-de-la-plana/science-and-tech/", confianza: normal}
+
+  # ── Webs de organizadores (si publican datos schema.org) ──
+  - {nombre: dev.events – Valencia, tipo: web, url: "https://dev.events/EU/ES/Valencia/tech", confianza: alta}
+  - {nombre: Distrito Digital CV,   tipo: web, url: "https://distritodigitalcv.es/agenda/",   confianza: alta, activa: false}  # certificado caducado (dic 2026)
+  - {nombre: Espaitec (UJI),        tipo: web, url: "https://espaitec.uji.es/eventos/",       confianza: normal}
+
+# Organizadores o palabras que nunca deben aparecer (competidores de VDS, etc.)
+excluir:
+  - Slush
+  - 4YFN
+  - Web Summit
+  - South Summit
+  - Startup Grind
+  - Tech Barcelona
+  - Elevating Your Potential   # serie de networking genérico que satura Eventbrite
+  - eXpgo                      # masterclasses de una inmobiliaria

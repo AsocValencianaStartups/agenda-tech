@@ -1,0 +1,232 @@
+"""Recoge los eventos de todas las fuentes y genera data/events.json, data/events.ics y data/estado.json.
+
+Uso:  python -m scraper.main
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+import sys
+from datetime import datetime, timedelta
+from difflib import SequenceMatcher
+from pathlib import Path
+
+import yaml
+
+from .clasificar import clasificar_con_ia, idioma, sin_acentos, temas_y_formatos, ubicar
+from .fetchers import LECTORES, TZ
+
+RAIZ = Path(__file__).resolve().parent.parent
+DATOS = RAIZ / "data"
+MESES_VISTA = 12          # hasta cuándo se muestran eventos futuros
+UMBRAL_TECH = 3           # puntos mínimos del filtro por palabras clave
+
+
+def cargar_json(ruta: Path, defecto):
+    try:
+        return json.loads(ruta.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return defecto
+
+
+def id_evento(titulo: str, inicio: datetime) -> str:
+    base = re.sub(r"[^a-z0-9]+", " ", sin_acentos(titulo)).strip() + "|" + inicio.astimezone(TZ).strftime("%Y-%m-%d")
+    return hashlib.sha1(base.encode()).hexdigest()[:12]
+
+
+_RELLENO = re.compile(
+    r"^\s*((m[aá]s informaci[oó]n|toda la informaci[oó]n y la inscripci[oó]n|inscr[ií]bete|inscribirse|"
+    r"registrarse|reg[ií]strate|more info|info)( aqu[ií])?[\s!:.,]*(https?://\S+)?[\s!:.,]*)+",
+    re.I,
+)
+
+
+def resumen(texto: str, n: int = 300) -> str:
+    texto = re.sub(r"\s+", " ", texto or "").strip()
+    texto = _RELLENO.sub("", texto).strip()
+    return texto if len(texto) <= n else texto[: n - 1].rsplit(" ", 1)[0] + "…"
+
+
+def parecidos(a: dict, b: dict) -> bool:
+    if a["inicio"][:10] != b["inicio"][:10]:
+        return False
+    ta = re.sub(r"[^a-z0-9 ]", "", sin_acentos(a["titulo"]))
+    tb = re.sub(r"[^a-z0-9 ]", "", sin_acentos(b["titulo"]))
+    return ta == tb or SequenceMatcher(None, ta, tb).ratio() > 0.86 or (len(ta) > 12 and (ta in tb or tb in ta))
+
+
+def fusionar(principal: dict, otro: dict) -> None:
+    for k, v in otro.items():
+        if principal.get(k) in (None, "", []) and v not in (None, "", []):
+            principal[k] = v
+    principal["fuentes"] = sorted(set(principal["fuentes"]) | set(otro["fuentes"]))
+    principal["temas"] = list(dict.fromkeys(principal["temas"] + otro["temas"]))
+
+
+def main(config: Path | None = None, datos: Path | None = None) -> int:
+    global DATOS
+    if datos:
+        DATOS = datos
+    cfg = yaml.safe_load((config or RAIZ / "sources.yaml").read_text(encoding="utf-8"))
+    excluir = [sin_acentos(x) for x in cfg.get("excluir", [])]
+    ahora = datetime.now(TZ)
+    desde, hasta = ahora - timedelta(days=1), ahora + timedelta(days=30 * MESES_VISTA)
+
+    estado_prev = {f["nombre"]: f for f in cargar_json(DATOS / "estado.json", {}).get("fuentes", [])}
+    cache_ia = cargar_json(DATOS / "cache_clasificacion.json", {})
+    estado, candidatos = [], []
+
+    for fuente in cfg["fuentes"]:
+        if fuente.get("activa") is False:
+            continue
+        nombre, tipo = fuente["nombre"], fuente["tipo"]
+        print(f"→ {nombre} ({tipo})")
+        prev = estado_prev.get(nombre, {})
+        try:
+            crudos = LECTORES[tipo](fuente, desde, hasta)
+            n = len(crudos)
+            estado.append({
+                "nombre": nombre, "tipo": tipo, "ok": True, "eventos": n, "error": None,
+                "ultima_vez_ok": ahora.isoformat(),
+                "ultima_vez_con_eventos": ahora.isoformat() if n else prev.get("ultima_vez_con_eventos"),
+                "primer_fallo": None,
+            })
+            print(f"   {n} eventos")
+        except Exception as e:  # noqa: BLE001
+            estado.append({
+                "nombre": nombre, "tipo": tipo, "ok": False, "eventos": 0, "error": str(e)[:300],
+                "ultima_vez_ok": prev.get("ultima_vez_ok"),
+                "ultima_vez_con_eventos": prev.get("ultima_vez_con_eventos"),
+                "primer_fallo": prev.get("primer_fallo") if not prev.get("ok", True) and prev.get("primer_fallo") else ahora.isoformat(),
+            })
+            print(f"   ✗ ERROR: {e}")
+            continue
+        for c in crudos:
+            c["_fuente"], c["_confianza"] = nombre, fuente.get("confianza", "normal")
+        candidatos += crudos
+
+    # ── Normalizar y filtrar ──
+    eventos, dudosos = [], []
+    for c in candidatos:
+        if not c.get("titulo") or not c.get("inicio"):
+            continue
+        inicio = c["inicio"].astimezone(TZ)
+        fin = (c.get("fin") or inicio + timedelta(hours=2)).astimezone(TZ)
+        if fin < ahora or inicio > hasta:
+            continue                                            # pasado o demasiado lejos
+        if c["_confianza"] != "alta" and re.search(r"[\u0400-\u04ff\u0600-\u06ff\u4e00-\u9fff]", c["titulo"]):
+            continue                                            # títulos en otros alfabetos (otro público)
+        texto_todo = sin_acentos(" ".join(str(c.get(k) or "") for k in ("titulo", "organizador", "descripcion")))
+        if any(x in texto_todo for x in excluir):
+            continue                                            # lista de exclusión
+        provincia, ciudad = ubicar(c.get("ciudad"), c.get("direccion") or c.get("lugar"), c.get("region"))
+        online = bool(c.get("online"))
+        if not provincia and not online and c["_confianza"] != "alta":
+            continue                                            # fuera de la Comunitat Valenciana
+        if online and c["_confianza"] != "alta":
+            continue                                            # online solo de comunidades conocidas
+        temas, formatos, puntos = temas_y_formatos(
+            c["titulo"], c.get("descripcion") or "", c.get("organizador") or "",
+            " ".join(str(c.get(k) or "") for k in ("lugar", "direccion")),
+        )
+        ev = {
+            "id": id_evento(c["titulo"], inicio),
+            "titulo": re.sub(r"\s+", " ", c["titulo"]).strip(),
+            "inicio": inicio.isoformat(),
+            "fin": fin.isoformat() if c.get("fin") else None,
+            "todo_el_dia": bool(c.get("todo_el_dia")),
+            "sin_hora": bool(c.get("sin_hora")),
+            "url": c.get("url"),
+            "descripcion": resumen(c.get("descripcion") or ""),
+            "organizador": c.get("organizador"),
+            "lugar": c.get("lugar"),
+            "direccion": c.get("direccion"),
+            "ciudad": ciudad,
+            "provincia": provincia,
+            "modalidad": "online" if online else "presencial",
+            "gratis": c.get("gratis"),
+            "precio": c.get("precio"),
+            "idioma": idioma(c["titulo"], c.get("descripcion") or ""),
+            "temas": temas or (["Tecnología e innovación"] if c["_confianza"] == "alta" else []),
+            "formato": formatos,
+            "imagen": c.get("imagen"),
+            "fuentes": [c["_fuente"]],
+            "serie": c.get("serie"),
+            "_confianza": c["_confianza"],
+            "_puntos": puntos,
+        }
+        if ev["gratis"] is None and re.search(r"\b(gratis|gratuit[oa]|free|entrada libre)\b", texto_todo):
+            ev["gratis"] = True
+        if c["_confianza"] == "alta" or puntos >= UMBRAL_TECH + 3:
+            eventos.append(ev)
+        elif puntos >= 0:
+            dudosos.append(ev)
+
+    # ── Dudosos: IA si hay clave; si no, umbral de palabras clave ──
+    clasificar_con_ia(dudosos, cache_ia)
+    for ev in dudosos:
+        veredicto = cache_ia.get(ev["id"])
+        if veredicto is not None:
+            if veredicto["relevante"]:
+                ev["temas"] = veredicto["temas"] or ev["temas"]
+                eventos.append(ev)
+        elif ev["_puntos"] >= UMBRAL_TECH and ev["temas"]:
+            eventos.append(ev)
+
+    # ── Quitar duplicados (el mismo evento publicado en varias plataformas) ──
+    eventos.sort(key=lambda e: (e["inicio"], e["_confianza"] != "alta"))
+    unicos: list[dict] = []
+    for ev in eventos:
+        igual = next((u for u in unicos if parecidos(u, ev)), None)
+        if igual:
+            fusionar(igual, ev)
+        else:
+            unicos.append(ev)
+    for ev in unicos:
+        ev.pop("_confianza", None)
+        ev.pop("_puntos", None)
+
+    # ── Guardar ──
+    DATOS.mkdir(exist_ok=True)
+    salida = {"generado": ahora.isoformat(), "total": len(unicos), "eventos": unicos}
+    (DATOS / "events.json").write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")
+    (DATOS / "events.ics").write_bytes(generar_ics(unicos))
+    (DATOS / "estado.json").write_text(
+        json.dumps({"generado": ahora.isoformat(), "fuentes": estado}, ensure_ascii=False, indent=1), encoding="utf-8"
+    )
+    (DATOS / "cache_clasificacion.json").write_text(json.dumps(cache_ia, ensure_ascii=False), encoding="utf-8")
+    print(f"\n✓ {len(unicos)} eventos publicados ({len(candidatos)} leídos de {len(estado)} fuentes)")
+    return 0
+
+
+def generar_ics(eventos: list[dict]) -> bytes:
+    from icalendar import Calendar, Event
+
+    cal = Calendar()
+    cal.add("prodid", "-//Startup Valencia//Calendario tech Comunitat Valenciana//ES")
+    cal.add("version", "2.0")
+    cal.add("x-wr-calname", "Eventos tech · Comunitat Valenciana")
+    cal.add("x-wr-timezone", "Europe/Madrid")
+    for e in eventos:
+        v = Event()
+        v.add("uid", f"{e['id']}@startupvalencia.org")
+        inicio = datetime.fromisoformat(e["inicio"])
+        if e["todo_el_dia"]:
+            v.add("dtstart", inicio.date())
+        else:
+            v.add("dtstart", inicio)
+            v.add("dtend", datetime.fromisoformat(e["fin"]) if e["fin"] else inicio + timedelta(hours=2))
+        v.add("summary", e["titulo"])
+        lugar = ", ".join(x for x in (e.get("lugar"), e.get("ciudad")) if x) or ("Online" if e["modalidad"] == "online" else "")
+        if lugar:
+            v.add("location", lugar)
+        if e.get("url"):
+            v.add("url", e["url"])
+        v.add("description", (e.get("descripcion") or "") + (f"\n\n{e['url']}" if e.get("url") else ""))
+        cal.add_component(v)
+    return cal.to_ical()
+
+
+if __name__ == "__main__":
+    sys.exit(main())
