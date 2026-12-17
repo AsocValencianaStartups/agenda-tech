@@ -137,9 +137,8 @@ SUMMARY:HUSTLE Valencia Entrepreneur Networking Event
 DTSTART;TZID="UTC+01:00":20270107T170000
 DTEND;TZID="UTC+01:00":20270107T200000
 UID:f285107415ac@startupvalencia.org
-DESCRIPTION:HUSTLE London Liverpool St Entrepreneur Networking Event\n\nht
- tps://www.eventbrite.co.uk/e/hustle-valencia-entrepreneur-networking-event
- -tickets-2000057226003
+DESCRIPTION:\n\nhttps://www.eventbrite.co.uk/e/hustle-valencia-entrepreneu
+ r-networking-event-tickets-2000057226003
 LOCATION:Café Berlín\, Valencia
 URL:https://www.eventbrite.co.uk/e/hustle-valencia-entrepreneur-networking
  -event-tickets-2000057226003
@@ -162,20 +161,18 @@ LOCATION:La Inocente - Gastrobar\, Valencia
 URL:https://www.meetup.com/valencia-entrepreneurs/events/317347244/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Alicante Networking January 16 - 2027🎉
+SUMMARY:Alicante Networking January 16 - 2027
 DTSTART;TZID="UTC+01:00":20270116T180000
 DTEND;TZID="UTC+01:00":20270116T210000
 UID:41c58994f7ab@startupvalencia.org
-DESCRIPTION:ALICANTE NETWORKING — January 16 2027 🎉 Website: https://
- alicantetechvibes.com/ WhatsApp group: https://chat.whatsapp.com/IHlwSBJOx
- E6AH5NhCkAIfr Join the next edition of Alicante Tech Vibes! 🌊 After the
-  holidays\, we're back. No talks\, no demos\, no agenda. Just the Alicante
-  tech community coming together on a Saturday evening for good drinks and 
- real conversations with the people building cool things in this city. Whet
- her you're a developer\, designer\, founder\, freelancer\, digital nomad\,
-  or just tech-curious — this one's for you. Show up\, grab a drink\, and
-  let the connections happen naturally.\n\nhttps://www.meetup.com/alicante-
- tech-vibes/events/317702917/
+DESCRIPTION:After the holidays\, we're back. No talks\, no demos\, no agen
+ da. Just the Alicante tech community coming together on a Saturday evening
+  for good drinks and real conversations with the people building cool thin
+ gs in this city. Whether you're a developer\, designer\, founder\, freelan
+ cer\, digital nomad\, or just tech-curious — this one's for you. Show up
+ \, grab a drink\, and let the connections happen naturally. The best oppor
+ tunities come from the most unexpected conversations.\n\nhttps://www.meetu
+ p.com/alicante-tech-vibes/events/317702917/
 LOCATION:Mala Mama Bar\, Alicante
 URL:https://www.meetup.com/alicante-tech-vibes/events/317702917/
 END:VEVENT
@@ -208,16 +205,6 @@ URL:https://www.eventbrite.es/e/ai-native-sdlc-de-senales-a-prod-tickets-2
  004446539558
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:GenAI Workshop Fest
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270206
-UID:b34e3aab1cbd@startupvalencia.org
-DESCRIPTION:Tech masterclass in Valencia\, Spain\n\nhttps://dev.events/con
- ferences/gen-ai-workshop-fest-wjpwpqj7
-LOCATION:Valencia\, Spain\, Valencia
-URL:https://dev.events/conferences/gen-ai-workshop-fest-wjpwpqj7
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels
 DTSTART;TZID="UTC+01:00":20270217T170000
 DTEND;TZID="UTC+01:00":20270217T183000
@@ -232,17 +219,6 @@ DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
  foro-de-inversion-de-angels/
 LOCATION:Lanzadera\, Valencia
 URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Powerplatform Bootcamp - Valencia 2027
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270221
-UID:bf3ae8091be9@startupvalencia.org
-DESCRIPTION:Tech conference in Valencia\, Spain\n\nhttps://dev.events/conf
- erences/powerplatform-bootcamp-valencia-2027-6b0iiuz4
-LOCATION:Valencia\, Spain\, Valencia
-URL:https://dev.events/conferences/powerplatform-bootcamp-valencia-2027-6b
- 0iiuz4
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Global Power Platform Bootcamp & Global AI Bootcamp - Castellón 2
@@ -263,15 +239,10 @@ SUMMARY:Grok Build Hackathon Alicante
 DTSTART;TZID="UTC+01:00":20270220T150000
 DTEND;TZID="UTC+01:00":20270220T190000
 UID:28171b252655@startupvalencia.org
-DESCRIPTION:⚠️ IMPORTANT: LUMA REGISTRATION ONLY ⚠️ RSVP here on M
- eetup is not enough. Registration happens on Luma only. 👉 DM the admin 
- for the Luma link. Your spot is only confirmed once you register on Luma. 
- 🛠️ Grok Build Hackathon Alicante Builders\, devs and makers in Alican
- te\, come build with Grok Build for an afternoon. Bring your laptop and yo
- ur ideas\, team up with other builders and ship something real. 📅 Satur
- day\, 20 February 2027 ⏰ 15:00 to 19:00 CET 📍 ULab\, Alicante Spots a
- re limited\, so DM the admin for the Luma link now 🚀 Hosted by Alicante
-  Tech Vibes\n\nhttps://luma.com/spacexai-yc1v
+DESCRIPTION:Grok Build Hackathon Alicante Builders\, devs and makers in Al
+ icante\, come build with Grok Build for an afternoon. Bring your laptop an
+ d your ideas\, team up with other builders and ship something real.\n\nhtt
+ ps://luma.com/spacexai-yc1v
 LOCATION:ULab\, Alicante
 URL:https://luma.com/spacexai-yc1v
 END:VEVENT
@@ -316,26 +287,6 @@ LOCATION:Miami Beach Convention Center\, Miami
 URL:https://emergeamericas.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Global AI Bootcamp 2027 Valencia
-DTSTART;VALUE=DATE:20270306
-UID:a80202fc75a5@startupvalencia.org
-DESCRIPTION:Tech conference in Valencia\, Spain\n\nhttps://dev.events/conf
- erences/global-ai-bootcamp-2027-valencia-7ymrqmdi
-LOCATION:Valencia\, Spain\, Valencia
-URL:https://dev.events/conferences/global-ai-bootcamp-2027-valencia-7ymrqm
- di
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:INTED
-DTSTART;VALUE=DATE:20270309
-DTEND;VALUE=DATE:20270312
-UID:d48909b23363@startupvalencia.org
-DESCRIPTION:Tech conference in Valencia\, Spain and Online\n\nhttps://dev.
- events/conferences/inted-gzjoi-hd
-LOCATION:Valencia\, Spain\, Valencia
-URL:https://dev.events/conferences/inted-gzjoi-hd
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Horizonte Tech\, Innovation DAY
 DTSTART;TZID="UTC+01:00":20270315T090000
 DTEND;TZID="UTC+01:00":20270315T140000
@@ -343,10 +294,10 @@ UID:1014b57b6871@startupvalencia.org
 DESCRIPTION:Un encuentro dedicado a la innovación que tiene como objetivo
   mostrar cómo el conocimiento y la tecnología se convierten en solucione
  s que mejoran la competitividad de las empresas y generan valor para la so
- ciedad . Para ello\, reuniremos a empresas\, startups\, universidades\, ce
- ntros tecnológicos y representantes de la Administración\, con un progra
- ma centrado en experiencias reales y oportunidades de colaboración.\n\nht
- tps://ceeielche.emprenemjunts.es/?op=14&n=27691
+ ciedad. Para ello\, reuniremos a empresas\, startups\, universidades\, cen
+ tros tecnológicos y representantes de la Administración\, con un program
+ a centrado en experiencias reales y oportunidades de colaboración.\n\nhtt
+ ps://ceeielche.emprenemjunts.es/?op=14&n=27691
 LOCATION:Huerto del Gato\, Alicante
 URL:https://ceeielche.emprenemjunts.es/?op=14&n=27691
 END:VEVENT
@@ -367,16 +318,6 @@ LOCATION:Lanzadera\, Valencia
 URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:GenAI Summit EU
-DTSTART;VALUE=DATE:20270413
-DTEND;VALUE=DATE:20270415
-UID:da1a81da0e56@startupvalencia.org
-DESCRIPTION:Tech conference in Valencia\, Spain\n\nhttps://dev.events/conf
- erences/gen-ai-summit-eu-h-idgnc7
-LOCATION:Valencia\, Spain\, Valencia
-URL:https://dev.events/conferences/gen-ai-summit-eu-h-idgnc7
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels
 DTSTART;TZID="UTC+02:00":20270421T170000
 DTEND;TZID="UTC+02:00":20270421T183000
@@ -393,16 +334,6 @@ LOCATION:Lanzadera\, Valencia
 URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Spring I/O 2027
-DTSTART;VALUE=DATE:20270428
-DTEND;VALUE=DATE:20270501
-UID:d0db2d57cf9f@startupvalencia.org
-DESCRIPTION:Tech conference in Valencia\, Spain\n\nhttps://dev.events/conf
- erences/spring-i-o-2027-jf4qaglb
-LOCATION:Valencia\, Spain\, Valencia
-URL:https://dev.events/conferences/spring-i-o-2027-jf4qaglb
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels
 DTSTART;TZID="UTC+02:00":20270519T170000
 DTEND;TZID="UTC+02:00":20270519T183000
@@ -417,27 +348,6 @@ DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
  foro-de-inversion-de-angels/
 LOCATION:Lanzadera\, Valencia
 URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Principal Dev – Masterclass for Tech Leads
-DTSTART;VALUE=DATE:20270520
-DTEND;VALUE=DATE:20270522
-UID:45a2fea49d3e@startupvalencia.org
-DESCRIPTION:Tech masterclass Online\n\nhttps://dev.events/conferences/prin
- cipal-developer-online-5-2022
-LOCATION:Online
-URL:https://dev.events/conferences/principal-developer-online-5-2022
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Drupal Developer Days Valencia 2027
-DTSTART;VALUE=DATE:20270525
-DTEND;VALUE=DATE:20270530
-UID:dd8a2d81fd10@startupvalencia.org
-DESCRIPTION:Tech conference in Valencia\, Spain\n\nhttps://dev.events/conf
- erences/drupal-developer-days-valencia-2027-0zi1jeha
-LOCATION:Valencia\, Spain\, Valencia
-URL:https://dev.events/conferences/drupal-developer-days-valencia-2027-0zi
- 1jeha
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:South Summit Madrid 2027

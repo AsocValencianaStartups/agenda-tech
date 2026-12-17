@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-17T11:23:42.459356+01:00",
- "total": 52,
+ "generado": "2026-12-17T11:59:34.970163+01:00",
+ "total": 44,
  "eventos": [
   {
    "id": "641495579c80",
@@ -34,7 +34,7 @@
     "descripcion": ""
    },
    "en": {
-    "titulo": "Automate your digital presence",
+    "titulo": "Automate Your Digital Presence",
     "descripcion": ""
    }
   },
@@ -67,12 +67,12 @@
    ],
    "serie": null,
    "es": {
-    "titulo": "Invertir en acciones de inteligencia artificial: demasiado tarde, o ahora es el tiempo?",
-    "descripcion": "\"No suenan una campana en la parte superior\" - Old Wall Street diciendo. Inteligencia Artificial ha sido el tema de conducción para las rentabilidades del mercado de valores durante los últimos 4 años. Y sin embargo, las mayores acciones de AI han estado temblando los últimos meses. Entre los IPOs de Antrópico y SpaceX, la saga de Jensen Huang en Nvidia y la reacción política a los centros de datos, parece que la burbuja está filtrando aire. ¿Y si lo es? ¿Y después? Nunca podemos decir con seguridad lo que está pasando en el mercado o lo que va a suceder después, pero el 2026 de noviembre se siente como un punto de inflexión. Lo que lleva a más preguntas que respuestas."
+    "titulo": "Invertir en acciones de IA: ¿demasiado tarde o es el momento?",
+    "descripcion": "«En la cima nadie toca la campana», dice un viejo refrán de Wall Street. La inteligencia artificial ha sido el gran motor de la bolsa en los últimos 4 años. Y, sin embargo, las grandes acciones de IA llevan meses tambaleándose. Entre las salidas a bolsa de Anthropic y SpaceX, la saga de Jensen Huang en Nvidia y el rechazo político a los centros de datos, parece que la burbuja empieza a desinflarse. ¿Y si es así? ¿Qué viene después? Nunca podemos saber con certeza qué está pasando en el mercado ni qué pasará, pero noviembre de 2026 parece un punto de inflexión. Y eso abre más preguntas que respuestas."
    },
    "en": {
-    "titulo": "Investing in AI Stocks: Too Late, or Is Now The Time?",
-    "descripcion": "\"They Don't Ring A Bell At The Top\" - Old Wall Street saying. Artificial Intelligence has been the driving theme for stock market returns for the last 4 years. And yet, the biggest AI stocks have been wobbling the last few months. Between the Anthropic and SpaceX's IPOs, the Jensen Huang saga at Nvidia, and political backlash to data centers, it seems like the bubble is leaking air. So what if it is? And what next? We can never say for sure what's happening in the market or what is going to happen next, but November 2026 feels like a turning point. Which leads to more questions than answers."
+    "titulo": "Investing in AI Stocks: Too Late, or Is Now the Time?",
+    "descripcion": "\"They don't ring a bell at the top\" – old Wall Street saying. Artificial intelligence has been the driving theme for stock market returns for the last 4 years. And yet, the biggest AI stocks have been wobbling for the last few months. Between the Anthropic and SpaceX IPOs, the Jensen Huang saga at Nvidia and the political backlash against data centres, it seems the bubble is leaking air. So what if it is? And what next? We can never say for sure what is happening in the market or what will happen next, but November 2026 feels like a turning point. Which leads to more questions than answers."
    }
   },
   {
@@ -108,11 +108,11 @@
    "serie": null,
    "es": {
     "titulo": "Awakatech #31 | Lo que guardan los sistemas y las palabras",
-    "descripcion": "¡Cerramos 2026 por todo lo alto con la última edición de Awakatech del año! Y antes de las vacaciones, toca quedarse con lo que realmente merece la pena \"guardar\". El próximo jueves 17 de diciembre cerramos temporada con \"Lo que guardan los sistemas y las palabras\". Dos charlas que parten de mundos muy distintos y llegan a la misma idea: lo importante no debería depender de que alguien se acuerde."
+    "descripcion": "¡Cerramos 2026 por todo lo alto con la última edición de Awakatech del año! Y antes de las vacaciones, toca quedarse con lo que realmente merece la pena «guardar». El jueves 17 de diciembre cerramos temporada con «Lo que guardan los sistemas y las palabras»: dos charlas que parten de mundos muy distintos y llegan a la misma idea, que lo importante no debería depender de que alguien se acuerde."
    },
    "en": {
-    "titulo": "Awakatech # 31-124; What systems and words preserve",
-    "descripcion": "We closed 2026 high with the last Awakatech edition of the year! And before the holidays, it's up to us to have what's really worth \"saving.\" Last Thursday, December 17th, we closed with \"What keeps the systems and words.\" Two talks that come from very different worlds and come up with the same idea: what's important shouldn't depend on someone to remember."
+    "titulo": "Awakatech #31 | What Systems and Words Keep",
+    "descripcion": "We're closing 2026 in style with the last Awakatech of the year! And before the holidays, it's time to hold on to what's really worth \"keeping\". On Thursday 17 December we end the season with \"What systems and words keep\": two talks that start from very different worlds and arrive at the same idea – what matters shouldn't depend on someone remembering it."
    }
   },
   {
@@ -181,11 +181,11 @@
    "serie": null,
    "es": {
     "titulo": "Martes de puertas abiertas",
-    "descripcion": "Los martes cada 2 semanas, el Hackerspace Valencia celebra su jornada de puertas abiertas donde l@s soci@s se reúnen para trabajar en diferentes proyectos. Además, tod@s l@s no soci@s son bienvenid@s para conocer el espacio, la Asociación y en lo que estamos trabajando. El horario de apertura es de 18:30 hasta las 20:30 En caso de que el martes sea festivo, el local no abrirá."
+    "descripcion": "Un martes de cada dos, Hackerspace Valencia celebra su jornada de puertas abiertas, en la que los socios y socias se reúnen para trabajar en sus proyectos. Quienes no son socios también son bienvenidos para conocer el espacio, la asociación y en qué estamos trabajando. Abrimos de 18:30 a 20:30. Si el martes es festivo, el local no abre."
    },
    "en": {
-    "titulo": "Tuesdays of open doors",
-    "descripcion": "On Tuesdays every 2 weeks, the Hackerspace Valencia celebrates its day of open doors where l's sci's come together to work on different projects. Also, tod @ s l @ s no soci @ s are good to get to know space and partnership and what we are working about. The opening hours are from 18: 30 till 20: 30 If Tuesday is public, the place will not open."
+    "titulo": "Open House Tuesdays",
+    "descripcion": "Every other Tuesday, Hackerspace Valencia holds an open day where members get together to work on their projects. Non-members are also welcome to come and see the space, the association and what we're working on. Open from 18:30 to 20:30. If the Tuesday is a public holiday, the space stays closed."
    }
   },
   {
@@ -220,8 +220,8 @@
    ],
    "serie": null,
    "es": {
-    "titulo": "Charlas de inteligencia artificial de los martes para nómadas digitales y expats",
-    "descripcion": "Relájate con otros nómadas digitales y expats mientras exploráis las últimas tendencias e ideas en IA."
+    "titulo": "Charlas de IA de los martes para nómadas digitales y expats",
+    "descripcion": "Relájate con otros nómadas digitales y expats mientras exploráis las últimas tendencias e ideas en inteligencia artificial."
    },
    "en": {
     "titulo": "Tuesday Artificial Intelligence Talks for Digital Nomads & Expats",
@@ -258,12 +258,12 @@
    ],
    "serie": null,
    "es": {
-    "titulo": "Sesión de trabajo conjunta para los empresarios",
-    "descripcion": "¡Bienvenido a la sesión de trabajo más dinámica de Valencia para empresarios! (OBS: Este evento no es para las personas que tratan de averiguar qué quieren hacer o quieren convertirse en un empresario) Trabajar desde casa todos los días puede ser monótono y aislante. Es por eso que hemos creado una sesión semanal de co-working en la que puedes liberarte de la oficina de casa, conocer gente de mente similar y lo más importante, conseguir sh\\t hecho! ¿Por qué unirse a nosotros? Conectar y colaborar: Conocer a otros empresarios, compartir experiencias y encontrar posibles colaboradores."
+    "titulo": "Sesión de coworking para emprendedores",
+    "descripcion": "¡Vuelve la sesión de coworking más dinámica de Valencia para emprendedores! (Ojo: no es un evento para quienes aún están pensando qué hacer o quieren llegar a emprender). Trabajar desde casa todos los días puede volverse monótono y solitario. Por eso hemos creado una sesión semanal de coworking para salir de casa, conocer a gente con tus mismas inquietudes y, sobre todo, sacar trabajo adelante. ¿Por qué venir? Para conectar y colaborar: conoce a otros emprendedores, comparte experiencias y encuentra posibles colaboradores."
    },
    "en": {
     "titulo": "Co-working Session for Entrepreneurs",
-    "descripcion": "Welcome back to the most dynamic co-working session in Valencia for entrepreneurs! (OBS: This event is not for people trying to figure out what they want to do or want to become an entrepreneur) Working from home every day can get monotonous and isolating. That’s why we’ve created a weekly co-working session where you can break free from the home office, meet like-minded people and most importantly, get sh\\t done! Why join us? Connect and collaborate: Meet fellow entrepreneurs, share experiences and find potential collaborators."
+    "descripcion": "Welcome back to the most dynamic co-working session in Valencia for entrepreneurs! (Note: this event is not for people still figuring out what they want to do or hoping to become entrepreneurs.) Working from home every day can get monotonous and isolating. That's why we've created a weekly co-working session where you can break free from the home office, meet like-minded people and, most importantly, get things done. Why join us? To connect and collaborate: meet fellow entrepreneurs, share experiences and find potential collaborators."
    }
   },
   {
@@ -296,12 +296,12 @@
    ],
    "serie": null,
    "es": {
-    "titulo": "Entrepreneur Rooftop Bar Networking",
-    "descripcion": "Hola compañero Valencia Entrepreneurs! Esta semana organizaremos un evento de networking en el increíble Palau Alameda. Para aquellos de ustedes que no han estado allí, tiene un gran (y enorme) bar en la azotea con vistas al parque. Ven a tomar bebidas y salir con otros empresarios y propietarios de negocios que viven en Valencia. El formato: Cada segundo miércoles del mes un montón de nosotros nos vemos en un bar y nos quedamos. ¿No bebes? ¡Está bien, yo tampoco! Sal de aquí. ¿Por qué tener un grupo sobre empresarios y propietarios de negocios?"
+    "titulo": "Networking de emprendedores en una azotea",
+    "descripcion": "¡Hola, emprendedores de Valencia! Esta semana organizamos un evento de networking en el increíble Palau Alameda. Para quien no lo conozca, tiene una gran terraza en la azotea con vistas al parque. Ven a tomar algo y a pasar un rato con otros emprendedores y empresarios que viven en Valencia. El formato: el segundo miércoles de cada mes nos juntamos en un bar a charlar. ¿No bebes alcohol? No pasa nada, yo tampoco. ¡Vente igualmente!"
    },
    "en": {
     "titulo": "Entrepreneur Rooftop Bar Networking",
-    "descripcion": "Hello fellow Valencia Entrepreneurs! We will be hosting a networking event this week at the amazing Palau Alameda. For those of you who have not been there, it has a great (and huge) rooftop bar with a view of the park. Come for drinks and to hang out with other entrepreneurs and business owners living in Valencia. The format: Every second Wednesday of the month a bunch of us meet at a bar and hang out. Don't drink? That's ok, I don't either! Come hang out. Why have a group about entrepreneurs and business owners?"
+    "descripcion": "Hello fellow Valencia entrepreneurs! This week we're hosting a networking event at the amazing Palau Alameda. For those who haven't been, it has a great (and huge) rooftop bar overlooking the park. Come for drinks and to hang out with other entrepreneurs and business owners living in Valencia. The format: every second Wednesday of the month, a group of us meets at a bar to hang out. Don't drink? That's fine, neither do I! Come along anyway."
    }
   },
   {
@@ -335,11 +335,11 @@
    "serie": null,
    "es": {
     "titulo": "Valencia Founders Brunch",
-    "descripcion": "Fundadores de Valencia Brunch es un brunch mensual íntimo para los fundadores que están construyendo activamente y creciendo un negocio. (OBS: Este evento no es para las personas que tratan de averiguar qué quieren hacer o quieren convertirse en un empresario - es para los fundadores actuales) Esta no es una sesión de co-working, una conferencia o una sala de contactos aleatorios de tarjetas de negocios. Es una pequeña mesa redonda práctica donde los fundadores se reúnen sobre una gran comida para discutir un tema de negocio relevante, intercambiar experiencias reales, tener perspectivas útiles y salir con un paso más claro."
+    "descripcion": "Valencia Founders Brunch es un brunch mensual y en grupo reducido para fundadores que están construyendo y haciendo crecer su empresa. (Ojo: no es para quienes aún están pensando qué hacer o quieren llegar a emprender, sino para fundadores en activo). No es una sesión de coworking, ni una charla, ni un intercambio de tarjetas al azar. Es una mesa redonda práctica y pequeña en la que los fundadores se reúnen en torno a buena comida para tratar un tema de negocio relevante, compartir experiencias reales, recibir perspectivas útiles y salir con un siguiente paso más claro."
    },
    "en": {
     "titulo": "Valencia Founders Brunch",
-    "descripcion": "Valencia Founders Brunch is an intimate monthly brunch for founders who are actively building and growing a business. (OBS: This event is not for people trying to figure out what they want to do or want to become an entrepreneur - it's for current founders) This is not a co-working session, a lecture or a room for random business-card networking. It is a small, practical peer roundtable where founders come together over great food to discuss one relevant business topic, exchange real experiences, get useful perspectives and leave with a clearer next step."
+    "descripcion": "Valencia Founders Brunch is an intimate monthly brunch for founders who are actively building and growing a business. (Note: this event is not for people still figuring out what they want to do or hoping to become entrepreneurs – it's for current founders.) It isn't a co-working session, a lecture or a room for random business-card swapping. It's a small, practical peer roundtable where founders come together over great food to discuss one relevant business topic, exchange real experiences, get useful perspectives and leave with a clearer next step."
    }
   },
   {
@@ -350,7 +350,7 @@
    "todo_el_dia": false,
    "sin_hora": false,
    "url": "https://www.eventbrite.co.uk/e/hustle-valencia-entrepreneur-networking-event-tickets-2000057226003",
-   "descripcion": "HUSTLE London Liverpool St Entrepreneur Networking Event",
+   "descripcion": "",
    "organizador": null,
    "lugar": "Café Berlín",
    "direccion": "Carrer de Cadis, 46006, València",
@@ -372,12 +372,12 @@
    ],
    "serie": null,
    "es": {
-    "titulo": "HUSTLE Valencia Entrepreneur Networking Event",
-    "descripcion": "HUSTLE London Liverpool St Entrepreneur Networking Event"
+    "titulo": "HUSTLE Valencia: networking para emprendedores",
+    "descripcion": ""
    },
    "en": {
     "titulo": "HUSTLE Valencia Entrepreneur Networking Event",
-    "descripcion": "HUSTLE London Liverpool St Entrepreneur Networking Event"
+    "descripcion": ""
    }
   },
   {
@@ -411,23 +411,23 @@
    ],
    "serie": null,
    "es": {
-    "titulo": "Co-working Brunch for Founders",
-    "descripcion": "¡Bienvenido a la sesión de co-working más elegante de Valencia para los fundadores! (OBS: Este evento no es para las personas que tratan de averiguar qué quieren hacer o quieren convertirse en un empresario) Trabajar desde casa todos los días puede ser monótono y aislante. Es por eso que hemos creado otra sesión de co-working en la que puedes liberarte de la oficina de casa, conocer gente de mente similar y hacer sh\\t mientras comes comida deliciosa y saludable! ¿Por qué unirse a nosotros? Conectar y colaborar: Conoce a compañeros fundadores, compartir experiencias y encontrar potenciales colaboradores."
+    "titulo": "Brunch de coworking para fundadores",
+    "descripcion": "¡Bienvenido a la sesión de coworking más sabrosa de Valencia para fundadores! (Ojo: no es un evento para quienes aún están pensando qué hacer o quieren llegar a emprender). Trabajar desde casa todos los días puede volverse monótono y solitario. Por eso hemos creado otra sesión de coworking para salir de casa, conocer a gente con tus mismas inquietudes y sacar trabajo adelante mientras disfrutas de comida rica y saludable. ¿Por qué venir? Para conectar y colaborar: conoce a otros fundadores, comparte experiencias y encuentra posibles colaboradores."
    },
    "en": {
     "titulo": "Co-working Brunch for Founders",
-    "descripcion": "Welcome to the tastiest co-working session in Valencia for founders! (OBS: This event is not for people trying to figure out what they want to do or want to become an entrepreneur) Working from home every day can get monotonous and isolating. That’s why we’ve created another co-working session where you can break free from the home office, meet like-minded people and get sh\\t done while eating delicious and healthy food! Why join us? Connect and collaborate: Meet fellow founders, share experiences and find potential collaborators."
+    "descripcion": "Welcome to the tastiest co-working session in Valencia for founders! (Note: this event is not for people still figuring out what they want to do or hoping to become entrepreneurs.) Working from home every day can get monotonous and isolating. That's why we've created another co-working session where you can break free from the home office, meet like-minded people and get things done while enjoying delicious, healthy food. Why join us? To connect and collaborate: meet fellow founders, share experiences and find potential collaborators."
    }
   },
   {
    "id": "41c58994f7ab",
-   "titulo": "Alicante Networking January 16 - 2027🎉",
+   "titulo": "Alicante Networking January 16 - 2027",
    "inicio": "2027-01-16T18:00:00+01:00",
    "fin": "2027-01-16T21:00:00+01:00",
    "todo_el_dia": false,
    "sin_hora": false,
    "url": "https://www.meetup.com/alicante-tech-vibes/events/317702917/",
-   "descripcion": "ALICANTE NETWORKING — January 16 2027 🎉 Website: https://alicantetechvibes.com/ WhatsApp group: https://chat.whatsapp.com/IHlwSBJOxE6AH5NhCkAIfr Join the next edition of Alicante Tech Vibes! 🌊 After the holidays, we're back. No talks, no demos, no agenda. Just the Alicante tech community coming together on a Saturday evening for good drinks and real conversations with the people building cool things in this city. Whether you're a developer, designer, founder, freelancer, digital nomad, or just tech-curious — this one's for you. Show up, grab a drink, and let the connections happen naturally.",
+   "descripcion": "After the holidays, we're back. No talks, no demos, no agenda. Just the Alicante tech community coming together on a Saturday evening for good drinks and real conversations with the people building cool things in this city. Whether you're a developer, designer, founder, freelancer, digital nomad, or just tech-curious — this one's for you. Show up, grab a drink, and let the connections happen naturally. The best opportunities come from the most unexpected conversations.",
    "organizador": "Alicante Tech Vibes",
    "lugar": "Mala Mama Bar",
    "direccion": "C. Virgen de Belén, 23, 03002 Alicante, Spain",
@@ -450,12 +450,12 @@
    ],
    "serie": null,
    "es": {
-    "titulo": "Alicante Networking enero 16 - 2027 enmienda",
-    "descripcion": "ALICANTE NETWORKING — enero 16 2027  inaceptable Website:https://alicantetechvibes.com/Grupo WhatsApp:https://chat.whatsapp.com/IHlwSBJOxE6AH5NhCkAIfrÚnete a la próxima edición de Alicante Tech Vibes! 🌊 Después de las vacaciones, hemos vuelto. Sin charlas, sin demos, sin agenda. Sólo la comunidad tecnológica de Alicante se reúne el sábado por la noche para tomar buenas bebidas y conversaciones reales con la gente construyendo cosas geniales en esta ciudad. Ya sea desarrollador, diseñador, fundador, freelancer, nómada digital o simplemente tecnologia, esto es para ti. Aparece, toma una copa, y deja que las conexiones sucedan naturalmente."
+    "titulo": "Alicante Networking – 16 de enero de 2027",
+    "descripcion": "Volvemos después de las vacaciones. Sin charlas, sin demos, sin agenda: solo la comunidad tech de Alicante reunida un sábado por la tarde para tomar algo y tener conversaciones de verdad con la gente que está creando cosas interesantes en la ciudad. Tanto si eres developer, diseñador, fundador, freelance, nómada digital o simplemente te interesa la tecnología, este plan es para ti. Ven, pide algo y deja que las conexiones surjan solas. Las mejores oportunidades salen de las conversaciones más inesperadas."
    },
    "en": {
-    "titulo": "Alicante Networking January 16 - 2027🎉",
-    "descripcion": "ALICANTE NETWORKING — January 16 2027 🎉 Website: https://alicantetechvibes.com/ WhatsApp group: https://chat.whatsapp.com/IHlwSBJOxE6AH5NhCkAIfr Join the next edition of Alicante Tech Vibes! 🌊 After the holidays, we're back. No talks, no demos, no agenda. Just the Alicante tech community coming together on a Saturday evening for good drinks and real conversations with the people building cool things in this city. Whether you're a developer, designer, founder, freelancer, digital nomad, or just tech-curious — this one's for you. Show up, grab a drink, and let the connections happen naturally."
+    "titulo": "Alicante Networking – 16 January 2027",
+    "descripcion": "After the holidays, we're back. No talks, no demos, no agenda. Just the Alicante tech community coming together on a Saturday evening for good drinks and real conversations with the people building cool things in this city. Whether you're a developer, designer, founder, freelancer, digital nomad or just tech-curious, this one's for you. Show up, grab a drink and let the connections happen naturally. The best opportunities come from the most unexpected conversations."
    }
   },
   {
@@ -490,11 +490,11 @@
    "serie": "ed183f3aec",
    "es": {
     "titulo": "Foro de Inversión de Angels",
-    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados pitchean para presentar su startup en 8 minutos con un Investor Deck."
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados presentan su startup en un pitch de 8 minutos con un Investor Deck."
    },
    "en": {
-    "titulo": "Angeles Investment Forum",
-    "descripcion": "The Angels Investment Forum is a free monthly investment quote. A professional investment committee select 5 launch startups to present its businesses and needs. The third Wednesday of every month, from 17 to 18: 30, is held online. We started with a brief training session with issues of interest to investors. The entrepreneurs select pitchean to introduce their startup in 8 minutes with an Investor Deck."
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and what they need. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short training session on topics of interest to investors. Then the selected founders pitch their startup in 8 minutes with an investor deck."
    }
   },
   {
@@ -526,50 +526,12 @@
    ],
    "serie": null,
    "es": {
-    "titulo": "SDLC nativo de IA: ¡de las señales a producción!",
-    "descripcion": "Ven a descubrir cómo llevar tus proyectos de IA desde la idea hasta la producción sin complicaciones."
+    "titulo": "AI-Native SDLC: ¡de las señales a producción!",
+    "descripcion": "Ven a descubrir cómo llevar tus proyectos de IA de la idea a producción sin complicaciones."
    },
    "en": {
-    "titulo": "AI-Native SDLC: from signals to production!",
+    "titulo": "AI-Native SDLC: From Signals to Production!",
     "descripcion": "Come and find out how to take your AI projects from idea to production without the hassle."
-   }
-  },
-  {
-   "id": "b34e3aab1cbd",
-   "titulo": "GenAI Workshop Fest",
-   "inicio": "2027-02-04T00:00:00+01:00",
-   "fin": "2027-02-05T23:59:59+01:00",
-   "todo_el_dia": true,
-   "sin_hora": true,
-   "url": "https://dev.events/conferences/gen-ai-workshop-fest-wjpwpqj7",
-   "descripcion": "Tech masterclass in Valencia, Spain",
-   "organizador": null,
-   "lugar": "Valencia, Spain",
-   "direccion": "Valencia",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": null,
-   "precio": null,
-   "idioma": "es",
-   "temas": [
-    "Inteligencia artificial"
-   ],
-   "formato": [
-    "Taller o formación"
-   ],
-   "imagen": "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:GenAI%2520Workshop%2520Fest,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%25204-5%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Valencia%252C%2520Spain,g_north_west,x_100,y_430/devevents-og_o00xcs.png",
-   "fuentes": [
-    "dev.events – Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "GenAI Workshop Fest",
-    "descripcion": "Masterclass tech en Valencia"
-   },
-   "en": {
-    "titulo": "GenAI Workshop Fest",
-    "descripcion": "Tech masterclass in Valencia, Spain"
    }
   },
   {
@@ -604,50 +566,11 @@
    "serie": "ed183f3aec",
    "es": {
     "titulo": "Foro de Inversión de Angels",
-    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados pitchean para presentar su startup en 8 minutos con un Investor Deck."
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados presentan su startup en un pitch de 8 minutos con un Investor Deck."
    },
    "en": {
-    "titulo": "Angeles Investment Forum",
-    "descripcion": "The Angels Investment Forum is a free monthly investment quote. A professional investment committee select 5 launch startups to present its businesses and needs. The third Wednesday of every month, from 17 to 18: 30, is held online. We started with a brief training session with issues of interest to investors. The entrepreneurs select pitchean to introduce their startup in 8 minutes with an Investor Deck."
-   }
-  },
-  {
-   "id": "bf3ae8091be9",
-   "titulo": "Powerplatform Bootcamp - Valencia 2027",
-   "inicio": "2027-02-19T00:00:00+01:00",
-   "fin": "2027-02-20T23:59:59+01:00",
-   "todo_el_dia": true,
-   "sin_hora": true,
-   "url": "https://dev.events/conferences/powerplatform-bootcamp-valencia-2027-6b0iiuz4",
-   "descripcion": "Tech conference in Valencia, Spain",
-   "organizador": null,
-   "lugar": "Valencia, Spain",
-   "direccion": "Valencia",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": null,
-   "precio": null,
-   "idioma": "es",
-   "temas": [
-    "Tecnología e innovación"
-   ],
-   "formato": [
-    "Taller o formación",
-    "Congreso o feria"
-   ],
-   "imagen": "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Powerplatform%2520Bootcamp%2520-%2520Valencia%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Feb%252019-20%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Valencia%252C%2520Spain,g_north_west,x_100,y_430/devevents-og_o00xcs.png",
-   "fuentes": [
-    "dev.events – Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "Power Platform Bootcamp - Valencia 2027",
-    "descripcion": "Congreso tech en Valencia"
-   },
-   "en": {
-    "titulo": "Power Platform Bootcamp - Valencia 2027",
-    "descripcion": "Tech conference in Valencia, Spain"
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and what they need. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short training session on topics of interest to investors. Then the selected founders pitch their startup in 8 minutes with an investor deck."
    }
   },
   {
@@ -682,11 +605,11 @@
    "serie": null,
    "es": {
     "titulo": "Global Power Platform Bootcamp & Global AI Bootcamp - Castellón 2027",
-    "descripcion": "Vente al Global Power Platform Bootcamp & Global AI Bootcamp 2027 en Castellón. Con mucha diversión y más conocimiento."
+    "descripcion": "Vente al Global Power Platform Bootcamp & Global AI Bootcamp 2027 en Castellón. Mucha diversión y aún más conocimiento."
    },
    "en": {
     "titulo": "Global Power Platform Bootcamp & Global AI Bootcamp - Castellón 2027",
-    "descripcion": "Come to the Global Power Platform Bootcamp & Global AI Bootcamp 2027 in Castellón. Lots of fun and even more learning."
+    "descripcion": "Join us at the Global Power Platform Bootcamp & Global AI Bootcamp 2027 in Castellón. Lots of fun and even more learning."
    }
   },
   {
@@ -697,7 +620,7 @@
    "todo_el_dia": false,
    "sin_hora": false,
    "url": "https://luma.com/spacexai-yc1v",
-   "descripcion": "⚠️ IMPORTANT: LUMA REGISTRATION ONLY ⚠️ RSVP here on Meetup is not enough. Registration happens on Luma only. 👉 DM the admin for the Luma link. Your spot is only confirmed once you register on Luma. 🛠️ Grok Build Hackathon Alicante Builders, devs and makers in Alicante, come build with Grok Build for an afternoon. Bring your laptop and your ideas, team up with other builders and ship something real. 📅 Saturday, 20 February 2027 ⏰ 15:00 to 19:00 CET 📍 ULab, Alicante Spots are limited, so DM the admin for the Luma link now 🚀 Hosted by Alicante Tech Vibes",
+   "descripcion": "Grok Build Hackathon Alicante Builders, devs and makers in Alicante, come build with Grok Build for an afternoon. Bring your laptop and your ideas, team up with other builders and ship something real.",
    "organizador": "SpaceXSI for Alicante, Spain",
    "lugar": "ULab",
    "direccion": "ULab, Plaça de San Cristóbal, 14, 03002 Alacant, Alicante, España",
@@ -722,11 +645,11 @@
    "serie": null,
    "es": {
     "titulo": "Grok Build Hackathon Alicante",
-    "descripcion": "IMPORTANTE: LA REGISTRACIÓN DE LUMA SOLO RESUMEN LVP aquí en Meetup no es suficiente. El registro solo ocurre en Luma. Ø DM el administrador para el enlace Luma. Tu lugar solo se confirma una vez que te registras en Luma. 🛠pping Grok Build Hackathon Alicante Builders, devs and makers in Alicante, vienen a construir con Grok Build para una tarde. Trae tu laptop y tus ideas, equipo con otros constructores y envía algo real. 📅 Sábado, 20 Febrero 2027 ⏰ 15:00 a 19:00 CET 📍 ULab, Alicante Spots son limitados, por lo que DM el administrador para el enlace Luma ahora 🚀 Hosted by Alicante Tech Vibes"
+    "descripcion": "Builders, developers y makers de Alicante: venid a construir con Grok Build durante una tarde. Trae tu portátil y tus ideas, forma equipo con otros builders y lanza algo real."
    },
    "en": {
     "titulo": "Grok Build Hackathon Alicante",
-    "descripcion": "⚠️ IMPORTANT: LUMA REGISTRATION ONLY ⚠️ RSVP here on Meetup is not enough. Registration happens on Luma only. 👉 DM the admin for the Luma link. Your spot is only confirmed once you register on Luma. 🛠️ Grok Build Hackathon Alicante Builders, devs and makers in Alicante, come build with Grok Build for an afternoon. Bring your laptop and your ideas, team up with other builders and ship something real. 📅 Saturday, 20 February 2027 ⏰ 15:00 to 19:00 CET 📍 ULab, Alicante Spots are limited, so DM the admin for the Luma link now 🚀 Hosted by Alicante Tech Vibes"
+    "descripcion": "Builders, devs and makers in Alicante, come and build with Grok Build for an afternoon. Bring your laptop and your ideas, team up with other builders and ship something real."
    }
   },
   {
@@ -879,83 +802,6 @@
    }
   },
   {
-   "id": "a80202fc75a5",
-   "titulo": "Global AI Bootcamp 2027 Valencia",
-   "inicio": "2027-03-06T00:00:00+01:00",
-   "fin": null,
-   "todo_el_dia": true,
-   "sin_hora": true,
-   "url": "https://dev.events/conferences/global-ai-bootcamp-2027-valencia-7ymrqmdi",
-   "descripcion": "Tech conference in Valencia, Spain",
-   "organizador": null,
-   "lugar": "Valencia, Spain",
-   "direccion": "Valencia",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": null,
-   "precio": null,
-   "idioma": "es",
-   "temas": [
-    "Inteligencia artificial"
-   ],
-   "formato": [
-    "Taller o formación",
-    "Congreso o feria"
-   ],
-   "imagen": "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Global%2520AI%2520Bootcamp%25202027%2520Valencia,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Mar%25206%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Valencia%252C%2520Spain,g_north_west,x_100,y_430/devevents-og_o00xcs.png",
-   "fuentes": [
-    "dev.events – Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "Global AI Bootcamp 2027 Valencia",
-    "descripcion": "Congreso tech en Valencia"
-   },
-   "en": {
-    "titulo": "Global AI Bootcamp 2027 Valencia",
-    "descripcion": "Tech conference in Valencia, Spain"
-   }
-  },
-  {
-   "id": "d48909b23363",
-   "titulo": "INTED",
-   "inicio": "2027-03-09T00:00:00+01:00",
-   "fin": "2027-03-11T23:59:59+01:00",
-   "todo_el_dia": true,
-   "sin_hora": true,
-   "url": "https://dev.events/conferences/inted-gzjoi-hd",
-   "descripcion": "Tech conference in Valencia, Spain and Online",
-   "organizador": null,
-   "lugar": "Valencia, Spain",
-   "direccion": "Valencia",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": null,
-   "precio": null,
-   "idioma": "en",
-   "temas": [
-    "Tecnología e innovación"
-   ],
-   "formato": [
-    "Congreso o feria"
-   ],
-   "imagen": "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:INTED,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Mar%25209-11%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Valencia%252C%2520Spain%2520and%2520Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png",
-   "fuentes": [
-    "dev.events – Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "INTED",
-    "descripcion": "Congreso tech en Valencia y online"
-   },
-   "en": {
-    "titulo": "INTED",
-    "descripcion": "Tech conference in Valencia, Spain and online"
-   }
-  },
-  {
    "id": "1014b57b6871",
    "titulo": "Horizonte Tech, Innovation DAY",
    "inicio": "2027-03-15T09:00:00+01:00",
@@ -963,7 +809,7 @@
    "todo_el_dia": false,
    "sin_hora": false,
    "url": "https://ceeielche.emprenemjunts.es/?op=14&n=27691",
-   "descripcion": "Un encuentro dedicado a la innovación que tiene como objetivo mostrar cómo el conocimiento y la tecnología se convierten en soluciones que mejoran la competitividad de las empresas y generan valor para la sociedad . Para ello, reuniremos a empresas, startups, universidades, centros tecnológicos y representantes de la Administración, con un programa centrado en experiencias reales y oportunidades de colaboración.",
+   "descripcion": "Un encuentro dedicado a la innovación que tiene como objetivo mostrar cómo el conocimiento y la tecnología se convierten en soluciones que mejoran la competitividad de las empresas y generan valor para la sociedad. Para ello, reuniremos a empresas, startups, universidades, centros tecnológicos y representantes de la Administración, con un programa centrado en experiencias reales y oportunidades de colaboración.",
    "organizador": null,
    "lugar": "Huerto del Gato",
    "direccion": "Huerto del Gato, Cam. del Gato, 03203 Elche, Alicante, España",
@@ -986,12 +832,12 @@
    ],
    "serie": null,
    "es": {
-    "titulo": "Horizonte Tech, Innovation DAY",
-    "descripcion": "Un encuentro dedicado a la innovación que tiene como objetivo mostrar cómo el conocimiento y la tecnología se convierten en soluciones que mejoran la competitividad de las empresas y generan valor para la sociedad . Para ello, reuniremos a empresas, startups, universidades, centros tecnológicos y representantes de la Administración, con un programa centrado en experiencias reales y oportunidades de colaboración."
+    "titulo": "Horizonte Tech, Innovation Day",
+    "descripcion": "Un encuentro dedicado a la innovación que busca mostrar cómo el conocimiento y la tecnología se convierten en soluciones que mejoran la competitividad de las empresas y generan valor para la sociedad. Para ello, reuniremos a empresas, startups, universidades, centros tecnológicos y representantes de la Administración, con un programa centrado en experiencias reales y oportunidades de colaboración."
    },
    "en": {
-    "titulo": "Horizon Tech, Innovation DAY",
-    "descripcion": "A meeting dedicated to innovation that aims to show how knowledge and technologies become solutions that improve the competitiveness of businesses and generate value for society. To that end, we will bring together companies, startups, universities, technological centers and government representatives with a program focused on real experiences and opportunities for collaboration."
+    "titulo": "Horizonte Tech, Innovation Day",
+    "descripcion": "An event dedicated to innovation that aims to show how knowledge and technology become solutions that make companies more competitive and create value for society. It will bring together companies, startups, universities, technology centres and public administration representatives, with a programme focused on real experiences and opportunities for collaboration."
    }
   },
   {
@@ -1026,49 +872,11 @@
    "serie": "ed183f3aec",
    "es": {
     "titulo": "Foro de Inversión de Angels",
-    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados pitchean para presentar su startup en 8 minutos con un Investor Deck."
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados presentan su startup en un pitch de 8 minutos con un Investor Deck."
    },
    "en": {
-    "titulo": "Angeles Investment Forum",
-    "descripcion": "The Angels Investment Forum is a free monthly investment quote. A professional investment committee select 5 launch startups to present its businesses and needs. The third Wednesday of every month, from 17 to 18: 30, is held online. We started with a brief training session with issues of interest to investors. The entrepreneurs select pitchean to introduce their startup in 8 minutes with an Investor Deck."
-   }
-  },
-  {
-   "id": "da1a81da0e56",
-   "titulo": "GenAI Summit EU",
-   "inicio": "2027-04-13T00:00:00+02:00",
-   "fin": "2027-04-14T23:59:59+02:00",
-   "todo_el_dia": true,
-   "sin_hora": true,
-   "url": "https://dev.events/conferences/gen-ai-summit-eu-h-idgnc7",
-   "descripcion": "Tech conference in Valencia, Spain",
-   "organizador": null,
-   "lugar": "Valencia, Spain",
-   "direccion": "Valencia",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": null,
-   "precio": null,
-   "idioma": "es",
-   "temas": [
-    "Inteligencia artificial"
-   ],
-   "formato": [
-    "Congreso o feria"
-   ],
-   "imagen": "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:GenAI%2520Summit%2520EU,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Apr%252013-14%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Valencia%252C%2520Spain,g_north_west,x_100,y_430/devevents-og_o00xcs.png",
-   "fuentes": [
-    "dev.events – Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "GenAI Summit EU",
-    "descripcion": "Congreso tech en Valencia"
-   },
-   "en": {
-    "titulo": "GenAI Summit EU",
-    "descripcion": "Tech conference in Valencia, Spain"
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and what they need. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short training session on topics of interest to investors. Then the selected founders pitch their startup in 8 minutes with an investor deck."
    }
   },
   {
@@ -1103,49 +911,11 @@
    "serie": "ed183f3aec",
    "es": {
     "titulo": "Foro de Inversión de Angels",
-    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados pitchean para presentar su startup en 8 minutos con un Investor Deck."
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados presentan su startup en un pitch de 8 minutos con un Investor Deck."
    },
    "en": {
-    "titulo": "Angeles Investment Forum",
-    "descripcion": "The Angels Investment Forum is a free monthly investment quote. A professional investment committee select 5 launch startups to present its businesses and needs. The third Wednesday of every month, from 17 to 18: 30, is held online. We started with a brief training session with issues of interest to investors. The entrepreneurs select pitchean to introduce their startup in 8 minutes with an Investor Deck."
-   }
-  },
-  {
-   "id": "d0db2d57cf9f",
-   "titulo": "Spring I/O 2027",
-   "inicio": "2027-04-28T00:00:00+02:00",
-   "fin": "2027-04-30T23:59:59+02:00",
-   "todo_el_dia": true,
-   "sin_hora": true,
-   "url": "https://dev.events/conferences/spring-i-o-2027-jf4qaglb",
-   "descripcion": "Tech conference in Valencia, Spain",
-   "organizador": null,
-   "lugar": "Valencia, Spain",
-   "direccion": "Valencia",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": null,
-   "precio": null,
-   "idioma": "es",
-   "temas": [
-    "Tecnología e innovación"
-   ],
-   "formato": [
-    "Congreso o feria"
-   ],
-   "imagen": "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Spring%2520I%252FO%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Apr%252028-30%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Valencia%252C%2520Spain,g_north_west,x_100,y_430/devevents-og_o00xcs.png",
-   "fuentes": [
-    "dev.events – Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "Spring I/O 2027",
-    "descripcion": "Congreso tech en Valencia"
-   },
-   "en": {
-    "titulo": "Spring I/O 2027",
-    "descripcion": "Tech conference in Valencia, Spain"
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and what they need. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short training session on topics of interest to investors. Then the selected founders pitch their startup in 8 minutes with an investor deck."
    }
   },
   {
@@ -1180,87 +950,11 @@
    "serie": "ed183f3aec",
    "es": {
     "titulo": "Foro de Inversión de Angels",
-    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados pitchean para presentar su startup en 8 minutos con un Investor Deck."
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados presentan su startup en un pitch de 8 minutos con un Investor Deck."
    },
    "en": {
-    "titulo": "Angeles Investment Forum",
-    "descripcion": "The Angels Investment Forum is a free monthly investment quote. A professional investment committee select 5 launch startups to present its businesses and needs. The third Wednesday of every month, from 17 to 18: 30, is held online. We started with a brief training session with issues of interest to investors. The entrepreneurs select pitchean to introduce their startup in 8 minutes with an Investor Deck."
-   }
-  },
-  {
-   "id": "45a2fea49d3e",
-   "titulo": "The Principal Dev – Masterclass for Tech Leads",
-   "inicio": "2027-05-20T00:00:00+02:00",
-   "fin": "2027-05-21T23:59:59+02:00",
-   "todo_el_dia": true,
-   "sin_hora": true,
-   "url": "https://dev.events/conferences/principal-developer-online-5-2022",
-   "descripcion": "Tech masterclass Online",
-   "organizador": null,
-   "lugar": null,
-   "direccion": null,
-   "ciudad": null,
-   "provincia": null,
-   "modalidad": "online",
-   "gratis": null,
-   "precio": null,
-   "idioma": "en",
-   "temas": [
-    "Tecnología e innovación"
-   ],
-   "formato": [
-    "Taller o formación"
-   ],
-   "imagen": "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:The%2520Principal%2520Dev%2520%25E2%2580%2593%2520Masterclass%2520for%2520Tech%2520Leads,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:May%252020-21%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png",
-   "fuentes": [
-    "dev.events – Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "The Principal Dev – Masterclass para tech leads",
-    "descripcion": "Masterclass tech online"
-   },
-   "en": {
-    "titulo": "The Principal Dev – Masterclass for Tech Leads",
-    "descripcion": "Tech masterclass online"
-   }
-  },
-  {
-   "id": "dd8a2d81fd10",
-   "titulo": "Drupal Developer Days Valencia 2027",
-   "inicio": "2027-05-25T00:00:00+02:00",
-   "fin": "2027-05-29T23:59:59+02:00",
-   "todo_el_dia": true,
-   "sin_hora": true,
-   "url": "https://dev.events/conferences/drupal-developer-days-valencia-2027-0zi1jeha",
-   "descripcion": "Tech conference in Valencia, Spain",
-   "organizador": null,
-   "lugar": "Valencia, Spain",
-   "direccion": "Valencia",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": null,
-   "precio": null,
-   "idioma": "es",
-   "temas": [
-    "Desarrollo de software"
-   ],
-   "formato": [
-    "Congreso o feria"
-   ],
-   "imagen": "https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Drupal%2520Developer%2520Days%2520Valencia%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:May%252025-29%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Valencia%252C%2520Spain,g_north_west,x_100,y_430/devevents-og_o00xcs.png",
-   "fuentes": [
-    "dev.events – Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "Drupal Developer Days Valencia 2027",
-    "descripcion": "Congreso tech en Valencia"
-   },
-   "en": {
-    "titulo": "Drupal Developer Days Valencia 2027",
-    "descripcion": "Tech conference in Valencia, Spain"
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and what they need. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short training session on topics of interest to investors. Then the selected founders pitch their startup in 8 minutes with an investor deck."
    }
   },
   {
@@ -1408,11 +1102,11 @@
    "serie": "ed183f3aec",
    "es": {
     "titulo": "Foro de Inversión de Angels",
-    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados pitchean para presentar su startup en 8 minutos con un Investor Deck."
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados presentan su startup en un pitch de 8 minutos con un Investor Deck."
    },
    "en": {
-    "titulo": "Angeles Investment Forum",
-    "descripcion": "The Angels Investment Forum is a free monthly investment quote. A professional investment committee select 5 launch startups to present its businesses and needs. The third Wednesday of every month, from 17 to 18: 30, is held online. We started with a brief training session with issues of interest to investors. The entrepreneurs select pitchean to introduce their startup in 8 minutes with an Investor Deck."
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and what they need. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short training session on topics of interest to investors. Then the selected founders pitch their startup in 8 minutes with an investor deck."
    }
   },
   {
@@ -1443,7 +1137,7 @@
    ],
    "serie": null,
    "es": {
-    "titulo": "10º aniversario de Startup Valencia",
+    "titulo": "10.º aniversario de Startup Valencia",
     "descripcion": ""
    },
    "en": {
@@ -1483,11 +1177,11 @@
    "serie": "ed183f3aec",
    "es": {
     "titulo": "Foro de Inversión de Angels",
-    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados pitchean para presentar su startup en 8 minutos con un Investor Deck."
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados presentan su startup en un pitch de 8 minutos con un Investor Deck."
    },
    "en": {
-    "titulo": "Angeles Investment Forum",
-    "descripcion": "The Angels Investment Forum is a free monthly investment quote. A professional investment committee select 5 launch startups to present its businesses and needs. The third Wednesday of every month, from 17 to 18: 30, is held online. We started with a brief training session with issues of interest to investors. The entrepreneurs select pitchean to introduce their startup in 8 minutes with an Investor Deck."
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and what they need. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short training session on topics of interest to investors. Then the selected founders pitch their startup in 8 minutes with an investor deck."
    }
   },
   {
@@ -1522,11 +1216,11 @@
    "serie": "ed183f3aec",
    "es": {
     "titulo": "Foro de Inversión de Angels",
-    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados pitchean para presentar su startup en 8 minutos con un Investor Deck."
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados presentan su startup en un pitch de 8 minutos con un Investor Deck."
    },
    "en": {
-    "titulo": "Angeles Investment Forum",
-    "descripcion": "The Angels Investment Forum is a free monthly investment quote. A professional investment committee select 5 launch startups to present its businesses and needs. The third Wednesday of every month, from 17 to 18: 30, is held online. We started with a brief training session with issues of interest to investors. The entrepreneurs select pitchean to introduce their startup in 8 minutes with an Investor Deck."
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and what they need. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short training session on topics of interest to investors. Then the selected founders pitch their startup in 8 minutes with an investor deck."
    }
   },
   {
@@ -1598,11 +1292,11 @@
    "serie": "ed183f3aec",
    "es": {
     "titulo": "Foro de Inversión de Angels",
-    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados pitchean para presentar su startup en 8 minutos con un Investor Deck."
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados presentan su startup en un pitch de 8 minutos con un Investor Deck."
    },
    "en": {
-    "titulo": "Angeles Investment Forum",
-    "descripcion": "The Angels Investment Forum is a free monthly investment quote. A professional investment committee select 5 launch startups to present its businesses and needs. The third Wednesday of every month, from 17 to 18: 30, is held online. We started with a brief training session with issues of interest to investors. The entrepreneurs select pitchean to introduce their startup in 8 minutes with an Investor Deck."
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and what they need. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short training session on topics of interest to investors. Then the selected founders pitch their startup in 8 minutes with an investor deck."
    }
   },
   {
@@ -1714,11 +1408,11 @@
    "serie": "ed183f3aec",
    "es": {
     "titulo": "Foro de Inversión de Angels",
-    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados pitchean para presentar su startup en 8 minutos con un Investor Deck."
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados presentan su startup en un pitch de 8 minutos con un Investor Deck."
    },
    "en": {
-    "titulo": "Angeles Investment Forum",
-    "descripcion": "The Angels Investment Forum is a free monthly investment quote. A professional investment committee select 5 launch startups to present its businesses and needs. The third Wednesday of every month, from 17 to 18: 30, is held online. We started with a brief training session with issues of interest to investors. The entrepreneurs select pitchean to introduce their startup in 8 minutes with an Investor Deck."
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and what they need. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short training session on topics of interest to investors. Then the selected founders pitch their startup in 8 minutes with an investor deck."
    }
   },
   {
@@ -1941,11 +1635,11 @@
    "serie": "ed183f3aec",
    "es": {
     "titulo": "Foro de Inversión de Angels",
-    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados pitchean para presentar su startup en 8 minutos con un Investor Deck."
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados presentan su startup en un pitch de 8 minutos con un Investor Deck."
    },
    "en": {
-    "titulo": "Angeles Investment Forum",
-    "descripcion": "The Angels Investment Forum is a free monthly investment quote. A professional investment committee select 5 launch startups to present its businesses and needs. The third Wednesday of every month, from 17 to 18: 30, is held online. We started with a brief training session with issues of interest to investors. The entrepreneurs select pitchean to introduce their startup in 8 minutes with an Investor Deck."
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and what they need. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short training session on topics of interest to investors. Then the selected founders pitch their startup in 8 minutes with an investor deck."
    }
   },
   {
