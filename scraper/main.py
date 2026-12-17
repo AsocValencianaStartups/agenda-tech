@@ -45,7 +45,7 @@ _RELLENO = re.compile(
 
 # «… Más información aquí» al final (era un enlace): se quita
 _RELLENO_FINAL = re.compile(
-    r"[\s.:,!-]*(m[aá]s informaci[oó]n|inscr[ií]bete|reg[ií]strate|more info|register here|sign up)( aqu[ií]| here)?[\s!:.,]*(https?://\S+)?[\s!:.,]*$",
+    r"[\s:,-]*(m[aá]s informaci[oó]n|inscr[ií]bete|reg[ií]strate|more info|register here|sign up)( aqu[ií]| here)?[\s!:.,]*(https?://\S+)?[\s!:.,]*$",
     re.I,
 )
 
