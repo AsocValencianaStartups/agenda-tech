@@ -348,18 +348,34 @@ def main(config: Path | None = None, datos: Path | None = None) -> int:
     # El título es el nombre que le da el organizador: no se traduce nunca.
     # Las descripciones solo se traducen con Claude (ANTHROPIC_API_KEY); el traductor gratuito daba textos
     # sin sentido, así que sin clave cada evento sale con su texto original en las dos páginas.
+    # 1) traducciones revisadas a mano (traducciones.yaml)  2) Claude, si hay clave  3) texto original
+    from .traducir import clave
+    revisadas = yaml.safe_load((RAIZ / "traducciones.yaml").read_text(encoding="utf-8")) if (RAIZ / "traducciones.yaml").exists() else {}
+    revisadas = revisadas or {}
     cache_tr = cargar_json(DATOS / "cache_traducciones.json", {})
-    if ia.disponible():
-        traducir([e for e in unicos if "_tr" not in e], cache_tr)
+    pendientes = [e for e in unicos if "_tr" not in e and clave(e["titulo"], e.get("descripcion") or "") not in revisadas]
+    if ia.disponible() and pendientes:
+        traducir(pendientes, cache_tr)
+    sin_traducir = []
     for ev in unicos:
         tr = ev.pop("_tr", None)
         if tr:                                                  # destacados: textos ya escritos en ES y EN
             ev["es"], ev["en"] = tr["es"], tr["en"]
             continue
+        k = clave(ev["titulo"], ev.get("descripcion") or "")
         original = {"titulo": ev["titulo"], "descripcion": ev.get("descripcion") or ""}
-        hecho = ev.get("es") if ia.disponible() else None
-        ev["es"] = {"titulo": ev["titulo"], "descripcion": limpiar((ev.get("es") or original)["descripcion"]) if hecho else original["descripcion"]}
-        ev["en"] = {"titulo": ev["titulo"], "descripcion": limpiar((ev.get("en") or original)["descripcion"]) if hecho else original["descripcion"]}
+        if k in revisadas:
+            ev["es"], ev["en"] = dict(revisadas[k]["es"]), dict(revisadas[k]["en"])
+        elif ia.disponible() and ev.get("es") and ev.get("en"):
+            ev["es"] = {"titulo": ev["es"]["titulo"], "descripcion": limpiar(ev["es"]["descripcion"])}
+            ev["en"] = {"titulo": ev["en"]["titulo"], "descripcion": limpiar(ev["en"]["descripcion"])}
+        else:
+            ev["es"], ev["en"] = dict(original), dict(original)
+            sin_traducir.append((k, ev["titulo"]))
+    if sin_traducir:
+        print(f"\n  ℹ {len(sin_traducir)} eventos sin traducción revisada (salen en su idioma original):")
+        for k, t in sin_traducir:
+            print(f"     {k}  {t}")
 
     # ── Enlaces rotos: si la página del evento no existe, se muestra «Más info próximamente» ──
     comprobar_enlaces(unicos)

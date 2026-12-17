@@ -1,0 +1,136 @@
+# ─────────────────────────────────────────────────────────────
+#  TRADUCCIONES REVISADAS (español / inglés)
+#  Cada bloque corresponde al texto original de un evento (la clave la calcula la agenda a partir
+#  del título y la descripción originales). Si el organizador cambia el texto, cambia la clave y
+#  el evento vuelve a salir en su idioma original hasta que se añada aquí la nueva traducción
+#  (o se traduce solo si existe el secreto ANTHROPIC_API_KEY).
+#  Los nombres propios (eventos, comunidades, marcas, lugares) no se traducen.
+# ─────────────────────────────────────────────────────────────
+
+"318806ff2246f9d1":
+  es: {titulo: "Automatiza tu presencia digital", descripcion: ""}
+  en: {titulo: "Automate Your Digital Presence", descripcion: ""}
+
+"4ad624cde8ad19a2":
+  es:
+    titulo: "Invertir en acciones de IA: ¿demasiado tarde o es el momento?"
+    descripcion: "«En la cima nadie toca la campana», dice un viejo refrán de Wall Street. La inteligencia artificial ha sido el gran motor de la bolsa en los últimos 4 años. Y, sin embargo, las grandes acciones de IA llevan meses tambaleándose. Entre las salidas a bolsa de Anthropic y SpaceX, la saga de Jensen Huang en Nvidia y el rechazo político a los centros de datos, parece que la burbuja empieza a desinflarse. ¿Y si es así? ¿Qué viene después? Nunca podemos saber con certeza qué está pasando en el mercado ni qué pasará, pero noviembre de 2026 parece un punto de inflexión. Y eso abre más preguntas que respuestas."
+  en:
+    titulo: "Investing in AI Stocks: Too Late, or Is Now the Time?"
+    descripcion: "\"They don't ring a bell at the top\" – old Wall Street saying. Artificial intelligence has been the driving theme for stock market returns for the last 4 years. And yet, the biggest AI stocks have been wobbling for the last few months. Between the Anthropic and SpaceX IPOs, the Jensen Huang saga at Nvidia and the political backlash against data centres, it seems the bubble is leaking air. So what if it is? And what next? We can never say for sure what is happening in the market or what will happen next, but November 2026 feels like a turning point. Which leads to more questions than answers."
+
+"30f11668ae261bbb":
+  es:
+    titulo: "Awakatech #31 | Lo que guardan los sistemas y las palabras"
+    descripcion: "¡Cerramos 2026 por todo lo alto con la última edición de Awakatech del año! Y antes de las vacaciones, toca quedarse con lo que realmente merece la pena «guardar». El jueves 17 de diciembre cerramos temporada con «Lo que guardan los sistemas y las palabras»: dos charlas que parten de mundos muy distintos y llegan a la misma idea, que lo importante no debería depender de que alguien se acuerde."
+  en:
+    titulo: "Awakatech #31 | What Systems and Words Keep"
+    descripcion: "We're closing 2026 in style with the last Awakatech of the year! And before the holidays, it's time to hold on to what's really worth \"keeping\". On Thursday 17 December we end the season with \"What systems and words keep\": two talks that start from very different worlds and arrive at the same idea – what matters shouldn't depend on someone remembering it."
+
+"b0ea5281ae64caaf":
+  es: {titulo: "Founders Running Club :: Valencia", descripcion: ""}
+  en: {titulo: "Founders Running Club :: Valencia", descripcion: ""}
+
+"c61e55f475075e07":
+  es:
+    titulo: "Martes de puertas abiertas"
+    descripcion: "Un martes de cada dos, Hackerspace Valencia celebra su jornada de puertas abiertas, en la que los socios y socias se reúnen para trabajar en sus proyectos. Quienes no son socios también son bienvenidos para conocer el espacio, la asociación y en qué estamos trabajando. Abrimos de 18:30 a 20:30. Si el martes es festivo, el local no abre."
+  en:
+    titulo: "Open House Tuesdays"
+    descripcion: "Every other Tuesday, Hackerspace Valencia holds an open day where members get together to work on their projects. Non-members are also welcome to come and see the space, the association and what we're working on. Open from 18:30 to 20:30. If the Tuesday is a public holiday, the space stays closed."
+
+"8cbd779d78310aae":
+  es:
+    titulo: "Charlas de IA de los martes para nómadas digitales y expats"
+    descripcion: "Relájate con otros nómadas digitales y expats mientras exploráis las últimas tendencias e ideas en inteligencia artificial."
+  en:
+    titulo: "Tuesday Artificial Intelligence Talks for Digital Nomads & Expats"
+    descripcion: "Chill with fellow digital nomads and expats while diving into the latest AI trends and ideas."
+
+"e91a1714e698a9aa":
+  es:
+    titulo: "Sesión de coworking para emprendedores"
+    descripcion: "¡Vuelve la sesión de coworking más dinámica de Valencia para emprendedores! (Ojo: no es un evento para quienes aún están pensando qué hacer o quieren llegar a emprender). Trabajar desde casa todos los días puede volverse monótono y solitario. Por eso hemos creado una sesión semanal de coworking para salir de casa, conocer a gente con tus mismas inquietudes y, sobre todo, sacar trabajo adelante. ¿Por qué venir? Para conectar y colaborar: conoce a otros emprendedores, comparte experiencias y encuentra posibles colaboradores."
+  en:
+    titulo: "Co-working Session for Entrepreneurs"
+    descripcion: "Welcome back to the most dynamic co-working session in Valencia for entrepreneurs! (Note: this event is not for people still figuring out what they want to do or hoping to become entrepreneurs.) Working from home every day can get monotonous and isolating. That's why we've created a weekly co-working session where you can break free from the home office, meet like-minded people and, most importantly, get things done. Why join us? To connect and collaborate: meet fellow entrepreneurs, share experiences and find potential collaborators."
+
+"83e141d5d84bed37":
+  es:
+    titulo: "Networking de emprendedores en una azotea"
+    descripcion: "¡Hola, emprendedores de Valencia! Esta semana organizamos un evento de networking en el increíble Palau Alameda. Para quien no lo conozca, tiene una gran terraza en la azotea con vistas al parque. Ven a tomar algo y a pasar un rato con otros emprendedores y empresarios que viven en Valencia. El formato: el segundo miércoles de cada mes nos juntamos en un bar a charlar. ¿No bebes alcohol? No pasa nada, yo tampoco. ¡Vente igualmente!"
+  en:
+    titulo: "Entrepreneur Rooftop Bar Networking"
+    descripcion: "Hello fellow Valencia entrepreneurs! This week we're hosting a networking event at the amazing Palau Alameda. For those who haven't been, it has a great (and huge) rooftop bar overlooking the park. Come for drinks and to hang out with other entrepreneurs and business owners living in Valencia. The format: every second Wednesday of the month, a group of us meets at a bar to hang out. Don't drink? That's fine, neither do I! Come along anyway."
+
+"9b81d643de8954cf":
+  es:
+    titulo: "Valencia Founders Brunch"
+    descripcion: "Valencia Founders Brunch es un brunch mensual y en grupo reducido para fundadores que están construyendo y haciendo crecer su empresa. (Ojo: no es para quienes aún están pensando qué hacer o quieren llegar a emprender, sino para fundadores en activo). No es una sesión de coworking, ni una charla, ni un intercambio de tarjetas al azar. Es una mesa redonda práctica y pequeña en la que los fundadores se reúnen en torno a buena comida para tratar un tema de negocio relevante, compartir experiencias reales, recibir perspectivas útiles y salir con un siguiente paso más claro."
+  en:
+    titulo: "Valencia Founders Brunch"
+    descripcion: "Valencia Founders Brunch is an intimate monthly brunch for founders who are actively building and growing a business. (Note: this event is not for people still figuring out what they want to do or hoping to become entrepreneurs – it's for current founders.) It isn't a co-working session, a lecture or a room for random business-card swapping. It's a small, practical peer roundtable where founders come together over great food to discuss one relevant business topic, exchange real experiences, get useful perspectives and leave with a clearer next step."
+
+"45966a35c55cdfd2":
+  es: {titulo: "HUSTLE Valencia: networking para emprendedores", descripcion: ""}
+  en: {titulo: "HUSTLE Valencia Entrepreneur Networking Event", descripcion: ""}
+
+"c24133fac0a936af":
+  es:
+    titulo: "Brunch de coworking para fundadores"
+    descripcion: "¡Bienvenido a la sesión de coworking más sabrosa de Valencia para fundadores! (Ojo: no es un evento para quienes aún están pensando qué hacer o quieren llegar a emprender). Trabajar desde casa todos los días puede volverse monótono y solitario. Por eso hemos creado otra sesión de coworking para salir de casa, conocer a gente con tus mismas inquietudes y sacar trabajo adelante mientras disfrutas de comida rica y saludable. ¿Por qué venir? Para conectar y colaborar: conoce a otros fundadores, comparte experiencias y encuentra posibles colaboradores."
+  en:
+    titulo: "Co-working Brunch for Founders"
+    descripcion: "Welcome to the tastiest co-working session in Valencia for founders! (Note: this event is not for people still figuring out what they want to do or hoping to become entrepreneurs.) Working from home every day can get monotonous and isolating. That's why we've created another co-working session where you can break free from the home office, meet like-minded people and get things done while enjoying delicious, healthy food. Why join us? To connect and collaborate: meet fellow founders, share experiences and find potential collaborators."
+
+"7e19f8d076c42e9e":
+  es:
+    titulo: "Alicante Networking – 16 de enero de 2027"
+    descripcion: "Volvemos después de las vacaciones. Sin charlas, sin demos, sin agenda: solo la comunidad tech de Alicante reunida un sábado por la tarde para tomar algo y tener conversaciones de verdad con la gente que está creando cosas interesantes en la ciudad. Tanto si eres developer, diseñador, fundador, freelance, nómada digital o simplemente te interesa la tecnología, este plan es para ti. Ven, pide algo y deja que las conexiones surjan solas. Las mejores oportunidades salen de las conversaciones más inesperadas."
+  en:
+    titulo: "Alicante Networking – 16 January 2027"
+    descripcion: "After the holidays, we're back. No talks, no demos, no agenda. Just the Alicante tech community coming together on a Saturday evening for good drinks and real conversations with the people building cool things in this city. Whether you're a developer, designer, founder, freelancer, digital nomad or just tech-curious, this one's for you. Show up, grab a drink and let the connections happen naturally. The best opportunities come from the most unexpected conversations."
+
+"17557116904b996e":
+  es:
+    titulo: "Foro de Inversión de Angels"
+    descripcion: "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados presentan su startup en un pitch de 8 minutos con un Investor Deck."
+  en:
+    titulo: "Angels Investment Forum"
+    descripcion: "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and what they need. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short training session on topics of interest to investors. Then the selected founders pitch their startup in 8 minutes with an investor deck."
+
+"d373d86877ed1b0c":
+  es:
+    titulo: "AI-Native SDLC: ¡de las señales a producción!"
+    descripcion: "Ven a descubrir cómo llevar tus proyectos de IA de la idea a producción sin complicaciones."
+  en:
+    titulo: "AI-Native SDLC: From Signals to Production!"
+    descripcion: "Come and find out how to take your AI projects from idea to production without the hassle."
+
+"a2aa322f899283d3":
+  es:
+    titulo: "Global Power Platform Bootcamp & Global AI Bootcamp - Castellón 2027"
+    descripcion: "Vente al Global Power Platform Bootcamp & Global AI Bootcamp 2027 en Castellón. Mucha diversión y aún más conocimiento."
+  en:
+    titulo: "Global Power Platform Bootcamp & Global AI Bootcamp - Castellón 2027"
+    descripcion: "Join us at the Global Power Platform Bootcamp & Global AI Bootcamp 2027 in Castellón. Lots of fun and even more learning."
+
+"50b983b80f9bc483":
+  es:
+    titulo: "Grok Build Hackathon Alicante"
+    descripcion: "Builders, developers y makers de Alicante: venid a construir con Grok Build durante una tarde. Trae tu portátil y tus ideas, forma equipo con otros builders y lanza algo real."
+  en:
+    titulo: "Grok Build Hackathon Alicante"
+    descripcion: "Builders, devs and makers in Alicante, come and build with Grok Build for an afternoon. Bring your laptop and your ideas, team up with other builders and ship something real."
+
+"142fb06d41a42caa":
+  es:
+    titulo: "Horizonte Tech, Innovation Day"
+    descripcion: "Un encuentro dedicado a la innovación que busca mostrar cómo el conocimiento y la tecnología se convierten en soluciones que mejoran la competitividad de las empresas y generan valor para la sociedad. Para ello, reuniremos a empresas, startups, universidades, centros tecnológicos y representantes de la Administración, con un programa centrado en experiencias reales y oportunidades de colaboración."
+  en:
+    titulo: "Horizonte Tech, Innovation Day"
+    descripcion: "An event dedicated to innovation that aims to show how knowledge and technology become solutions that make companies more competitive and create value for society. It will bring together companies, startups, universities, technology centres and public administration representatives, with a programme focused on real experiences and opportunities for collaboration."
+
+"62102375e9c3a26f":
+  es: {titulo: "10.º aniversario de Startup Valencia", descripcion: ""}
+  en: {titulo: "Startup Valencia 10th Anniversary", descripcion: ""}

@@ -8,7 +8,7 @@ on:
   workflow_dispatch:          # botón "Run workflow" para actualizar a mano
   push:
     branches: [main]
-    paths: ["sources.yaml", "scraper/**", "web/**"]
+    paths: ["sources.yaml", "traducciones.yaml", "scraper/**", "web/**"]
 
 permissions:
   contents: write
