@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T09:56:38.709511+01:00",
+ "generado": "2026-12-17T10:03:08.858009+01:00",
  "total": 47,
  "eventos": [
   {
@@ -1530,8 +1530,8 @@
    }
   },
   {
-   "id": "7e45817e556f",
-   "titulo": "VDS 2027 (Valencia Digital Summit)",
+   "id": "4f238d9c33ab",
+   "titulo": "VDS 2027",
    "inicio": "2027-10-20T00:00:00+02:00",
    "fin": "2027-10-21T23:59:00+02:00",
    "todo_el_dia": true,
@@ -1558,11 +1558,11 @@
    "serie": null,
    "destacado": true,
    "es": {
-    "titulo": "VDS 2027 (Valencia Digital Summit)",
+    "titulo": "VDS 2027",
     "descripcion": "Décima edición del gran evento tech de Startup Valencia, con startups, corporaciones e inversores de todo el mundo."
    },
    "en": {
-    "titulo": "VDS 2027 (Valencia Digital Summit)",
+    "titulo": "VDS 2027",
     "descripcion": "The 10th edition of Startup Valencia's flagship tech event, with startups, corporates and investors from around the world."
    }
   },

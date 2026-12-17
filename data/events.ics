@@ -482,10 +482,10 @@ LOCATION:Lanzadera\, Valencia
 URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VDS 2027 (Valencia Digital Summit)
+SUMMARY:VDS 2027
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271022
-UID:7e45817e556f@startupvalencia.org
+UID:4f238d9c33ab@startupvalencia.org
 DESCRIPTION:Décima edición del gran evento tech de Startup Valencia\, co
  n startups\, corporaciones e inversores de todo el mundo.\n\nhttps://vds.t
  ech/
