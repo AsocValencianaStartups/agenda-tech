@@ -91,7 +91,7 @@ fuentes:
   - {nombre: Eventbrite – Ciencia y tecnología Castellón, tipo: eventbrite, url: "https://www.eventbrite.es/b/spain--castellon-de-la-plana/science-and-tech/", confianza: normal}
 
   # ── Webs de organizadores (si publican datos schema.org) ──
-  - {nombre: dev.events – Valencia, tipo: web, url: "https://dev.events/EU/ES/Valencia/tech", confianza: alta}
+  - {nombre: dev.events – Valencia, tipo: web, url: "https://dev.events/EU/ES/Valencia/tech", confianza: alta, activa: false}  # enlaces a fichas sin información ni inscripción (dic 2026)
   - {nombre: Distrito Digital CV,   tipo: web, url: "https://distritodigitalcv.es/agenda/",   confianza: alta, activa: false}  # certificado caducado (dic 2026)
   - {nombre: Espaitec (UJI),        tipo: web, url: "https://espaitec.uji.es/eventos/",       confianza: normal}
 
