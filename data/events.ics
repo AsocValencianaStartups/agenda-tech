@@ -183,16 +183,6 @@ URL:https://www.eventbrite.es/e/ai-native-sdlc-de-senales-a-prod-tickets-2
  004446539558
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ISE 2027 (Integrated Systems Europe)
-DTSTART;VALUE=DATE:20270202
-DTEND;VALUE=DATE:20270206
-UID:98167fbfa912@startupvalencia.org
-DESCRIPTION:Feria internacional de referencia en audiovisual profesional e
-  integración de sistemas.\n\nhttps://www.iseurope.org/
-LOCATION:Fira de Barcelona Gran Via\, Barcelona
-URL:https://www.iseurope.org/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:GenAI Workshop Fest
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270206
@@ -283,6 +273,16 @@ DESCRIPTION:Gran encuentro europeo de talento digital y desarrolladores\,
  en paralelo al MWC.\n\nhttps://talentarena.tech/
 LOCATION:Fira de Barcelona Montjuïc\, Barcelona
 URL:https://talentarena.tech/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:eMerge Americas 2027
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+UID:f62c7202e3c5@startupvalencia.org
+DESCRIPTION:Gran conferencia tech de Miami que conecta startups e inversor
+ es de EE. UU.\, Latinoamérica y Europa.\n\nhttps://emergeamericas.com/
+LOCATION:Miami Beach Convention Center\, Miami
+URL:https://emergeamericas.com/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Global AI Bootcamp 2027 Valencia
@@ -422,6 +422,16 @@ LOCATION:FYCMA\, Málaga
 URL:https://www.des-show.com/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:VivaTech 2027
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270620
+UID:885ee9966b21@startupvalencia.org
+DESCRIPTION:El mayor evento de startups y tecnología de Europa\, cuatro d
+ ías en París.\n\nhttps://vivatech.com/
+LOCATION:Paris Expo Porte de Versailles\, París
+URL:https://vivatech.com/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels
 DTSTART;TZID="UTC+02:00":20270616T170000
 DTEND;TZID="UTC+02:00":20270616T183000
@@ -472,6 +482,16 @@ LOCATION:Lanzadera\, Valencia
 URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:TechBBQ 2027
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270910
+UID:d4d0f586c23c@startupvalencia.org
+DESCRIPTION:La mayor cumbre de startups e innovación de los países nórd
+ icos.\n\nhttps://techbbq.dk/
+LOCATION:Bella Center Copenhagen\, Copenhague
+URL:https://techbbq.dk/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels
 DTSTART;TZID="UTC+02:00":20270915T170000
 DTEND;TZID="UTC+02:00":20270915T183000
@@ -484,6 +504,16 @@ DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
  e-angels/
 LOCATION:Lanzadera\, Valencia
 URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wave 2027
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271009
+UID:d5a28ca719d7@startupvalencia.org
+DESCRIPTION:Conferencia tech de referencia en Europa (antes Italian Tech W
+ eek)\, con fundadores e inversores.\n\nhttps://wavebyvento.com/
+LOCATION:OGR Torino\, Turín
+URL:https://wavebyvento.com/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VDS 2027
@@ -552,6 +582,16 @@ LOCATION:Fira de Barcelona Gran Via\, Barcelona
 URL:https://www.barcelonacybersecuritycongress.com/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Web Summit 2027
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+UID:e76837b1e116@startupvalencia.org
+DESCRIPTION:Una de las mayores conferencias tecnológicas del mundo\, cuat
+ ro días en Lisboa.\n\nhttps://websummit.com/
+LOCATION:MEO Arena\, Lisboa
+URL:https://websummit.com/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels
 DTSTART;TZID="UTC+01:00":20271117T170000
 DTEND;TZID="UTC+01:00":20271117T183000
@@ -564,5 +604,15 @@ DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
  e-angels/
 LOCATION:Lanzadera\, Valencia
 URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Slush 2027
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271203
+UID:cfd00a649449@startupvalencia.org
+DESCRIPTION:El gran encuentro de fundadores e inversores de capital riesgo
+  en Helsinki.\n\nhttps://slush.org/
+LOCATION:Helsinki
+URL:https://slush.org/
 END:VEVENT
 END:VCALENDAR

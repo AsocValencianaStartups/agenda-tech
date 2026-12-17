@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-17T10:51:47.148023+01:00",
- "total": 47,
+ "generado": "2026-12-17T10:56:15.802714+01:00",
+ "total": 52,
  "eventos": [
   {
    "id": "641495579c80",
@@ -535,43 +535,6 @@
    }
   },
   {
-   "id": "98167fbfa912",
-   "titulo": "ISE 2027 (Integrated Systems Europe)",
-   "inicio": "2027-02-02T00:00:00+01:00",
-   "fin": "2027-02-05T23:59:00+01:00",
-   "todo_el_dia": true,
-   "sin_hora": false,
-   "url": "https://www.iseurope.org/",
-   "descripcion": "Feria internacional de referencia en audiovisual profesional e integración de sistemas.",
-   "organizador": null,
-   "lugar": "Fira de Barcelona Gran Via",
-   "direccion": null,
-   "ciudad": "Barcelona",
-   "provincia": null,
-   "modalidad": "presencial",
-   "gratis": null,
-   "precio": null,
-   "idioma": "en",
-   "temas": [
-    "Hardware, robótica e industria"
-   ],
-   "formato": [],
-   "imagen": null,
-   "fuentes": [
-    "Destacados (sources.yaml)"
-   ],
-   "serie": null,
-   "destacado": true,
-   "es": {
-    "titulo": "ISE 2027 (Integrated Systems Europe)",
-    "descripcion": "Feria internacional de referencia en audiovisual profesional e integración de sistemas."
-   },
-   "en": {
-    "titulo": "ISE 2027 (Integrated Systems Europe)",
-    "descripcion": "The leading international trade show for professional AV and systems integration."
-   }
-  },
-  {
    "id": "b34e3aab1cbd",
    "titulo": "GenAI Workshop Fest",
    "inicio": "2027-02-04T00:00:00+01:00",
@@ -875,6 +838,44 @@
    "en": {
     "titulo": "Talent Arena 2027",
     "descripcion": "Europe's major gathering for digital talent and developers, held alongside MWC."
+   }
+  },
+  {
+   "id": "f62c7202e3c5",
+   "titulo": "eMerge Americas 2027",
+   "inicio": "2027-03-02T00:00:00+01:00",
+   "fin": "2027-03-04T23:59:00+01:00",
+   "todo_el_dia": true,
+   "sin_hora": false,
+   "url": "https://emergeamericas.com/",
+   "descripcion": "Gran conferencia tech de Miami que conecta startups e inversores de EE. UU., Latinoamérica y Europa.",
+   "organizador": null,
+   "lugar": "Miami Beach Convention Center",
+   "direccion": null,
+   "ciudad": "Miami",
+   "provincia": null,
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión",
+    "Tecnología e innovación"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Destacados (sources.yaml)"
+   ],
+   "serie": null,
+   "destacado": true,
+   "es": {
+    "titulo": "eMerge Americas 2027",
+    "descripcion": "Gran conferencia tech de Miami que conecta startups e inversores de EE. UU., Latinoamérica y Europa."
+   },
+   "en": {
+    "titulo": "eMerge Americas 2027",
+    "descripcion": "Miami's flagship tech conference, connecting startups and investors from the US, Latin America and Europe."
    }
   },
   {
@@ -1338,6 +1339,44 @@
    }
   },
   {
+   "id": "885ee9966b21",
+   "titulo": "VivaTech 2027",
+   "inicio": "2027-06-16T00:00:00+02:00",
+   "fin": "2027-06-19T23:59:00+02:00",
+   "todo_el_dia": true,
+   "sin_hora": false,
+   "url": "https://vivatech.com/",
+   "descripcion": "El mayor evento de startups y tecnología de Europa, cuatro días en París.",
+   "organizador": null,
+   "lugar": "Paris Expo Porte de Versailles",
+   "direccion": null,
+   "ciudad": "París",
+   "provincia": null,
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión",
+    "Tecnología e innovación"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Destacados (sources.yaml)"
+   ],
+   "serie": null,
+   "destacado": true,
+   "es": {
+    "titulo": "VivaTech 2027",
+    "descripcion": "El mayor evento de startups y tecnología de Europa, cuatro días en París."
+   },
+   "en": {
+    "titulo": "VivaTech 2027",
+    "descripcion": "Europe's biggest startup and tech event, four days in Paris."
+   }
+  },
+  {
    "id": "d4a194a0293c",
    "titulo": "Foro de Inversión de Angels",
    "inicio": "2027-06-16T17:00:00+02:00",
@@ -1491,6 +1530,43 @@
    }
   },
   {
+   "id": "d4d0f586c23c",
+   "titulo": "TechBBQ 2027",
+   "inicio": "2027-09-08T00:00:00+02:00",
+   "fin": "2027-09-09T23:59:00+02:00",
+   "todo_el_dia": true,
+   "sin_hora": false,
+   "url": "https://techbbq.dk/",
+   "descripcion": "La mayor cumbre de startups e innovación de los países nórdicos.",
+   "organizador": null,
+   "lugar": "Bella Center Copenhagen",
+   "direccion": null,
+   "ciudad": "Copenhague",
+   "provincia": null,
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Destacados (sources.yaml)"
+   ],
+   "serie": null,
+   "destacado": true,
+   "es": {
+    "titulo": "TechBBQ 2027",
+    "descripcion": "La mayor cumbre de startups e innovación de los países nórdicos."
+   },
+   "en": {
+    "titulo": "TechBBQ 2027",
+    "descripcion": "The largest startup and innovation summit in the Nordics."
+   }
+  },
+  {
    "id": "f3382f0578a0",
    "titulo": "Foro de Inversión de Angels",
    "inicio": "2027-09-15T17:00:00+02:00",
@@ -1527,6 +1603,44 @@
    "en": {
     "titulo": "Angels Investment Forum",
     "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and needs. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short…"
+   }
+  },
+  {
+   "id": "d5a28ca719d7",
+   "titulo": "Wave 2027",
+   "inicio": "2027-10-06T00:00:00+02:00",
+   "fin": "2027-10-08T23:59:00+02:00",
+   "todo_el_dia": true,
+   "sin_hora": false,
+   "url": "https://wavebyvento.com/",
+   "descripcion": "Conferencia tech de referencia en Europa (antes Italian Tech Week), con fundadores e inversores.",
+   "organizador": null,
+   "lugar": "OGR Torino",
+   "direccion": null,
+   "ciudad": "Turín",
+   "provincia": null,
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión",
+    "Tecnología e innovación"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Destacados (sources.yaml)"
+   ],
+   "serie": null,
+   "destacado": true,
+   "es": {
+    "titulo": "Wave 2027",
+    "descripcion": "Conferencia tech de referencia en Europa (antes Italian Tech Week), con fundadores e inversores."
+   },
+   "en": {
+    "titulo": "Wave 2027",
+    "descripcion": "One of Europe's leading tech conferences (formerly Italian Tech Week), for founders and investors."
    }
   },
   {
@@ -1756,6 +1870,44 @@
    }
   },
   {
+   "id": "e76837b1e116",
+   "titulo": "Web Summit 2027",
+   "inicio": "2027-11-08T00:00:00+01:00",
+   "fin": "2027-11-11T23:59:00+01:00",
+   "todo_el_dia": true,
+   "sin_hora": false,
+   "url": "https://websummit.com/",
+   "descripcion": "Una de las mayores conferencias tecnológicas del mundo, cuatro días en Lisboa.",
+   "organizador": null,
+   "lugar": "MEO Arena",
+   "direccion": null,
+   "ciudad": "Lisboa",
+   "provincia": null,
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión",
+    "Tecnología e innovación"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Destacados (sources.yaml)"
+   ],
+   "serie": null,
+   "destacado": true,
+   "es": {
+    "titulo": "Web Summit 2027",
+    "descripcion": "Una de las mayores conferencias tecnológicas del mundo, cuatro días en Lisboa."
+   },
+   "en": {
+    "titulo": "Web Summit 2027",
+    "descripcion": "One of the world's largest tech conferences, four days in Lisbon."
+   }
+  },
+  {
    "id": "9fdbf01e2629",
    "titulo": "Foro de Inversión de Angels",
    "inicio": "2027-11-17T17:00:00+01:00",
@@ -1792,6 +1944,43 @@
    "en": {
     "titulo": "Angels Investment Forum",
     "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and needs. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short…"
+   }
+  },
+  {
+   "id": "cfd00a649449",
+   "titulo": "Slush 2027",
+   "inicio": "2027-12-01T00:00:00+01:00",
+   "fin": "2027-12-02T23:59:00+01:00",
+   "todo_el_dia": true,
+   "sin_hora": false,
+   "url": "https://slush.org/",
+   "descripcion": "El gran encuentro de fundadores e inversores de capital riesgo en Helsinki.",
+   "organizador": null,
+   "lugar": null,
+   "direccion": null,
+   "ciudad": "Helsinki",
+   "provincia": null,
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Destacados (sources.yaml)"
+   ],
+   "serie": null,
+   "destacado": true,
+   "es": {
+    "titulo": "Slush 2027",
+    "descripcion": "El gran encuentro de fundadores e inversores de capital riesgo en Helsinki."
+   },
+   "en": {
+    "titulo": "Slush 2027",
+    "descripcion": "The founder-focused startup and venture capital gathering in Helsinki."
    }
   }
  ]
