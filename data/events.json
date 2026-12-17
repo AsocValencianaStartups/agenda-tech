@@ -1,84 +1,7 @@
 {
- "generado": "2026-12-16T16:02:53.663363+01:00",
- "total": 37,
+ "generado": "2026-12-17T09:56:38.709511+01:00",
+ "total": 47,
  "eventos": [
-  {
-   "id": "a99f5f508f8e",
-   "titulo": "Foro de Inversión de Angels",
-   "inicio": "2026-12-16T17:00:00+01:00",
-   "fin": "2026-12-16T18:30:00+01:00",
-   "todo_el_dia": false,
-   "sin_hora": false,
-   "url": "https://www.angelscapital.es/foro-de-inversion-de-angels/",
-   "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…",
-   "organizador": null,
-   "lugar": "Lanzadera",
-   "direccion": "Lanzadera, La Marina de, Edificio Lanzadera, C. Mlle. de la Aduana, s/n, Poblados Marítimos, 46024 Valencia, España",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": true,
-   "precio": null,
-   "idioma": "es",
-   "temas": [
-    "Startups e inversión"
-   ],
-   "formato": [
-    "Charla o mesa redonda",
-    "Demo day o pitch"
-   ],
-   "imagen": null,
-   "fuentes": [
-    "Calendario de Startup Valencia"
-   ],
-   "serie": "ed183f3aec",
-   "es": {
-    "titulo": "Foro de Inversión de Angels",
-    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve…"
-   },
-   "en": {
-    "titulo": "Angels Investment Forum",
-    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and needs. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short…"
-   }
-  },
-  {
-   "id": "7728422b6d27",
-   "titulo": "Entrepreneur Rooftop Bar Networking",
-   "inicio": "2026-12-16T20:00:00+01:00",
-   "fin": null,
-   "todo_el_dia": false,
-   "sin_hora": false,
-   "url": "https://www.meetup.com/valencia-entrepreneurs/events/317597386/",
-   "descripcion": "Hello fellow Valencia Entrepreneurs! We will be hosting a networking event this week at the amazing Palau Alameda. For those of you who have not been there, it has a great (and huge) rooftop bar with a view of the park. Come for drinks and to hang out with other entrepreneurs and business owners…",
-   "organizador": "Valencia Entrepreneurs",
-   "lugar": "Palau Alameda",
-   "direccion": "Carrer de Muñoz Seca, 2",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": true,
-   "precio": null,
-   "idioma": "en",
-   "temas": [
-    "Startups e inversión"
-   ],
-   "formato": [
-    "Networking"
-   ],
-   "imagen": "https://secure.meetupstatic.com/photos/event/3/4/9/a/highres_506053466.jpeg",
-   "fuentes": [
-    "Meetup – Negocios Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "Networking de emprendedores en una azotea",
-    "descripcion": "¡Hola, emprendedores de Valencia! Esta semana organizamos un evento de networking en el increíble Palau Alameda. Para quienes no hayáis estado, tiene una gran (y enorme) terraza en la azotea con vistas al parque. Ven a tomar algo y a pasar el rato con otros emprendedores y empresarios…"
-   },
-   "en": {
-    "titulo": "Entrepreneur Rooftop Bar Networking",
-    "descripcion": "Hello fellow Valencia Entrepreneurs! We will be hosting a networking event this week at the amazing Palau Alameda. For those of you who have not been there, it has a great (and huge) rooftop bar with a view of the park. Come for drinks and to hang out with other entrepreneurs and business owners…"
-   }
-  },
   {
    "id": "641495579c80",
    "titulo": "Automatiza tu presencia digital",
@@ -344,6 +267,44 @@
    }
   },
   {
+   "id": "df349987e34e",
+   "titulo": "Entrepreneur Rooftop Bar Networking",
+   "inicio": "2026-12-23T20:00:00+01:00",
+   "fin": null,
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/valencia-entrepreneurs/events/317691737/",
+   "descripcion": "Hello fellow Valencia Entrepreneurs! We will be hosting a networking event this week at the amazing Palau Alameda. For those of you who have not been there, it has a great (and huge) rooftop bar with a view of the park. Come for drinks and to hang out with other entrepreneurs and business owners…",
+   "organizador": "Valencia Entrepreneurs",
+   "lugar": "Palau Alameda",
+   "direccion": "Carrer de Muñoz Seca, 2",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Networking"
+   ],
+   "imagen": "https://secure.meetupstatic.com/photos/event/3/4/9/a/highres_506053466.jpeg",
+   "fuentes": [
+    "Meetup – Negocios Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Networking de emprendedores en una azotea",
+    "descripcion": "¡Hola, emprendedores de Valencia! Esta semana organizamos un evento de networking en el increíble Palau Alameda. Para quienes no hayáis estado, tiene una gran (y enorme) terraza en la azotea con vistas al parque. Ven a tomar algo y a pasar el rato con otros emprendedores y empresarios…"
+   },
+   "en": {
+    "titulo": "Entrepreneur Rooftop Bar Networking",
+    "descripcion": "Hello fellow Valencia Entrepreneurs! We will be hosting a networking event this week at the amazing Palau Alameda. For those of you who have not been there, it has a great (and huge) rooftop bar with a view of the park. Come for drinks and to hang out with other entrepreneurs and business owners…"
+   }
+  },
+  {
    "id": "8ab0f03e86c0",
    "titulo": "Valencia Founders Brunch",
    "inicio": "2026-12-26T11:00:00+01:00",
@@ -574,6 +535,43 @@
    }
   },
   {
+   "id": "98167fbfa912",
+   "titulo": "ISE 2027 (Integrated Systems Europe)",
+   "inicio": "2027-02-02T00:00:00+01:00",
+   "fin": "2027-02-05T23:59:00+01:00",
+   "todo_el_dia": true,
+   "sin_hora": false,
+   "url": "https://www.iseurope.org/",
+   "descripcion": "Feria internacional de referencia en audiovisual profesional e integración de sistemas.",
+   "organizador": null,
+   "lugar": "Fira de Barcelona Gran Via",
+   "direccion": null,
+   "ciudad": "Barcelona",
+   "provincia": null,
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Hardware, robótica e industria"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Destacados (sources.yaml)"
+   ],
+   "serie": null,
+   "destacado": true,
+   "es": {
+    "titulo": "ISE 2027 (Integrated Systems Europe)",
+    "descripcion": "Feria internacional de referencia en audiovisual profesional e integración de sistemas."
+   },
+   "en": {
+    "titulo": "ISE 2027 (Integrated Systems Europe)",
+    "descripcion": "The leading international trade show for professional AV and systems integration."
+   }
+  },
+  {
    "id": "b34e3aab1cbd",
    "titulo": "GenAI Workshop Fest",
    "inicio": "2027-02-04T00:00:00+01:00",
@@ -716,8 +714,7 @@
    ],
    "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197157276%2F2988715405789%2F1%2Foriginal.20261103-100103?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.983&fp-y=0.509&s=e47a893433df5a5f53e25e2661329794",
    "fuentes": [
-    "Eventbrite – Ciencia y tecnología Castellón",
-    "Eventbrite – Ciencia y tecnología Valencia"
+    "Eventbrite – Ciencia y tecnología Castellón"
    ],
    "serie": null,
    "es": {
@@ -767,6 +764,117 @@
    "en": {
     "titulo": "Grok Build Hackathon Alicante",
     "descripcion": "⚠️ IMPORTANT: LUMA REGISTRATION ONLY ⚠️ RSVP here on Meetup is not enough. Registration happens on Luma only. 👉 DM the admin for the Luma link. Your spot is only confirmed once you register on Luma. 🛠️ Grok Build Hackathon Alicante: builders, devs and makers in Alicante, come build with Grok Build…"
+   }
+  },
+  {
+   "id": "d62fa39c64a2",
+   "titulo": "MWC Barcelona 2027",
+   "inicio": "2027-03-01T00:00:00+01:00",
+   "fin": "2027-03-04T23:59:00+01:00",
+   "todo_el_dia": true,
+   "sin_hora": false,
+   "url": "https://www.mwcbarcelona.com/",
+   "descripcion": "El mayor congreso mundial de conectividad y tecnología móvil.",
+   "organizador": null,
+   "lugar": "Fira de Barcelona Gran Via",
+   "direccion": null,
+   "ciudad": "Barcelona",
+   "provincia": null,
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Tecnología e innovación"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Destacados (sources.yaml)"
+   ],
+   "serie": null,
+   "destacado": true,
+   "es": {
+    "titulo": "MWC Barcelona 2027",
+    "descripcion": "El mayor congreso mundial de conectividad y tecnología móvil."
+   },
+   "en": {
+    "titulo": "MWC Barcelona 2027",
+    "descripcion": "The world's largest connectivity and mobile technology event."
+   }
+  },
+  {
+   "id": "882760b89f1c",
+   "titulo": "4YFN 2027 (4 Years From Now)",
+   "inicio": "2027-03-01T00:00:00+01:00",
+   "fin": "2027-03-04T23:59:00+01:00",
+   "todo_el_dia": true,
+   "sin_hora": false,
+   "url": "https://www.4yfn.com/",
+   "descripcion": "El evento de startups del MWC Barcelona, con emprendedores, inversores y corporaciones.",
+   "organizador": null,
+   "lugar": "Fira de Barcelona Gran Via",
+   "direccion": null,
+   "ciudad": "Barcelona",
+   "provincia": null,
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Destacados (sources.yaml)"
+   ],
+   "serie": null,
+   "destacado": true,
+   "es": {
+    "titulo": "4YFN 2027 (4 Years From Now)",
+    "descripcion": "El evento de startups del MWC Barcelona, con emprendedores, inversores y corporaciones."
+   },
+   "en": {
+    "titulo": "4YFN 2027 (4 Years From Now)",
+    "descripcion": "MWC Barcelona's startup event, bringing together founders, investors and corporates."
+   }
+  },
+  {
+   "id": "59a3d8a8e5be",
+   "titulo": "Talent Arena 2027",
+   "inicio": "2027-03-01T00:00:00+01:00",
+   "fin": "2027-03-03T23:59:00+01:00",
+   "todo_el_dia": true,
+   "sin_hora": false,
+   "url": "https://talentarena.tech/",
+   "descripcion": "Gran encuentro europeo de talento digital y desarrolladores, en paralelo al MWC.",
+   "organizador": null,
+   "lugar": "Fira de Barcelona Montjuïc",
+   "direccion": null,
+   "ciudad": "Barcelona",
+   "provincia": null,
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Desarrollo de software"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Destacados (sources.yaml)"
+   ],
+   "serie": null,
+   "destacado": true,
+   "es": {
+    "titulo": "Talent Arena 2027",
+    "descripcion": "Gran encuentro europeo de talento digital y desarrolladores, en paralelo al MWC."
+   },
+   "en": {
+    "titulo": "Talent Arena 2027",
+    "descripcion": "Europe's major gathering for digital talent and developers, held alongside MWC."
    }
   },
   {
@@ -1155,6 +1263,81 @@
    }
   },
   {
+   "id": "54b6bffd8248",
+   "titulo": "South Summit Madrid 2027",
+   "inicio": "2027-06-02T00:00:00+02:00",
+   "fin": "2027-06-04T23:59:00+02:00",
+   "todo_el_dia": true,
+   "sin_hora": false,
+   "url": "https://www.southsummit.io/madrid/",
+   "descripcion": "Encuentro internacional de startups, inversores y corporaciones.",
+   "organizador": null,
+   "lugar": null,
+   "direccion": null,
+   "ciudad": "Madrid",
+   "provincia": null,
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Destacados (sources.yaml)"
+   ],
+   "serie": null,
+   "destacado": true,
+   "es": {
+    "titulo": "South Summit Madrid 2027",
+    "descripcion": "Encuentro internacional de startups, inversores y corporaciones."
+   },
+   "en": {
+    "titulo": "South Summit Madrid 2027",
+    "descripcion": "International meeting point for startups, investors and corporates."
+   }
+  },
+  {
+   "id": "b4ed6a22ffde",
+   "titulo": "DES 2027 (Digital Enterprise Show)",
+   "inicio": "2027-06-08T00:00:00+02:00",
+   "fin": "2027-06-10T23:59:00+02:00",
+   "todo_el_dia": true,
+   "sin_hora": false,
+   "url": "https://www.des-show.com/",
+   "descripcion": "Evento B2B de IA y tecnologías exponenciales para la transformación de las empresas.",
+   "organizador": null,
+   "lugar": "FYCMA",
+   "direccion": null,
+   "ciudad": "Málaga",
+   "provincia": null,
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Inteligencia artificial",
+    "Tecnología e innovación"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Destacados (sources.yaml)"
+   ],
+   "serie": null,
+   "destacado": true,
+   "es": {
+    "titulo": "DES 2027 (Digital Enterprise Show)",
+    "descripcion": "Evento B2B de IA y tecnologías exponenciales para la transformación de las empresas."
+   },
+   "en": {
+    "titulo": "DES 2027 (Digital Enterprise Show)",
+    "descripcion": "B2B event on AI and exponential technologies for business transformation."
+   }
+  },
+  {
    "id": "d4a194a0293c",
    "titulo": "Foro de Inversión de Angels",
    "inicio": "2027-06-16T17:00:00+02:00",
@@ -1347,6 +1530,43 @@
    }
   },
   {
+   "id": "7e45817e556f",
+   "titulo": "VDS 2027 (Valencia Digital Summit)",
+   "inicio": "2027-10-20T00:00:00+02:00",
+   "fin": "2027-10-21T23:59:00+02:00",
+   "todo_el_dia": true,
+   "sin_hora": false,
+   "url": "https://vds.tech/",
+   "descripcion": "Décima edición del gran evento tech de Startup Valencia, con startups, corporaciones e inversores de todo el mundo.",
+   "organizador": null,
+   "lugar": "Ciudad de las Artes y las Ciencias",
+   "direccion": null,
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Destacados (sources.yaml)"
+   ],
+   "serie": null,
+   "destacado": true,
+   "es": {
+    "titulo": "VDS 2027 (Valencia Digital Summit)",
+    "descripcion": "Décima edición del gran evento tech de Startup Valencia, con startups, corporaciones e inversores de todo el mundo."
+   },
+   "en": {
+    "titulo": "VDS 2027 (Valencia Digital Summit)",
+    "descripcion": "The 10th edition of Startup Valencia's flagship tech event, with startups, corporates and investors from around the world."
+   }
+  },
+  {
    "id": "d31e489b6904",
    "titulo": "Foro de Inversión de Angels",
    "inicio": "2027-10-20T17:00:00+02:00",
@@ -1383,6 +1603,156 @@
    "en": {
     "titulo": "Angels Investment Forum",
     "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and needs. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short…"
+   }
+  },
+  {
+   "id": "d478a24f88ca",
+   "titulo": "Tech Show Madrid 2027",
+   "inicio": "2027-10-27T00:00:00+02:00",
+   "fin": "2027-10-28T23:59:00+02:00",
+   "todo_el_dia": true,
+   "sin_hora": false,
+   "url": "https://www.ifema.es/madrid-tech-show",
+   "descripcion": "Feria profesional de cloud, ciberseguridad, datos, IA, centros de datos y marketing digital.",
+   "organizador": null,
+   "lugar": "IFEMA Madrid",
+   "direccion": null,
+   "ciudad": "Madrid",
+   "provincia": null,
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Cloud y datos",
+    "Ciberseguridad",
+    "Inteligencia artificial"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Destacados (sources.yaml)"
+   ],
+   "serie": null,
+   "destacado": true,
+   "es": {
+    "titulo": "Tech Show Madrid 2027",
+    "descripcion": "Feria profesional de cloud, ciberseguridad, datos, IA, centros de datos y marketing digital."
+   },
+   "en": {
+    "titulo": "Tech Show Madrid 2027",
+    "descripcion": "Trade show for cloud, cybersecurity, data, AI, data centres and digital marketing."
+   }
+  },
+  {
+   "id": "6b28586b24aa",
+   "titulo": "Smart City Expo World Congress 2027",
+   "inicio": "2027-11-02T00:00:00+01:00",
+   "fin": "2027-11-04T23:59:00+01:00",
+   "todo_el_dia": true,
+   "sin_hora": false,
+   "url": "https://www.smartcityexpo.com/",
+   "descripcion": "El evento internacional de referencia sobre ciudades inteligentes e innovación urbana.",
+   "organizador": null,
+   "lugar": "Fira de Barcelona Gran Via",
+   "direccion": null,
+   "ciudad": "Barcelona",
+   "provincia": null,
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Tecnología e innovación"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Destacados (sources.yaml)"
+   ],
+   "serie": null,
+   "destacado": true,
+   "es": {
+    "titulo": "Smart City Expo World Congress 2027",
+    "descripcion": "El evento internacional de referencia sobre ciudades inteligentes e innovación urbana."
+   },
+   "en": {
+    "titulo": "Smart City Expo World Congress 2027",
+    "descripcion": "The leading international event on smart cities and urban innovation."
+   }
+  },
+  {
+   "id": "c442b19f52ce",
+   "titulo": "IOTSWC 2027 (IOT Solutions World Congress)",
+   "inicio": "2027-11-02T00:00:00+01:00",
+   "fin": "2027-11-04T23:59:00+01:00",
+   "todo_el_dia": true,
+   "sin_hora": false,
+   "url": "https://www.iotsworldcongress.com/",
+   "descripcion": "Congreso de IoT industrial, IA y transformación digital, junto al Smart City Expo.",
+   "organizador": null,
+   "lugar": "Fira de Barcelona Gran Via",
+   "direccion": null,
+   "ciudad": "Barcelona",
+   "provincia": null,
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Hardware, robótica e industria"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Destacados (sources.yaml)"
+   ],
+   "serie": null,
+   "destacado": true,
+   "es": {
+    "titulo": "IOTSWC 2027 (IOT Solutions World Congress)",
+    "descripcion": "Congreso de IoT industrial, IA y transformación digital, junto al Smart City Expo."
+   },
+   "en": {
+    "titulo": "IOTSWC 2027 (IOT Solutions World Congress)",
+    "descripcion": "Congress on industrial IoT, AI and digital transformation, co-located with Smart City Expo."
+   }
+  },
+  {
+   "id": "ec7b6c12f7f0",
+   "titulo": "Barcelona Cybersecurity Congress 2027",
+   "inicio": "2027-11-02T00:00:00+01:00",
+   "fin": "2027-11-04T23:59:00+01:00",
+   "todo_el_dia": true,
+   "sin_hora": false,
+   "url": "https://www.barcelonacybersecuritycongress.com/",
+   "descripcion": "Congreso de ciberseguridad para empresas e instituciones, junto al Smart City Expo.",
+   "organizador": null,
+   "lugar": "Fira de Barcelona Gran Via",
+   "direccion": null,
+   "ciudad": "Barcelona",
+   "provincia": null,
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Ciberseguridad"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Destacados (sources.yaml)"
+   ],
+   "serie": null,
+   "destacado": true,
+   "es": {
+    "titulo": "Barcelona Cybersecurity Congress 2027",
+    "descripcion": "Congreso de ciberseguridad para empresas e instituciones, junto al Smart City Expo."
+   },
+   "en": {
+    "titulo": "Barcelona Cybersecurity Congress 2027",
+    "descripcion": "Cybersecurity congress for businesses and institutions, co-located with Smart City Expo."
    }
   },
   {

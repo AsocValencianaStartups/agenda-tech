@@ -4,34 +4,6 @@ PRODID:-//Startup Valencia//Calendario tech Comunitat Valenciana//ES
 X-WR-CALNAME:Eventos tech · Comunitat Valenciana
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-SUMMARY:Foro de Inversión de Angels
-DTSTART;TZID="UTC+01:00":20261216T170000
-DTEND;TZID="UTC+01:00":20261216T183000
-UID:a99f5f508f8e@startupvalencia.org
-DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
- ual y gratuita. Un comité de inversión profesional selecciona 5 startups
-  de Lanzadera para presentar sus empresas y necesidades. Se celebra el ter
- cer miércoles de cada mes\, de 17 a 18:30 horas\, en formato online. Empe
- zamos con una breve…\n\nhttps://www.angelscapital.es/foro-de-inversion-d
- e-angels/
-LOCATION:Lanzadera\, Valencia
-URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Entrepreneur Rooftop Bar Networking
-DTSTART;TZID="UTC+01:00":20261216T200000
-DTEND;TZID="UTC+01:00":20261216T220000
-UID:7728422b6d27@startupvalencia.org
-DESCRIPTION:Hello fellow Valencia Entrepreneurs! We will be hosting a netw
- orking event this week at the amazing Palau Alameda. For those of you who 
- have not been there\, it has a great (and huge) rooftop bar with a view of
-  the park. Come for drinks and to hang out with other entrepreneurs and bu
- siness owners…\n\nhttps://www.meetup.com/valencia-entrepreneurs/events/3
- 17597386/
-LOCATION:Palau Alameda\, Valencia
-URL:https://www.meetup.com/valencia-entrepreneurs/events/317597386/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Automatiza tu presencia digital
 DTSTART;TZID="UTC+01:00":20261217T183000
 DTEND;TZID="UTC+01:00":20261217T203000
@@ -116,6 +88,20 @@ LOCATION:Edom Coworking\, Valencia
 URL:https://www.meetup.com/valencia-entrepreneurs/events/317659970/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Entrepreneur Rooftop Bar Networking
+DTSTART;TZID="UTC+01:00":20261223T200000
+DTEND;TZID="UTC+01:00":20261223T220000
+UID:df349987e34e@startupvalencia.org
+DESCRIPTION:Hello fellow Valencia Entrepreneurs! We will be hosting a netw
+ orking event this week at the amazing Palau Alameda. For those of you who 
+ have not been there\, it has a great (and huge) rooftop bar with a view of
+  the park. Come for drinks and to hang out with other entrepreneurs and bu
+ siness owners…\n\nhttps://www.meetup.com/valencia-entrepreneurs/events/3
+ 17691737/
+LOCATION:Palau Alameda\, Valencia
+URL:https://www.meetup.com/valencia-entrepreneurs/events/317691737/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Valencia Founders Brunch
 DTSTART;TZID="UTC+01:00":20261226T110000
 DTEND;TZID="UTC+01:00":20261226T130000
@@ -194,8 +180,19 @@ URL:https://www.eventbrite.es/e/ai-native-sdlc-de-senales-a-prod-tickets-2
  004446539558
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ISE 2027 (Integrated Systems Europe)
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270206
+UID:98167fbfa912@startupvalencia.org
+DESCRIPTION:Feria internacional de referencia en audiovisual profesional e
+  integración de sistemas.\n\nhttps://www.iseurope.org/
+LOCATION:Fira de Barcelona Gran Via\, Barcelona
+URL:https://www.iseurope.org/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:GenAI Workshop Fest
 DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270206
 UID:b34e3aab1cbd@startupvalencia.org
 DESCRIPTION:Tech masterclass in Valencia\, Spain\n\nhttps://dev.events/con
  ferences/gen-ai-workshop-fest-wjpwpqj7
@@ -219,6 +216,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Powerplatform Bootcamp - Valencia 2027
 DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270221
 UID:bf3ae8091be9@startupvalencia.org
 DESCRIPTION:Tech conference in Valencia\, Spain\n\nhttps://dev.events/conf
  erences/powerplatform-bootcamp-valencia-2027-6b0iiuz4
@@ -253,6 +251,36 @@ LOCATION:ULab\, Alicante
 URL:https://luma.com/spacexai-yc1v
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:MWC Barcelona 2027
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+UID:d62fa39c64a2@startupvalencia.org
+DESCRIPTION:El mayor congreso mundial de conectividad y tecnología móvil
+ .\n\nhttps://www.mwcbarcelona.com/
+LOCATION:Fira de Barcelona Gran Via\, Barcelona
+URL:https://www.mwcbarcelona.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:4YFN 2027 (4 Years From Now)
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+UID:882760b89f1c@startupvalencia.org
+DESCRIPTION:El evento de startups del MWC Barcelona\, con emprendedores\, 
+ inversores y corporaciones.\n\nhttps://www.4yfn.com/
+LOCATION:Fira de Barcelona Gran Via\, Barcelona
+URL:https://www.4yfn.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Talent Arena 2027
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+UID:59a3d8a8e5be@startupvalencia.org
+DESCRIPTION:Gran encuentro europeo de talento digital y desarrolladores\, 
+ en paralelo al MWC.\n\nhttps://talentarena.tech/
+LOCATION:Fira de Barcelona Montjuïc\, Barcelona
+URL:https://talentarena.tech/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Global AI Bootcamp 2027 Valencia
 DTSTART;VALUE=DATE:20270306
 UID:a80202fc75a5@startupvalencia.org
@@ -265,6 +293,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:INTED
 DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
 UID:d48909b23363@startupvalencia.org
 DESCRIPTION:Tech conference in Valencia\, Spain and Online\n\nhttps://dev.
  events/conferences/inted-gzjoi-hd
@@ -302,6 +331,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:GenAI Summit EU
 DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
 UID:da1a81da0e56@startupvalencia.org
 DESCRIPTION:Tech conference in Valencia\, Spain\n\nhttps://dev.events/conf
  erences/gen-ai-summit-eu-h-idgnc7
@@ -325,6 +355,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Spring I/O 2027
 DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
 UID:d0db2d57cf9f@startupvalencia.org
 DESCRIPTION:Tech conference in Valencia\, Spain\n\nhttps://dev.events/conf
  erences/spring-i-o-2027-jf4qaglb
@@ -348,6 +379,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Principal Dev – Masterclass for Tech Leads
 DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
 UID:45a2fea49d3e@startupvalencia.org
 DESCRIPTION:Tech masterclass Online\n\nhttps://dev.events/conferences/prin
  cipal-developer-online-5-2022
@@ -357,12 +389,33 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Drupal Developer Days Valencia 2027
 DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270530
 UID:dd8a2d81fd10@startupvalencia.org
 DESCRIPTION:Tech conference in Valencia\, Spain\n\nhttps://dev.events/conf
  erences/drupal-developer-days-valencia-2027-0zi1jeha
 LOCATION:Valencia\, Spain\, Valencia
 URL:https://dev.events/conferences/drupal-developer-days-valencia-2027-0zi
  1jeha
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:South Summit Madrid 2027
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+UID:54b6bffd8248@startupvalencia.org
+DESCRIPTION:Encuentro internacional de startups\, inversores y corporacion
+ es.\n\nhttps://www.southsummit.io/madrid/
+LOCATION:Madrid
+URL:https://www.southsummit.io/madrid/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DES 2027 (Digital Enterprise Show)
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+UID:b4ed6a22ffde@startupvalencia.org
+DESCRIPTION:Evento B2B de IA y tecnologías exponenciales para la transfor
+ mación de las empresas.\n\nhttps://www.des-show.com/
+LOCATION:FYCMA\, Málaga
+URL:https://www.des-show.com/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels
@@ -429,6 +482,17 @@ LOCATION:Lanzadera\, Valencia
 URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:VDS 2027 (Valencia Digital Summit)
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271022
+UID:7e45817e556f@startupvalencia.org
+DESCRIPTION:Décima edición del gran evento tech de Startup Valencia\, co
+ n startups\, corporaciones e inversores de todo el mundo.\n\nhttps://vds.t
+ ech/
+LOCATION:Ciudad de las Artes y las Ciencias\, Valencia
+URL:https://vds.tech/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels
 DTSTART;TZID="UTC+02:00":20271020T170000
 DTEND;TZID="UTC+02:00":20271020T183000
@@ -441,6 +505,47 @@ DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
  e-angels/
 LOCATION:Lanzadera\, Valencia
 URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tech Show Madrid 2027
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+UID:d478a24f88ca@startupvalencia.org
+DESCRIPTION:Feria profesional de cloud\, ciberseguridad\, datos\, IA\, cen
+ tros de datos y marketing digital.\n\nhttps://www.ifema.es/madrid-tech-sho
+ w
+LOCATION:IFEMA Madrid\, Madrid
+URL:https://www.ifema.es/madrid-tech-show
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Smart City Expo World Congress 2027
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+UID:6b28586b24aa@startupvalencia.org
+DESCRIPTION:El evento internacional de referencia sobre ciudades inteligen
+ tes e innovación urbana.\n\nhttps://www.smartcityexpo.com/
+LOCATION:Fira de Barcelona Gran Via\, Barcelona
+URL:https://www.smartcityexpo.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:IOTSWC 2027 (IOT Solutions World Congress)
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+UID:c442b19f52ce@startupvalencia.org
+DESCRIPTION:Congreso de IoT industrial\, IA y transformación digital\, ju
+ nto al Smart City Expo.\n\nhttps://www.iotsworldcongress.com/
+LOCATION:Fira de Barcelona Gran Via\, Barcelona
+URL:https://www.iotsworldcongress.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Barcelona Cybersecurity Congress 2027
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+UID:ec7b6c12f7f0@startupvalencia.org
+DESCRIPTION:Congreso de ciberseguridad para empresas e instituciones\, jun
+ to al Smart City Expo.\n\nhttps://www.barcelonacybersecuritycongress.com/
+LOCATION:Fira de Barcelona Gran Via\, Barcelona
+URL:https://www.barcelonacybersecuritycongress.com/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels
