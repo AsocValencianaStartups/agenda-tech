@@ -123,6 +123,26 @@ def destacados(cfg: dict, ahora: datetime, hasta: datetime) -> list[dict]:
     return salida
 
 
+# El evento se llama siempre «VDS», nunca «Valencia Digital Summit»
+_VDS = [
+    re.compile(r"\bVDS\s*[\(\[]\s*Val[eè]ncia\s+Digital\s+Summit\s*[\)\]]", re.I),
+    re.compile(r"\bVal[eè]ncia\s+Digital\s+Summit\s*[\(\[]\s*VDS\s*[\)\]]", re.I),
+    re.compile(r"\bVDS\s*[-–—:|·]\s*Val[eè]ncia\s+Digital\s+Summit\b", re.I),
+    re.compile(r"\bVal[eè]ncia\s+Digital\s+Summit\s*[-–—:|·]\s*VDS\b", re.I),
+    re.compile(r"\bVal[eè]ncia\s+Digital\s+Summit\b", re.I),
+]
+
+
+def solo_vds(texto):
+    if not texto:
+        return texto
+    # «VDS 2027 (Valencia Digital Summit)» → «VDS 2027»
+    texto = re.sub(r"(\bVDS(?:\s*'?\d{2,4})?)\s*[\(\[]\s*Val[eè]ncia\s+Digital\s+Summit\s*[\)\]]", r"\1", texto, flags=re.I)
+    for patron in _VDS:
+        texto = patron.sub("VDS", texto)
+    return re.sub(r"\bVDS\s*\(\s*VDS\s*\)", "VDS", texto)
+
+
 def main(config: Path | None = None, datos: Path | None = None) -> int:
     global DATOS
     if datos:
@@ -258,6 +278,12 @@ def main(config: Path | None = None, datos: Path | None = None) -> int:
         tr = ev.pop("_tr", None)
         if tr:                                                  # destacados: textos ya escritos en ES y EN
             ev["es"], ev["en"] = tr["es"], tr["en"]
+
+    for ev in unicos:
+        for obj in (ev, ev.get("es") or {}, ev.get("en") or {}):
+            for k in ("titulo", "descripcion"):
+                if obj.get(k):
+                    obj[k] = solo_vds(obj[k])
 
     # ── Guardar ──
     DATOS.mkdir(exist_ok=True)
