@@ -192,7 +192,7 @@
     fetch(BASE + "data/events.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (datos) {
       EV = datos.eventos.map(function (e) {
         e._ini = new Date(e.inicio); e._fin = e.fin ? new Date(e.fin) : null;
-        e._txt = norm([e.titulo, e.organizador, e.lugar, e.ciudad, e.descripcion, e.es && e.es.titulo, e.en && e.en.titulo, e.es && e.es.descripcion, e.en && e.en.descripcion, (e.temas || []).join(" "), (e.temas || []).map(tema).join(" ")].join(" "));
+        e._txt = norm([e.titulo, e.organizador, e.lugar, e.ciudad, e.descripcion, e.es && e.es.titulo, e.en && e.en.titulo, e.es && e.es.descripcion, e.en && e.en.descripcion, (e.temas || []).join(" "), (e.temas || []).map(tema).join(" ")].join(" ")).replace(/\s+/g, " ");
         return e;
       });
       montar(datos);
@@ -227,7 +227,10 @@
       var ahora = new Date(), hoy = dia(ahora), lim = null;
       if (st.fecha === "7" || st.fecha === "30") lim = new Date(ahora.getTime() + Number(st.fecha) * 864e5);
       if (st.fecha === "semana") { var d = new Date(ahora); d.setDate(d.getDate() + (6 - (d.getDay() + 6) % 7)); d.setHours(23, 59, 59); lim = d; }
-      var pal = norm(st.texto).split(/\s+/).filter(Boolean);
+      // Si la frase completa aparece en algún evento («Startup Valencia»), se busca la frase; si no, cada palabra
+      var frase = norm(st.texto).trim().replace(/\s+/g, " ");
+      var pal = frase.split(" ").filter(Boolean);
+      if (pal.length > 1 && EV.some(function (e) { return e._txt.indexOf(frase) >= 0; })) pal = [frase];
       var lista = EV.filter(function (e) {
         var fin = e._fin || new Date(e._ini.getTime() + 2 * 36e5);
         if (fin < ahora) return false;
