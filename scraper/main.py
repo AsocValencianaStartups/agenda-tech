@@ -84,9 +84,19 @@ def _quitar_enlaces(frase: str) -> str:
     return sin
 
 
+# Frases con instrucciones de inscripción de una plataforma («RSVP here on Meetup is not enough», «DM the admin…»)
+_INSTRUCCIONES = re.compile(
+    r"\b(rsvp|dm (?:the|an?) admin|escribe al admin|send (?:a|us a) dm)\b"
+    r"|\b(meetup|luma|eventbrite)\b.*\b(regist|inscri|rsvp|link|enlace|confirm|plaza|spot)"
+    r"|\b(regist|inscri|rsvp|confirm)\w*\b.*\b(meetup|luma|eventbrite)\b",
+    re.I,
+)
+
+
 def limpiar(texto: str) -> str:
     texto = _EMOJI.sub(" ", texto or "")
     frases = re.split(r"(?<=[.!?])\s+|\n+", texto)
+    frases = [re.sub(r"^\s*(?:IMPORTANT[EO]?|ATENCI[OÓ]N|NOTE|NOTA)\s*:\s*", "", f) for f in frases if not _INSTRUCCIONES.search(f)]
     texto = " ".join(f for f in (_quitar_enlaces(x) for x in frases) if f.strip())
     texto = re.sub(r"\(\s*(?:ver|see)?\s*\)|\[\s*\]", " ", texto)  # paréntesis que quedan vacíos
     texto = re.sub(r"\s+([,.;:!?])", r"\1", texto)
@@ -100,6 +110,9 @@ def resumen(texto: str, n: int = 600) -> str:
     texto = limpiar(texto)
     texto = _RELLENO.sub("", texto).strip()
     texto = _RELLENO_FINAL.sub("", texto).strip()
+    # Una «descripción» que solo es un nombre (pocas palabras, sin frase) no aporta y a veces es errónea
+    if len(re.findall(r"\w+", texto)) <= 9 and not re.search(r"[.!?]", texto):
+        return ""
     if len(texto) <= n:
         return texto
     corte = texto[:n]
