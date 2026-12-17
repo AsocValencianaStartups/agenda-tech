@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T11:46:42.936471+01:00",
+ "generado": "2026-12-17T11:49:45.109758+01:00",
  "total": 44,
  "eventos": [
   {
@@ -350,7 +350,7 @@
    "todo_el_dia": false,
    "sin_hora": false,
    "url": "https://www.eventbrite.co.uk/e/hustle-valencia-entrepreneur-networking-event-tickets-2000057226003",
-   "descripcion": "HUSTLE London Liverpool St Entrepreneur Networking Event",
+   "descripcion": "",
    "organizador": null,
    "lugar": "Café Berlín",
    "direccion": "Carrer de Cadis, 46006, València",
@@ -373,11 +373,11 @@
    "serie": null,
    "es": {
     "titulo": "HUSTLE Valencia Entrepreneur Networking Event",
-    "descripcion": "HUSTLE London Liverpool St Entrepreneur Networking Event"
+    "descripcion": ""
    },
    "en": {
     "titulo": "HUSTLE Valencia Entrepreneur Networking Event",
-    "descripcion": "HUSTLE London Liverpool St Entrepreneur Networking Event"
+    "descripcion": ""
    }
   },
   {
@@ -620,7 +620,7 @@
    "todo_el_dia": false,
    "sin_hora": false,
    "url": "https://luma.com/spacexai-yc1v",
-   "descripcion": "IMPORTANT: LUMA REGISTRATION ONLY RSVP here on Meetup is not enough. Registration happens on Luma only. DM the admin for the Luma link. Your spot is only confirmed once you register on Luma. Grok Build Hackathon Alicante Builders, devs and makers in Alicante, come build with Grok Build for an afternoon. Bring your laptop and your ideas, team up with other builders and ship something real. Saturday, 20 February 2027 15:00 to 19:00 CET ULab, Alicante Spots are limited, so DM the admin for the Luma link now Hosted by Alicante Tech Vibes",
+   "descripcion": "Grok Build Hackathon Alicante Builders, devs and makers in Alicante, come build with Grok Build for an afternoon. Bring your laptop and your ideas, team up with other builders and ship something real.",
    "organizador": "SpaceXSI for Alicante, Spain",
    "lugar": "ULab",
    "direccion": "ULab, Plaça de San Cristóbal, 14, 03002 Alacant, Alicante, España",
@@ -645,11 +645,11 @@
    "serie": null,
    "es": {
     "titulo": "Grok Build Hackathon Alicante",
-    "descripcion": "IMPORTANT: LUMA REGISTRATION ONLY RSVP here on Meetup is not enough. Registration happens on Luma only. DM the admin for the Luma link. Your spot is only confirmed once you register on Luma. Grok Build Hackathon Alicante Builders, devs and makers in Alicante, come build with Grok Build for an afternoon. Bring your laptop and your ideas, team up with other builders and ship something real. Saturday, 20 February 2027 15:00 to 19:00 CET ULab, Alicante Spots are limited, so DM the admin for the Luma link now Hosted by Alicante Tech Vibes"
+    "descripcion": "Grok Build Hackathon Alicante Builders, devs and makers in Alicante, come build with Grok Build for an afternoon. Bring your laptop and your ideas, team up with other builders and ship something real."
    },
    "en": {
     "titulo": "Grok Build Hackathon Alicante",
-    "descripcion": "IMPORTANT: LUMA REGISTRATION ONLY RSVP here on Meetup is not enough. Registration happens on Luma only. DM the admin for the Luma link. Your spot is only confirmed once you register on Luma. Grok Build Hackathon Alicante Builders, devs and makers in Alicante, come build with Grok Build for an afternoon. Bring your laptop and your ideas, team up with other builders and ship something real. Saturday, 20 February 2027 15:00 to 19:00 CET ULab, Alicante Spots are limited, so DM the admin for the Luma link now Hosted by Alicante Tech Vibes"
+    "descripcion": "Grok Build Hackathon Alicante Builders, devs and makers in Alicante, come build with Grok Build for an afternoon. Bring your laptop and your ideas, team up with other builders and ship something real."
    }
   },
   {

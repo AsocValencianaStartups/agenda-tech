@@ -137,9 +137,8 @@ SUMMARY:HUSTLE Valencia Entrepreneur Networking Event
 DTSTART;TZID="UTC+01:00":20270107T170000
 DTEND;TZID="UTC+01:00":20270107T200000
 UID:f285107415ac@startupvalencia.org
-DESCRIPTION:HUSTLE London Liverpool St Entrepreneur Networking Event\n\nht
- tps://www.eventbrite.co.uk/e/hustle-valencia-entrepreneur-networking-event
- -tickets-2000057226003
+DESCRIPTION:\n\nhttps://www.eventbrite.co.uk/e/hustle-valencia-entrepreneu
+ r-networking-event-tickets-2000057226003
 LOCATION:Café Berlín\, Valencia
 URL:https://www.eventbrite.co.uk/e/hustle-valencia-entrepreneur-networking
  -event-tickets-2000057226003
@@ -240,14 +239,10 @@ SUMMARY:Grok Build Hackathon Alicante
 DTSTART;TZID="UTC+01:00":20270220T150000
 DTEND;TZID="UTC+01:00":20270220T190000
 UID:28171b252655@startupvalencia.org
-DESCRIPTION:IMPORTANT: LUMA REGISTRATION ONLY RSVP here on Meetup is not e
- nough. Registration happens on Luma only. DM the admin for the Luma link. 
- Your spot is only confirmed once you register on Luma. Grok Build Hackatho
- n Alicante Builders\, devs and makers in Alicante\, come build with Grok B
- uild for an afternoon. Bring your laptop and your ideas\, team up with oth
- er builders and ship something real. Saturday\, 20 February 2027 15:00 to 
- 19:00 CET ULab\, Alicante Spots are limited\, so DM the admin for the Luma
-  link now Hosted by Alicante Tech Vibes\n\nhttps://luma.com/spacexai-yc1v
+DESCRIPTION:Grok Build Hackathon Alicante Builders\, devs and makers in Al
+ icante\, come build with Grok Build for an afternoon. Bring your laptop an
+ d your ideas\, team up with other builders and ship something real.\n\nhtt
+ ps://luma.com/spacexai-yc1v
 LOCATION:ULab\, Alicante
 URL:https://luma.com/spacexai-yc1v
 END:VEVENT
