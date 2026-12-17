@@ -49,17 +49,6 @@ LOCATION:Sam's Café\, Valencia
 URL:https://luma.com/founders-qty6
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Tuesday Artificial Intelligence Talks for Digital Nomads & Expats
-DTSTART;VALUE=DATE:20261222
-UID:844115c17f73@startupvalencia.org
-DESCRIPTION:Chill with fellow digital nomads and expats while diving into 
- the latest AI trends and ideas.\n\nhttps://www.eventbrite.es/e/tuesday-art
- ificial-intelligence-talks-for-digital-nomads-expats-tickets-2006071345396
-LOCATION:MR Cafe\, Valencia
-URL:https://www.eventbrite.es/e/tuesday-artificial-intelligence-talks-for-
- digital-nomads-expats-tickets-2006071345396
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Martes de puertas abiertas
 DTSTART;TZID="UTC+01:00":20261222T183000
 DTEND;TZID="UTC+01:00":20261222T203000
@@ -72,6 +61,18 @@ DESCRIPTION:Los martes cada 2 semanas\, el Hackerspace Valencia celebra su
  s/317726388/
 LOCATION:Hackerspace Valencia\, Valencia
 URL:https://www.meetup.com/hackerspace-valencia/events/317726388/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tuesday Artificial Intelligence Talks for Digital Nomads & Expats
+DTSTART;TZID="UTC+01:00":20261222T193000
+DTEND;TZID="UTC+01:00":20261222T210000
+UID:844115c17f73@startupvalencia.org
+DESCRIPTION:Chill with fellow digital nomads and expats while diving into 
+ the latest AI trends and ideas.\n\nhttps://www.eventbrite.es/e/tuesday-art
+ ificial-intelligence-talks-for-digital-nomads-expats-tickets-2006071345396
+LOCATION:MR Cafe\, Valencia
+URL:https://www.eventbrite.es/e/tuesday-artificial-intelligence-talks-for-
+ digital-nomads-expats-tickets-2006071345396
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Co-working Session for Entrepreneurs
@@ -117,7 +118,8 @@ URL:https://www.meetup.com/valencia-entrepreneurs/events/317604968/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HUSTLE Valencia Entrepreneur Networking Event
-DTSTART;VALUE=DATE:20270107
+DTSTART;TZID="UTC+01:00":20270107T170000
+DTEND;TZID="UTC+01:00":20270107T200000
 UID:f285107415ac@startupvalencia.org
 DESCRIPTION:HUSTLE London Liverpool St Entrepreneur Networking Event\n\nht
  tps://www.eventbrite.co.uk/e/hustle-valencia-entrepreneur-networking-event
@@ -170,7 +172,8 @@ URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AI-Native SDLC: de señales a prod!
-DTSTART;VALUE=DATE:20270125
+DTSTART;TZID="UTC+01:00":20270125T183000
+DTEND;TZID="UTC+01:00":20270125T203000
 UID:6fa1c2079f5f@startupvalencia.org
 DESCRIPTION:Ven a descubrir cómo llevar tus proyectos AI desde la idea ha
  sta la producción sin complicaciones.\n\nhttps://www.eventbrite.es/e/ai-n
@@ -227,7 +230,8 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Global Power Platform Bootcamp & Global AI Bootcamp - Castellón 2
  027
-DTSTART;VALUE=DATE:20270220
+DTSTART;TZID="UTC+01:00":20270220T090000
+DTEND;TZID="UTC+01:00":20270220T143000
 UID:4525fe136f98@startupvalencia.org
 DESCRIPTION:Vente al Global Power Platform Bootcamp & Global AI Bootcamp 2
  027 en Castellón. Con mucha diversión y más conocimiento.\n\nhttps://ww
