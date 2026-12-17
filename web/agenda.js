@@ -140,9 +140,9 @@
     ".sva-menu.on{display:block}",
     ".sva-menu a{display:block;padding:9px 12px;border-radius:8px;color:var(--sva-tinta)!important;text-decoration:none!important;font-size:14px}",
     ".sva-menu a:hover{background:var(--sva-suave)}",
-    ".sva-btn{display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--sva-tinta)!important;border:1px solid #d6d6d6;border-radius:160px;padding:13px 26px;font-size:16px;font-weight:400;line-height:1.2;text-decoration:none!important;white-space:nowrap;transition:border-color .15s,background .15s}",
+    ".sva-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--sva-tinta)!important;border:1px solid #d6d6d6;border-radius:160px;height:46px;padding:0 20px;font-size:16px;font-weight:400;line-height:1;box-sizing:border-box;text-decoration:none!important;white-space:nowrap;transition:border-color .15s,background .15s}",
     ".sva-btn:hover{border-color:var(--sva-tinta);background:#fafafa}",
-    ".sva-btn svg{width:22px;height:22px}",
+    ".sva-btn svg{width:20px;height:20px}",
     ".sva-btn .sva-r{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center;margin-left:-8px}",
     ".sva-btn .sva-r svg{width:14px;height:14px}",
     ".sva-vacio{text-align:center;padding:64px 20px;color:var(--sva-gris)}",
@@ -152,7 +152,7 @@
     ".sva-cta h3{font-family:'Aeonik Pro','Plus Jakarta Sans',sans-serif;font-weight:400;font-size:28px;line-height:1.2;margin:0 0 4px}",
     ".sva-cta p{margin:0;color:var(--sva-gris)}",
     ".sva-nota{font-size:13px;color:var(--sva-gris);margin-top:18px}",
-    "@media (max-width:720px){.sva-ev{grid-template-columns:1fr;padding:18px}.sva-acc{flex-direction:row;align-items:center}.sva-filtros .sva-sel{flex:1 1 calc(50% - 5px);max-width:none;font-size:14px;padding-left:14px!important;padding-right:30px!important;background-position:right 12px center!important}.sva-buscar{flex-basis:100%}.sva-dia h3{font-size:22px}.sva-tabs{gap:18px}}",
+    "@media (max-width:720px){.sva-ev{grid-template-columns:1fr;padding:18px}.sva-acc{flex-direction:row;align-items:center}.sva-filtros .sva-sel{flex:1 1 calc(50% - 5px);max-width:none;font-size:14px;padding-left:14px!important;padding-right:30px!important;background-position:right 12px center!important}.sva-buscar{flex-basis:100%}.sva-dia h3{font-size:22px}.sva-tabs{gap:18px}.sva-btn{height:42px;padding:0 18px;font-size:15px}.sva-btn svg{width:18px;height:18px}}",
   ].join("");
 
   /* ───────── Utilidades ───────── */
