@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T11:19:26.513012+01:00",
+ "generado": "2026-12-17T11:23:42.459356+01:00",
  "total": 52,
  "eventos": [
   {
@@ -1662,7 +1662,9 @@
    "precio": null,
    "idioma": "en",
    "temas": [
-    "Startups e inversión"
+    "Startups e inversión",
+    "Tecnología e innovación",
+    "Inteligencia artificial"
    ],
    "formato": [],
    "imagen": null,
