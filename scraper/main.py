@@ -371,13 +371,13 @@ def main(config: Path | None = None, datos: Path | None = None) -> int:
     return 0
 
 
-_SIN_INFO = re.compile(r"preview is not available|page not found|p[aá]gina no encontrada|event (?:has been )?(?:deleted|removed)|this event (?:is|has) (?:ended|been cancell?ed)", re.I)
+_SIN_INFO = re.compile(r"preview is not available", re.I)     # fichas vacías de dev.events
 
 
 def comprobar_enlaces(eventos: list[dict]) -> None:
-    """Quita el enlace de los eventos cuya página no existe (404/410) o no tiene información.
+    """Quita el enlace de los eventos cuya página no existe (404/410) o es una ficha vacía.
     Si una web no responde o bloquea a los robots (403, 429…), el enlace se mantiene: no se sabe si está roto."""
-    import requests
+    from .fetchers import _session
 
     vistos: dict[str, bool] = {}
     for ev in eventos:
@@ -385,16 +385,18 @@ def comprobar_enlaces(eventos: list[dict]) -> None:
         if not url or ev.get("destacado"):
             continue
         if url not in vistos:
-            roto = False
+            roto, motivo = False, ""
             try:
-                r = requests.get(url, timeout=20, allow_redirects=True,
-                                 headers={"User-Agent": "Mozilla/5.0 (CalendarioTechCV; +https://startupvalencia.org/calendar/)"})
-                roto = r.status_code in (404, 410) or (r.ok and bool(_SIN_INFO.search(r.text[:200000])))
+                r = _session.get(url, timeout=20, allow_redirects=True)
+                if r.status_code in (404, 410):
+                    roto, motivo = True, f"HTTP {r.status_code}"
+                elif r.ok and _SIN_INFO.search(r.text[:200000]):
+                    roto, motivo = True, "ficha sin información"
             except Exception:  # noqa: BLE001
-                roto = False
+                pass
             vistos[url] = roto
             if roto:
-                print(f"   ✗ enlace roto, se quita: {url}")
+                print(f"   ✗ enlace roto ({motivo}), se quita: {url}")
         if vistos[url]:
             ev["url"] = None
 

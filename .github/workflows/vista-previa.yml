@@ -7,7 +7,7 @@ on:
     branches: ["vista-previa-*"]
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   vista-previa:
@@ -23,7 +23,10 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python -m scraper.main
-      - uses: actions/upload-artifact@v4
-        with:
-          name: datos-vista-previa
-          path: data/
+      - name: Guardar los datos en la rama de vista previa (no en main)
+        run: |
+          git config user.name "agenda-bot"
+          git config user.email "agenda-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Datos de vista previa [skip ci]"
+          git push origin HEAD
