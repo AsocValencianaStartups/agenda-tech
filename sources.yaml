@@ -95,7 +95,169 @@ fuentes:
   - {nombre: Distrito Digital CV,   tipo: web, url: "https://distritodigitalcv.es/agenda/",   confianza: alta, activa: false}  # certificado caducado (dic 2026)
   - {nombre: Espaitec (UJI),        tipo: web, url: "https://espaitec.uji.es/eventos/",       confianza: normal}
 
+# ─────────────────────────────────────────────────────────────
+#  EVENTOS DESTACADOS (añadidos a mano)
+#  Grandes eventos importantes para Startup Valencia, aunque no sean en la Comunitat Valenciana.
+#  Siempre aparecen: no pasan por el filtro tech, ni el de provincia, ni la lista «excluir».
+#  - desde / hasta: AAAA-MM-DD (hasta = último día). Si «desde» está vacío, el evento no sale
+#    hasta que se ponga la fecha (útil para dejar preparada la próxima edición).
+#  - temas: usa las mismas temáticas de la agenda.
+#  - Cuando pase una edición, cambia las fechas por las de la siguiente.
+# ─────────────────────────────────────────────────────────────
+destacados:
+
+  - titulo: ISE 2027 (Integrated Systems Europe)
+    desde: 2027-02-02
+    hasta: 2027-02-05
+    ciudad: Barcelona
+    lugar: Fira de Barcelona Gran Via
+    url: https://www.iseurope.org/
+    temas: ["Hardware, robótica e industria"]
+    es: Feria internacional de referencia en audiovisual profesional e integración de sistemas.
+    en: The leading international trade show for professional AV and systems integration.
+
+  - titulo: MWC Barcelona 2027
+    desde: 2027-03-01
+    hasta: 2027-03-04
+    ciudad: Barcelona
+    lugar: Fira de Barcelona Gran Via
+    url: https://www.mwcbarcelona.com/
+    temas: [Tecnología e innovación]
+    es: El mayor congreso mundial de conectividad y tecnología móvil.
+    en: The world's largest connectivity and mobile technology event.
+
+  - titulo: 4YFN 2027 (4 Years From Now)
+    desde: 2027-03-01
+    hasta: 2027-03-04
+    ciudad: Barcelona
+    lugar: Fira de Barcelona Gran Via
+    url: https://www.4yfn.com/
+    temas: [Startups e inversión]
+    es: El evento de startups del MWC Barcelona, con emprendedores, inversores y corporaciones.
+    en: MWC Barcelona's startup event, bringing together founders, investors and corporates.
+
+  - titulo: Talent Arena 2027
+    desde: 2027-03-01
+    hasta: 2027-03-03
+    ciudad: Barcelona
+    lugar: Fira de Barcelona Montjuïc
+    url: https://talentarena.tech/
+    temas: [Desarrollo de software]
+    es: Gran encuentro europeo de talento digital y desarrolladores, en paralelo al MWC.
+    en: Europe's major gathering for digital talent and developers, held alongside MWC.
+
+  - titulo: South Summit Madrid 2027
+    desde: 2027-06-02
+    hasta: 2027-06-04
+    ciudad: Madrid
+    url: https://www.southsummit.io/madrid/
+    temas: [Startups e inversión]
+    es: Encuentro internacional de startups, inversores y corporaciones.
+    en: International meeting point for startups, investors and corporates.
+
+  - titulo: DES 2027 (Digital Enterprise Show)
+    desde: 2027-06-08
+    hasta: 2027-06-10
+    ciudad: Málaga
+    lugar: FYCMA
+    url: https://www.des-show.com/
+    temas: [Inteligencia artificial, Tecnología e innovación]
+    es: Evento B2B de IA y tecnologías exponenciales para la transformación de las empresas.
+    en: B2B event on AI and exponential technologies for business transformation.
+
+  - titulo: VDS 2027 (Valencia Digital Summit)
+    desde: 2027-10-20
+    hasta: 2027-10-21
+    ciudad: Valencia
+    lugar: Ciudad de las Artes y las Ciencias
+    url: https://vds.tech/
+    temas: [Startups e inversión]
+    es: Décima edición del gran evento tech de Startup Valencia, con startups, corporaciones e inversores de todo el mundo.
+    en: The 10th edition of Startup Valencia's flagship tech event, with startups, corporates and investors from around the world.
+
+  - titulo: Tech Show Madrid 2027
+    desde: 2027-10-27
+    hasta: 2027-10-28
+    ciudad: Madrid
+    lugar: IFEMA Madrid
+    url: https://www.ifema.es/madrid-tech-show
+    temas: [Cloud y datos, Ciberseguridad, Inteligencia artificial]
+    es: Feria profesional de cloud, ciberseguridad, datos, IA, centros de datos y marketing digital.
+    en: Trade show for cloud, cybersecurity, data, AI, data centres and digital marketing.
+
+  - titulo: Smart City Expo World Congress 2027
+    desde: 2027-11-02
+    hasta: 2027-11-04
+    ciudad: Barcelona
+    lugar: Fira de Barcelona Gran Via
+    url: https://www.smartcityexpo.com/
+    temas: [Tecnología e innovación]
+    es: El evento internacional de referencia sobre ciudades inteligentes e innovación urbana.
+    en: The leading international event on smart cities and urban innovation.
+
+  - titulo: IOTSWC 2027 (IOT Solutions World Congress)
+    desde: 2027-11-02
+    hasta: 2027-11-04
+    ciudad: Barcelona
+    lugar: Fira de Barcelona Gran Via
+    url: https://www.iotsworldcongress.com/
+    temas: ["Hardware, robótica e industria"]
+    es: Congreso de IoT industrial, IA y transformación digital, junto al Smart City Expo.
+    en: Congress on industrial IoT, AI and digital transformation, co-located with Smart City Expo.
+
+  - titulo: Barcelona Cybersecurity Congress 2027
+    desde: 2027-11-02
+    hasta: 2027-11-04
+    ciudad: Barcelona
+    lugar: Fira de Barcelona Gran Via
+    url: https://www.barcelonacybersecuritycongress.com/
+    temas: [Ciberseguridad]
+    es: Congreso de ciberseguridad para empresas e instituciones, junto al Smart City Expo.
+    en: Cybersecurity congress for businesses and institutions, co-located with Smart City Expo.
+
+  # ── Pendientes de fecha 2027 (salen solos en cuanto se rellene «desde» y «hasta») ──
+  - titulo: Talent Land España 2027        # 2026: 24-26 nov, Málaga
+    desde:
+    hasta:
+    ciudad: Málaga
+    lugar: FYCMA
+    url: https://talent-land.es/
+    temas: [Tecnología e innovación]
+    es: Gran evento de talento, tecnología, emprendimiento y creación digital.
+    en: A major event on talent, technology, entrepreneurship and digital creation.
+
+  - titulo: Alhambra Venture 2027          # 2026: 8-10 jul, Granada
+    desde:
+    hasta:
+    ciudad: Granada
+    lugar: Palacio de Congresos de Granada
+    url: https://www.alhambraventure.com/
+    temas: [Startups e inversión]
+    es: El mayor evento de emprendimiento e inversión del sur de España.
+    en: The largest startup and investment event in southern Spain.
+
+  - titulo: B-Venture 2027                 # 2026: 21-22 abr, Bilbao
+    desde:
+    hasta:
+    ciudad: Bilbao
+    lugar: Palacio Euskalduna
+    url: https://www.b-venture.com/
+    temas: [Startups e inversión]
+    es: El mayor foro de startups e inversión del norte de España.
+    en: The largest startup and investment forum in northern Spain.
+
+  - titulo: Startup OLÉ Salamanca 2027     # 2026: 13-15 oct, Salamanca
+    desde:
+    hasta:
+    ciudad: Salamanca
+    lugar: Palacio de Congresos de Castilla y León
+    url: https://startupole.eu/
+    temas: [Startups e inversión]
+    es: Feria internacional de innovación, tecnología y emprendimiento.
+    en: International trade fair for innovation, technology and entrepreneurship.
+
 # Organizadores o palabras que nunca deben aparecer (competidores de VDS, etc.)
+# (no afecta a los «destacados» de arriba)
 excluir:
   - Slush
   - 4YFN

@@ -65,6 +65,64 @@ def fusionar(principal: dict, otro: dict) -> None:
     principal["temas"] = list(dict.fromkeys(principal["temas"] + otro["temas"]))
 
 
+def _fecha(v) -> datetime | None:
+    """Acepta fechas de YAML (date) o texto 'AAAA-MM-DD'."""
+    if not v:
+        return None
+    d = v if hasattr(v, "year") else datetime.strptime(str(v), "%Y-%m-%d")
+    return datetime(d.year, d.month, d.day, tzinfo=TZ)
+
+
+def destacados(cfg: dict, ahora: datetime, hasta: datetime) -> list[dict]:
+    """Eventos importantes añadidos a mano en sources.yaml (pueden ser fuera de la Comunitat Valenciana).
+
+    No pasan por el filtro tech, ni por el de provincia, ni por la lista de exclusión.
+    Los que no tienen fecha («desde» vacío) se ignoran hasta que se publique la fecha.
+    """
+    salida = []
+    for d in cfg.get("destacados") or []:
+        inicio = _fecha(d.get("desde"))
+        if not d.get("titulo") or not inicio or d.get("activa") is False:
+            continue
+        fin = (_fecha(d.get("hasta")) or inicio) + timedelta(hours=23, minutes=59)
+        if fin < ahora or inicio > hasta:
+            continue
+        provincia, ciudad = ubicar(d.get("ciudad"), d.get("lugar"), None)
+        desc = {"es": (d.get("es") or "").strip(), "en": (d.get("en") or "").strip()}
+        salida.append({
+            "id": id_evento(d["titulo"], inicio),
+            "titulo": d["titulo"],
+            "inicio": inicio.isoformat(),
+            "fin": fin.isoformat(),
+            "todo_el_dia": True,
+            "sin_hora": False,
+            "url": d.get("url"),
+            "descripcion": desc["es"] or desc["en"],
+            "organizador": d.get("organizador"),
+            "lugar": d.get("lugar"),
+            "direccion": None,
+            "ciudad": ciudad or d.get("ciudad"),
+            "provincia": provincia,
+            "modalidad": "presencial",
+            "gratis": d.get("gratis"),
+            "precio": d.get("precio"),
+            "idioma": d.get("idioma", "en"),
+            "temas": d.get("temas") or ["Tecnología e innovación"],
+            "formato": [],
+            "imagen": None,
+            "fuentes": ["Destacados (sources.yaml)"],
+            "serie": None,
+            "destacado": True,
+            "_confianza": "alta",
+            "_puntos": 99,
+            "_tr": {
+                "es": {"titulo": d.get("titulo_es") or d["titulo"], "descripcion": desc["es"] or desc["en"]},
+                "en": {"titulo": d.get("titulo_en") or d["titulo"], "descripcion": desc["en"] or desc["es"]},
+            },
+        })
+    return salida
+
+
 def main(config: Path | None = None, datos: Path | None = None) -> int:
     global DATOS
     if datos:
@@ -177,8 +235,11 @@ def main(config: Path | None = None, datos: Path | None = None) -> int:
         elif ev["_puntos"] >= UMBRAL_TECH and ev["temas"]:
             eventos.append(ev)
 
+    # ── Eventos destacados añadidos a mano (van primero: ganan si hay duplicado) ──
+    eventos = destacados(cfg, ahora, hasta) + eventos
+
     # ── Quitar duplicados (el mismo evento publicado en varias plataformas) ──
-    eventos.sort(key=lambda e: (e["inicio"], e["_confianza"] != "alta"))
+    eventos.sort(key=lambda e: (e["inicio"], not e.get("destacado"), e["_confianza"] != "alta"))
     unicos: list[dict] = []
     for ev in eventos:
         igual = next((u for u in unicos if parecidos(u, ev)), None)
@@ -192,7 +253,11 @@ def main(config: Path | None = None, datos: Path | None = None) -> int:
 
     # ── Traducir títulos y descripciones (página en español / página en inglés) ──
     cache_tr = cargar_json(DATOS / "cache_traducciones.json", {})
-    traducir(unicos, cache_tr)
+    traducir([e for e in unicos if "_tr" not in e], cache_tr)
+    for ev in unicos:
+        tr = ev.pop("_tr", None)
+        if tr:                                                  # destacados: textos ya escritos en ES y EN
+            ev["es"], ev["en"] = tr["es"], tr["en"]
 
     # ── Guardar ──
     DATOS.mkdir(exist_ok=True)
@@ -222,6 +287,8 @@ def generar_ics(eventos: list[dict]) -> bytes:
         inicio = datetime.fromisoformat(e["inicio"])
         if e["todo_el_dia"]:
             v.add("dtstart", inicio.date())
+            if e.get("fin"):                                    # eventos de varios días
+                v.add("dtend", datetime.fromisoformat(e["fin"]).date() + timedelta(days=1))
         else:
             v.add("dtstart", inicio)
             v.add("dtend", datetime.fromisoformat(e["fin"]) if e["fin"] else inicio + timedelta(hours=2))

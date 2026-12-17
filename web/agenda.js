@@ -28,7 +28,6 @@
       agenda: "Agenda", ingles: "En inglés", guardados: "Guardados", temas: "Todas las temáticas",
       eventos: function (n) { return n === 1 ? "1 evento" : n + " eventos"; },
       quitar: "Quitar filtros", masInfo: "Más info", verHorario: "Ver horario", todoDia: "Todo el día",
-      repite: function (n) { return "Se repite · ver " + n + " fechas más"; },
       guardar: "Guardar", quitarGuardado: "Quitar de guardados", anadirCal: "Añadir a mi calendario",
       vacioG: "Aún no has guardado eventos", vacioGt: "Pulsa la estrella de un evento para tenerlo aquí.",
       vacio: "No hay eventos con estos filtros", vaciot: "Prueba a quitar algún filtro o a buscar otra cosa.",
@@ -45,7 +44,6 @@
       agenda: "All events", ingles: "In English", guardados: "Saved", temas: "All topics",
       eventos: function (n) { return n === 1 ? "1 event" : n + " events"; },
       quitar: "Clear filters", masInfo: "More info", verHorario: "See schedule", todoDia: "All day",
-      repite: function (n) { return "Recurring · see " + n + " more dates"; },
       guardar: "Save", quitarGuardado: "Remove from saved", anadirCal: "Add to my calendar",
       vacioG: "You haven't saved any events yet", vacioGt: "Tap the star on an event to keep it here.",
       vacio: "No events match these filters", vaciot: "Try removing a filter or searching for something else.",
@@ -72,6 +70,7 @@
     cal: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 6h16v14H4zM8 3v5M16 3v5M4 10h16M12 13v5M9.5 15.5h5"/></svg>',
     flecha: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M5 12h14M13 6l6 6-6 6"/></svg>',
     lupa: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" d="m20 20-3.5-3.5"/></svg>',
+    gafas: '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14.5h7v3.5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM14 14.5h7v3.5a2 2 0 0 1-2 2h-3a2 2 0 0 1-2-2zM10 15.5c.6-.6 1.3-.9 2-.9s1.4.3 2 .9M3 14.5 5 5.5h2M21 14.5l-2-9h-2"/></g></svg>',
     rayo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>',
   };
 
@@ -131,7 +130,6 @@
     ".sva-etq.g{background:#e9f7ee;color:#11713a;cursor:default}",
     ".sva-etq.p{background:#fff3e2;color:#8c5300;cursor:default}",
     ".sva-etq.o,.sva-etq.en{background:transparent;border:1.5px solid var(--sva-borde);color:var(--sva-tinta);cursor:default}",
-    ".sva-etq.s{background:transparent;border:1.5px dashed var(--sva-borde-h);color:var(--sva-azul)}",
     ".sva-acc{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:12px}",
     ".sva-iconos{display:flex;gap:8px}",
     ".sva-ico{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--sva-borde);background:#fff;display:grid;place-items:center;cursor:pointer;padding:0;position:relative;color:var(--sva-tinta)}",
@@ -142,8 +140,9 @@
     ".sva-menu.on{display:block}",
     ".sva-menu a{display:block;padding:9px 12px;border-radius:8px;color:var(--sva-tinta)!important;text-decoration:none!important;font-size:14px}",
     ".sva-menu a:hover{background:var(--sva-suave)}",
-    ".sva-btn{display:inline-flex;align-items:center;gap:8px;background:var(--sva-azul);color:#fff!important;border-radius:160px;padding:10px 18px;font-size:16px;font-weight:500;text-decoration:none!important;white-space:nowrap;border:0;transition:background .15s}",
-    ".sva-btn:hover{background:var(--sva-azul-h)}",
+    ".sva-btn{display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--sva-tinta)!important;border:1px solid #d6d6d6;border-radius:160px;padding:13px 26px;font-size:16px;font-weight:400;line-height:1.2;text-decoration:none!important;white-space:nowrap;transition:border-color .15s,background .15s}",
+    ".sva-btn:hover{border-color:var(--sva-tinta);background:#fafafa}",
+    ".sva-btn svg{width:22px;height:22px}",
     ".sva-btn .sva-r{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center;margin-left:-8px}",
     ".sva-btn .sva-r svg{width:14px;height:14px}",
     ".sva-vacio{text-align:center;padding:64px 20px;color:var(--sva-gris)}",
@@ -160,16 +159,24 @@
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function norm(s) { return String(s == null ? "" : s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
   function leer(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
+  // «Startups e inversión» → «Startups e Inversión» (las conjunciones y preposiciones cortas, en minúscula)
+  var MENORES = /^(y|e|o|u|de|del|la|las|el|los|en|a|con|por|para|and|or|of|the|in|on|for|to|with|&)$/;
+  function titulo(s) {
+    return String(s || "").split(" ").map(function (p, i) {
+      return i > 0 && MENORES.test(p.toLowerCase()) ? p.toLowerCase() : p.charAt(0).toUpperCase() + p.slice(1);
+    }).join(" ");
+  }
   function guardarLS(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 
   function iniciar(raiz) {
     var lang = (raiz.getAttribute("data-lang") || document.documentElement.lang || "es").slice(0, 2).toLowerCase() === "en" ? "en" : "es";
     var t = T[lang];
-    var tema = function (x) { return lang === "en" ? (TEMAS_EN[x] || x) : x; };
+    var tema = function (x) { return titulo(lang === "en" ? (TEMAS_EN[x] || x) : x); };
     var fmt = function (d, o) { var opts = { timeZone: TZ }; for (var k in o) opts[k] = o[k]; return new Intl.DateTimeFormat(t.locale, opts).format(d); };
+    var fechaEN = function (d, o) { var opts = { timeZone: TZ, month: "short", day: "numeric", year: "numeric" }; for (var k in o) opts[k] = o[k]; return new Intl.DateTimeFormat("en-US", opts).format(d); };
     var dia = function (d) { var p = new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(d); return p; };
     var form = raiz.getAttribute("data-form") || FORM_DEFECTO;
-    var st = { texto: "", lugar: "", fecha: "", tema: "", series: {} };
+    var st = { texto: "", lugar: "", fecha: "", tema: "" };
     var EV = [], guard = leer("sv-guardados", []);
 
     if (!document.getElementById("sva-css")) {
@@ -233,18 +240,13 @@
         for (var i = 0; i < pal.length; i++) if (e._txt.indexOf(pal[i]) < 0) return false;
         return true;
       });
-      var vistos = {};
-      return lista.filter(function (e) {
-        if (!e.serie || st.series[e.serie]) return true;
-        vistos[e.serie] = (vistos[e.serie] || 0) + 1;
-        return vistos[e.serie] === 1;
-      });
+      return lista;
     }
 
     function gcal(e) {
       var f = function (d) { return d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, ""); };
       var fin = e._fin || new Date(e._ini.getTime() + 2 * 36e5);
-      var fechas = e.todo_el_dia ? dia(e._ini).replace(/-/g, "") + "/" + dia(new Date(e._ini.getTime() + 864e5)).replace(/-/g, "") : f(e._ini) + "/" + f(fin);
+      var fechas = e.todo_el_dia ? dia(e._ini).replace(/-/g, "") + "/" + dia(new Date((e._fin || e._ini).getTime() + 864e5)).replace(/-/g, "") : f(e._ini) + "/" + f(fin);
       var p = new URLSearchParams({ action: "TEMPLATE", text: e.titulo, dates: fechas, ctz: TZ, details: (e.descripcion || "") + "\n\n" + (e.url || ""),
         location: [e.lugar, e.direccion || e.ciudad].filter(Boolean).join(", ") });
       return "https://calendar.google.com/calendar/render?" + p.toString();
@@ -267,20 +269,19 @@
 
     function tarjeta(e) {
       var X = tx(e);
-      var hora = e.sin_hora ? t.verHorario : e.todo_el_dia ? t.todoDia : fmt(e._ini, { hour: "2-digit", minute: "2-digit" }) + (e._fin && !e.todo_el_dia ? " – " + fmt(e._fin, { hour: "2-digit", minute: "2-digit" }) : "");
+      var variosDias = e.todo_el_dia && e._fin && dia(e._fin) !== dia(e._ini);
+      var hora = e.sin_hora ? t.verHorario : variosDias ? fechaEN(e._ini, { year: undefined }) + " – " + fechaEN(e._fin) : e.todo_el_dia ? t.todoDia : fmt(e._ini, { hour: "2-digit", minute: "2-digit" }) + (e._fin && !e.todo_el_dia ? " – " + fmt(e._fin, { hour: "2-digit", minute: "2-digit" }) : "");
       var lugar = e.modalidad === "online" ? "<span>" + I.online + t.online + "</span>"
         : (e.lugar || e.ciudad) ? "<span>" + I.lugar + esc([e.lugar, e.ciudad].filter(Boolean).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(", ")) + "</span>" : "";
       var precio = e.gratis === true ? '<span class="sva-etq g">' + t.gratis + "</span>" : e.gratis === false ? '<span class="sva-etq p">' + esc(e.precio || t.pago) + "</span>" : "";
-      var otras = e.serie ? EV.filter(function (x) { return x.serie === e.serie && x.id !== e.id && x._ini > e._ini; }).length : 0;
-      var serie = otras && !st.series[e.serie] ? '<button type="button" class="sva-etq s" data-serie="' + e.serie + '">' + t.repite(otras) + "</button>" : "";
       var titulo = e.url ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(X.titulo) + "</a>" : esc(X.titulo);
       return '<article class="sva-ev"><div>' +
         "<h4>" + titulo + "</h4>" +
         (X.descripcion ? '<p class="sva-desc">' + esc(X.descripcion) + "</p>" : "") +
         '<div class="sva-meta"><span>' + I.reloj + hora + "</span>" + lugar + (e.organizador ? "<span>" + I.org + esc(e.organizador) + "</span>" : "") + "</div>" +
-        '<div class="sva-etqs">' + precio + (e.modalidad === "online" ? '<span class="sva-etq o">' + t.online + "</span>" : "") +         (e.temas || []).map(function (x) { return '<button type="button" class="sva-etq" data-tema="' + esc(x) + '">' + esc(tema(x)) + "</button>"; }).join("") + serie + "</div></div>" +
+        '<div class="sva-etqs">' + precio + (e.modalidad === "online" ? '<span class="sva-etq o">' + t.online + "</span>" : "") +         (e.temas || []).map(function (x) { return '<button type="button" class="sva-etq" data-tema="' + esc(x) + '">' + esc(tema(x)) + "</button>"; }).join("") + "</div></div>" +
         '<div class="sva-acc">' +
-        (e.url ? '<a class="sva-btn" href="' + esc(e.url) + '" target="_blank" rel="noopener">' + t.masInfo + " " + I.flecha + "</a>" : "") +
+        (e.url ? '<a class="sva-btn" href="' + esc(e.url) + '" target="_blank" rel="noopener">' + I.gafas + t.masInfo + "</a>" : "") +
         "</div></article>";
     }
 
@@ -295,12 +296,11 @@
       }
       var hoy = dia(new Date()), man = dia(new Date(Date.now() + 864e5)), grupos = [], idx = {};
       lista.forEach(function (e) { var k = dia(e._ini); if (!(k in idx)) { idx[k] = grupos.length; grupos.push([k, []]); } grupos[idx[k]][1].push(e); });
-      var anio = new Date().getFullYear();
       cont.innerHTML = grupos.map(function (g) {
         var d = g[1][0]._ini;
         var cab = g[0] === hoy ? t.hoy : g[0] === man ? t.manana : fmt(d, { weekday: "long" });
         cab = cab.charAt(0).toUpperCase() + cab.slice(1);
-        var fecha = fmt(d, { day: "numeric", month: "long", year: d.getFullYear() !== anio ? "numeric" : undefined });
+        var fecha = fechaEN(d);
         return '<section class="sva-dia"><h3>' + cab + " <span>" + fecha + "</span></h3>" + g[1].map(tarjeta).join("") + "</section>";
       }).join("");
     }
@@ -314,7 +314,7 @@
         var f = ev.target.getAttribute("data-f"); if (f && f !== "texto") { st[f] = ev.target.value; pintar(); }
       });
       raiz.addEventListener("click", function (ev) {
-        var el = ev.target.closest("[data-tema],[data-guardar],[data-menu],[data-ics],[data-serie],[data-vista],[data-limpiar]");
+        var el = ev.target.closest("[data-tema],[data-guardar],[data-menu],[data-ics],[data-vista],[data-limpiar]");
         [].forEach.call(raiz.querySelectorAll(".sva-menu.on"), function (m) { if (!el || m.getAttribute("data-menu-de") !== el.getAttribute("data-menu")) m.classList.remove("on"); });
         if (!el) return;
         if (el.hasAttribute("data-tema")) {
@@ -330,8 +330,6 @@
           raiz.querySelector('[data-menu-de="' + el.getAttribute("data-menu") + '"]').classList.toggle("on");
         } else if (el.hasAttribute("data-ics")) {
           ev.preventDefault(); var e = EV.filter(function (x) { return x.id === el.getAttribute("data-ics"); })[0]; if (e) ics(e);
-        } else if (el.hasAttribute("data-serie")) {
-          st.series[el.getAttribute("data-serie")] = 1; pintar();
         } else if (el.hasAttribute("data-vista")) {
           [].forEach.call(raiz.querySelectorAll(".sva-tab"), function (b) { b.setAttribute("aria-selected", b === el); });
           st.vista = el.getAttribute("data-vista"); pintar();

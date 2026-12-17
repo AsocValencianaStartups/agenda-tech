@@ -82,6 +82,11 @@ y pulsa **Commit changes**. La agenda se regenera sola en un par de minutos.
 - `confianza: alta` → todo lo que publica esa fuente entra (comunidades tech conocidas).
 - `confianza: normal` → pasa por el filtro tech (búsquedas generales de Luma, Meetup o Eventbrite).
 
+### Añadir un evento destacado (aunque no sea en la Comunitat Valenciana)
+En `sources.yaml`, sección `destacados:`, copia un bloque y cambia título, fechas (`desde` / `hasta`), ciudad, enlace,
+temáticas y las dos descripciones (ES y EN). Siempre aparecen, aunque estén en la lista `excluir`.
+Si aún no hay fecha, deja `desde` vacío: el evento no sale hasta que se rellene.
+
 ### Excluir un organizador o una palabra
 Añádelo a la lista `excluir:` al final de `sources.yaml` (ahí están los competidores de VDS).
 
