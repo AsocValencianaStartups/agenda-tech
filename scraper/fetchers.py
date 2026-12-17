@@ -263,6 +263,22 @@ def _recorrer_jsonld(nodo, salida):
                 _recorrer_jsonld(nodo[k], salida)
 
 
+def _completar_desde_ficha(ev: dict) -> None:
+    """Las páginas de listado de Eventbrite solo dan el día (sin hora ni precio).
+    La ficha de cada evento sí trae la hora exacta y el precio: se completan desde ahí."""
+    try:
+        ficha = next(iter(leer_jsonld({"url": ev["url"], "_ficha": True}, None, None)), None)
+    except Exception as e:  # noqa: BLE001
+        print(f"   (no se pudo leer la ficha {ev['url']}: {e})")
+        return
+    if not ficha or not ficha.get("inicio"):
+        return
+    if ev.get("sin_hora") and not ficha.get("sin_hora") and ficha["inicio"].date() == ev["inicio"].date():
+        ev.update(inicio=ficha["inicio"], fin=ficha.get("fin"), todo_el_dia=False, sin_hora=False)
+    if ev.get("gratis") is None and ficha.get("gratis") is not None:
+        ev.update(gratis=ficha["gratis"], precio=ficha.get("precio"))
+
+
 def leer_jsonld(fuente: dict, desde, hasta) -> list[dict]:
     texto = http_get(fuente["url"])
     bloques = re.findall(r'<script[^>]+type="application/ld\+json"[^>]*>(.*?)</script>', texto, re.S | re.I)
@@ -323,6 +339,13 @@ def leer_jsonld(fuente: dict, desde, hasta) -> list[dict]:
             ciudad=dirc.get("addressLocality"), region=dirc.get("addressRegion"),
             online=online, imagen=img, gratis=gratis, precio=precio,
         ))
+    if fuente.get("_ficha"):
+        if salida and salida[0]["gratis"] is None and re.search(r'"isFree"\s*:\s*true', texto):
+            salida[0]["gratis"] = True
+        return salida
+    fichas = [ev for ev in salida if ev.get("url") and "eventbrite." in ev["url"] and (ev["sin_hora"] or ev["gratis"] is None)]
+    for ev in fichas[:60]:
+        _completar_desde_ficha(ev)
     return salida
 
 

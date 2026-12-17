@@ -269,8 +269,8 @@
 
     function tarjeta(e) {
       var X = tx(e);
-      var variosDias = e.todo_el_dia && e._fin && dia(e._fin) !== dia(e._ini);
-      var hora = e.sin_hora ? t.verHorario : variosDias ? fechaEN(e._ini, { year: undefined }) + " – " + fechaEN(e._fin) : e.todo_el_dia ? t.todoDia : fmt(e._ini, { hour: "2-digit", minute: "2-digit" }) + (e._fin && !e.todo_el_dia ? " – " + fmt(e._fin, { hour: "2-digit", minute: "2-digit" }) : "");
+      var variosDias = (e.todo_el_dia || e.sin_hora) && e._fin && dia(e._fin) !== dia(e._ini);
+      var hora = variosDias ? fechaEN(e._ini, { year: undefined }) + " – " + fechaEN(e._fin) : e.sin_hora ? t.verHorario : e.todo_el_dia ? t.todoDia : fmt(e._ini, { hour: "2-digit", minute: "2-digit" }) + (e._fin && !e.todo_el_dia ? " – " + fmt(e._fin, { hour: "2-digit", minute: "2-digit" }) : "");
       var lugar = e.modalidad === "online" ? "<span>" + I.online + t.online + "</span>"
         : (e.lugar || e.ciudad) ? "<span>" + I.lugar + esc([e.lugar, e.ciudad].filter(Boolean).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(", ")) + "</span>" : "";
       var precio = e.gratis === true ? '<span class="sva-etq g">' + t.gratis + "</span>" : e.gratis === false ? '<span class="sva-etq p">' + esc(e.precio || t.pago) + "</span>" : "";
