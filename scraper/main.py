@@ -43,10 +43,18 @@ _RELLENO = re.compile(
 )
 
 
+# «… Más información aquí» al final (era un enlace): se quita
+_RELLENO_FINAL = re.compile(
+    r"[\s.:,!-]*(m[aá]s informaci[oó]n|inscr[ií]bete|reg[ií]strate|more info|register here|sign up)( aqu[ií]| here)?[\s!:.,]*(https?://\S+)?[\s!:.,]*$",
+    re.I,
+)
+
+
 def resumen(texto: str, n: int = 600) -> str:
     """Descripción corta para la tarjeta. Si es larga, se corta al final de una frase (sin «…» a medias)."""
     texto = re.sub(r"\s+", " ", texto or "").strip()
     texto = _RELLENO.sub("", texto).strip()
+    texto = _RELLENO_FINAL.sub("", texto).strip()
     if len(texto) <= n:
         return texto
     corte = texto[:n]
