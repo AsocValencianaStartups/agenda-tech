@@ -27,7 +27,7 @@
       precio: "Gratis y de pago", gratis: "Gratis", pago: "De pago",
       agenda: "Agenda", ingles: "En inglés", guardados: "Guardados", temas: "Todas las temáticas",
       eventos: function (n) { return n === 1 ? "1 evento" : n + " eventos"; },
-      quitar: "Quitar filtros", masInfo: "Más info", verHorario: "Ver horario", todoDia: "Todo el día",
+      quitar: "Quitar filtros", masInfo: "Más info", proximamente: "Más info próximamente", verHorario: "Ver horario", todoDia: "Todo el día",
       guardar: "Guardar", quitarGuardado: "Quitar de guardados", anadirCal: "Añadir a mi calendario",
       vacioG: "Aún no has guardado eventos", vacioGt: "Pulsa la estrella de un evento para tenerlo aquí.",
       vacio: "No hay eventos con estos filtros", vaciot: "Prueba a quitar algún filtro o a buscar otra cosa.",
@@ -43,7 +43,7 @@
       precio: "Free & paid", gratis: "Free", pago: "Paid",
       agenda: "All events", ingles: "In English", guardados: "Saved", temas: "All topics",
       eventos: function (n) { return n === 1 ? "1 event" : n + " events"; },
-      quitar: "Clear filters", masInfo: "More info", verHorario: "See schedule", todoDia: "All day",
+      quitar: "Clear filters", masInfo: "More info", proximamente: "More info coming soon", verHorario: "See schedule", todoDia: "All day",
       guardar: "Save", quitarGuardado: "Remove from saved", anadirCal: "Add to my calendar",
       vacioG: "You haven't saved any events yet", vacioGt: "Tap the star on an event to keep it here.",
       vacio: "No events match these filters", vaciot: "Try removing a filter or searching for something else.",
@@ -143,6 +143,8 @@
     ".sva-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--sva-tinta)!important;border:1px solid #d6d6d6;border-radius:160px;height:46px;padding:0 20px;font-size:16px;font-weight:400;line-height:1;box-sizing:border-box;text-decoration:none!important;white-space:nowrap;transition:border-color .15s,background .15s}",
     ".sva-btn:hover{border-color:var(--sva-tinta);background:#fafafa}",
     ".sva-btn svg{width:20px;height:20px}",
+    ".sva-btn.sva-pronto{color:var(--sva-gris)!important;cursor:default;background:#fff}",
+    ".sva-btn.sva-pronto:hover{border-color:#d6d6d6;background:#fff}",
     ".sva-btn .sva-r{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center;margin-left:-8px}",
     ".sva-btn .sva-r svg{width:14px;height:14px}",
     ".sva-vacio{text-align:center;padding:64px 20px;color:var(--sva-gris)}",
@@ -273,7 +275,7 @@
     function tarjeta(e) {
       var X = tx(e);
       var variosDias = (e.todo_el_dia || e.sin_hora) && e._fin && dia(e._fin) !== dia(e._ini);
-      var hora = variosDias ? fechaEN(e._ini, { year: undefined }) + " – " + fechaEN(e._fin) : e.sin_hora ? t.verHorario : e.todo_el_dia ? t.todoDia : fmt(e._ini, { hour: "2-digit", minute: "2-digit" }) + (e._fin && !e.todo_el_dia ? " – " + fmt(e._fin, { hour: "2-digit", minute: "2-digit" }) : "");
+      var hora = variosDias ? fechaEN(e._ini, { year: undefined }) + " – " + fechaEN(e._fin) : e.sin_hora ? "" : e.todo_el_dia ? t.todoDia : fmt(e._ini, { hour: "2-digit", minute: "2-digit" }) + (e._fin && !e.todo_el_dia ? " – " + fmt(e._fin, { hour: "2-digit", minute: "2-digit" }) : "");
       var lugar = e.modalidad === "online" ? "<span>" + I.online + t.online + "</span>"
         : (e.lugar || e.ciudad) ? "<span>" + I.lugar + esc([e.lugar, e.ciudad].filter(Boolean).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(", ")) + "</span>" : "";
       var precio = e.gratis === true ? '<span class="sva-etq g">' + t.gratis + "</span>" : e.gratis === false ? '<span class="sva-etq p">' + esc(e.precio || t.pago) + "</span>" : "";
@@ -281,10 +283,11 @@
       return '<article class="sva-ev"><div>' +
         "<h4>" + titulo + "</h4>" +
         (X.descripcion ? '<p class="sva-desc">' + esc(X.descripcion) + "</p>" : "") +
-        '<div class="sva-meta"><span>' + I.reloj + hora + "</span>" + lugar + (e.organizador ? "<span>" + I.org + esc(e.organizador) + "</span>" : "") + "</div>" +
+        '<div class="sva-meta">' + (hora ? "<span>" + I.reloj + hora + "</span>" : "") + lugar + (e.organizador ? "<span>" + I.org + esc(e.organizador) + "</span>" : "") + "</div>" +
         '<div class="sva-etqs">' + precio + (e.modalidad === "online" ? '<span class="sva-etq o">' + t.online + "</span>" : "") +         (e.temas || []).map(function (x) { return '<button type="button" class="sva-etq" data-tema="' + esc(x) + '">' + esc(tema(x)) + "</button>"; }).join("") + "</div></div>" +
         '<div class="sva-acc">' +
-        (e.url ? '<a class="sva-btn" href="' + esc(e.url) + '" target="_blank" rel="noopener">' + I.gafas + t.masInfo + "</a>" : "") +
+        (e.url ? '<a class="sva-btn" href="' + esc(e.url) + '" target="_blank" rel="noopener">' + I.gafas + t.masInfo + "</a>"
+          : '<span class="sva-btn sva-pronto" aria-disabled="true">' + t.proximamente + "</span>") +
         "</div></article>";
     }
 
