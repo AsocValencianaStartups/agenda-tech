@@ -43,10 +43,17 @@ _RELLENO = re.compile(
 )
 
 
-def resumen(texto: str, n: int = 300) -> str:
+def resumen(texto: str, n: int = 600) -> str:
+    """Descripción corta para la tarjeta. Si es larga, se corta al final de una frase (sin «…» a medias)."""
     texto = re.sub(r"\s+", " ", texto or "").strip()
     texto = _RELLENO.sub("", texto).strip()
-    return texto if len(texto) <= n else texto[: n - 1].rsplit(" ", 1)[0] + "…"
+    if len(texto) <= n:
+        return texto
+    corte = texto[:n]
+    fin_frase = max(corte.rfind(". "), corte.rfind("! "), corte.rfind("? "))
+    if fin_frase >= n // 3:
+        return corte[: fin_frase + 1]
+    return corte[: n - 1].rsplit(" ", 1)[0] + "…"
 
 
 def parecidos(a: dict, b: dict) -> bool:

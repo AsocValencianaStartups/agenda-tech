@@ -120,7 +120,7 @@
     ".sva-ev h4{font-size:20px;font-weight:500;line-height:28px;margin:0 0 6px;color:var(--sva-tinta);font-family:inherit}",
     ".sva-ev h4 a{color:inherit!important;text-decoration:none!important}",
     ".sva-ev h4 a:hover{color:var(--sva-azul)!important}",
-    ".sva-desc{color:var(--sva-gris);font-size:16px;line-height:28px;margin:0 0 12px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}",
+    ".sva-desc{color:var(--sva-gris);font-size:16px;line-height:28px;margin:0 0 12px}",
     ".sva-meta{display:flex;flex-direction:column;gap:6px;font-size:14px}",
     ".sva-meta span{display:flex;align-items:center;gap:8px}",
     ".sva-meta svg{width:14px;height:14px}",
