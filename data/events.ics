@@ -4,48 +4,6 @@ PRODID:-//Startup Valencia//Calendario tech Comunitat Valenciana//ES
 X-WR-CALNAME:Eventos tech · Comunitat Valenciana
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-SUMMARY:Automatiza tu presencia digital
-DTSTART;TZID="UTC+01:00":20261217T183000
-DTEND;TZID="UTC+01:00":20261217T203000
-UID:641495579c80@startupvalencia.org
-DESCRIPTION:\n\nhttps://luma.com/94q58p9q
-LOCATION:CISMA\, Valencia
-URL:https://luma.com/94q58p9q
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Investing in AI Stocks: Too Late\, or Is Now The Time?
-DTSTART;TZID="UTC+01:00":20261217T183000
-DTEND;TZID="UTC+01:00":20261217T203000
-UID:e64e3e7190ec@startupvalencia.org
-DESCRIPTION:"They Don't Ring A Bell At The Top" - Old Wall Street saying. 
- Artificial Intelligence has been the driving theme for stock market return
- s for the last 4 years. And yet\, the biggest AI stocks have been wobbling
-  the last few months. Between the Anthropic and SpaceX's IPOs\, the Jensen
-  Huang saga at Nvidia\, and political backlash to data centers\, it seems 
- like the bubble is leaking air. So what if it is? And what next? We can ne
- ver say for sure what's happening in the market or what is going to happen
-  next\, but November 2026 feels like a turning point. Which leads to more 
- questions than answers.\n\nhttps://www.meetup.com/finance-valencia/events/
- 317657560/
-LOCATION:ExpresHub coworking\, Valencia
-URL:https://www.meetup.com/finance-valencia/events/317657560/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Awakatech #31 | Lo que guardan los sistemas y las palabras
-DTSTART;TZID="UTC+01:00":20261217T184500
-DTEND;TZID="UTC+01:00":20261217T210000
-UID:aa6f99eada4c@startupvalencia.org
-DESCRIPTION:¡Cerramos 2026 por todo lo alto con la última edición de Aw
- akatech del año! Y antes de las vacaciones\, toca quedarse con lo que rea
- lmente merece la pena "guardar". El próximo jueves 17 de diciembre cerram
- os temporada con "Lo que guardan los sistemas y las palabras". Dos charlas
-  que parten de mundos muy distintos y llegan a la misma idea: lo important
- e no debería depender de que alguien se acuerde.\n\nhttps://www.meetup.co
- m/awakatech/events/317670829/
-LOCATION:Pl. d'Amèrica\, 2\, Valencia
-URL:https://www.meetup.com/awakatech/events/317670829/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Founders Running Club :: Valencia
 DTSTART;TZID="UTC+01:00":20261219T090000
 DTEND;TZID="UTC+01:00":20261219T113000

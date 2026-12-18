@@ -1,120 +1,7 @@
 {
- "generado": "2026-12-17T12:42:00.990708+01:00",
- "total": 44,
+ "generado": "2026-12-18T12:20:23.161632+01:00",
+ "total": 41,
  "eventos": [
-  {
-   "id": "641495579c80",
-   "titulo": "Automatiza tu presencia digital",
-   "inicio": "2026-12-17T18:30:00+01:00",
-   "fin": "2026-12-17T20:30:00+01:00",
-   "todo_el_dia": false,
-   "sin_hora": false,
-   "url": "https://luma.com/94q58p9q",
-   "descripcion": "",
-   "organizador": "V-IA",
-   "lugar": "CISMA",
-   "direccion": "CISMA, C/ de la Trinitat, 10, La Saïdia, 46009 València, Valencia, España",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": true,
-   "precio": null,
-   "idioma": "es",
-   "temas": [
-    "Inteligencia artificial"
-   ],
-   "formato": [],
-   "imagen": "https://images.lumacdn.com/uploads/dn/64f6e440-06ba-4622-80ea-ec569984d14c.png",
-   "fuentes": [
-    "Luma – Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "Automatiza tu presencia digital",
-    "descripcion": ""
-   },
-   "en": {
-    "titulo": "Automate Your Digital Presence",
-    "descripcion": ""
-   }
-  },
-  {
-   "id": "e64e3e7190ec",
-   "titulo": "Investing in AI Stocks: Too Late, or Is Now The Time?",
-   "inicio": "2026-12-17T18:30:00+01:00",
-   "fin": null,
-   "todo_el_dia": false,
-   "sin_hora": false,
-   "url": "https://www.meetup.com/finance-valencia/events/317657560/",
-   "descripcion": "\"They Don't Ring A Bell At The Top\" - Old Wall Street saying. Artificial Intelligence has been the driving theme for stock market returns for the last 4 years. And yet, the biggest AI stocks have been wobbling the last few months. Between the Anthropic and SpaceX's IPOs, the Jensen Huang saga at Nvidia, and political backlash to data centers, it seems like the bubble is leaking air. So what if it is? And what next? We can never say for sure what's happening in the market or what is going to happen next, but November 2026 feels like a turning point. Which leads to more questions than answers.",
-   "organizador": "Finance Valencia",
-   "lugar": "ExpresHub coworking",
-   "direccion": "Carrer de l'Alcalde Cano Coloma, 4, Camins al Grau, 46022 València, Valencia, Spain",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": true,
-   "precio": null,
-   "idioma": "en",
-   "temas": [
-    "Inteligencia artificial",
-    "Startups e inversión"
-   ],
-   "formato": [],
-   "imagen": "https://secure.meetupstatic.com/photos/event/8/d/8/2/highres_537396226.jpeg",
-   "fuentes": [
-    "Meetup – Negocios Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "Invertir en acciones de IA: ¿demasiado tarde o es el momento?",
-    "descripcion": "«En la cima nadie toca la campana», dice un viejo refrán de Wall Street. La inteligencia artificial ha sido el gran motor de la bolsa en los últimos 4 años. Y, sin embargo, las grandes acciones de IA llevan meses tambaleándose. Entre las salidas a bolsa de Anthropic y SpaceX, la saga de Jensen Huang en Nvidia y el rechazo político a los centros de datos, parece que la burbuja empieza a desinflarse. ¿Y si es así? ¿Qué viene después? Nunca podemos saber con certeza qué está pasando en el mercado ni qué pasará, pero noviembre de 2026 parece un punto de inflexión. Y eso abre más preguntas que respuestas."
-   },
-   "en": {
-    "titulo": "Investing in AI Stocks: Too Late, or Is Now the Time?",
-    "descripcion": "\"They don't ring a bell at the top\" – old Wall Street saying. Artificial intelligence has been the driving theme for stock market returns for the last 4 years. And yet, the biggest AI stocks have been wobbling for the last few months. Between the Anthropic and SpaceX IPOs, the Jensen Huang saga at Nvidia and the political backlash against data centres, it seems the bubble is leaking air. So what if it is? And what next? We can never say for sure what is happening in the market or what will happen next, but November 2026 feels like a turning point. Which leads to more questions than answers."
-   }
-  },
-  {
-   "id": "aa6f99eada4c",
-   "titulo": "Awakatech #31 | Lo que guardan los sistemas y las palabras",
-   "inicio": "2026-12-17T18:45:00+01:00",
-   "fin": "2026-12-17T21:00:00+01:00",
-   "todo_el_dia": false,
-   "sin_hora": false,
-   "url": "https://www.meetup.com/awakatech/events/317670829/",
-   "descripcion": "¡Cerramos 2026 por todo lo alto con la última edición de Awakatech del año! Y antes de las vacaciones, toca quedarse con lo que realmente merece la pena \"guardar\". El próximo jueves 17 de diciembre cerramos temporada con \"Lo que guardan los sistemas y las palabras\". Dos charlas que parten de mundos muy distintos y llegan a la misma idea: lo importante no debería depender de que alguien se acuerde.",
-   "organizador": "Awakatech",
-   "lugar": "Pl. d'Amèrica, 2",
-   "direccion": "Pl. d'Amèrica, 2",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": true,
-   "precio": null,
-   "idioma": "es",
-   "temas": [
-    "Inteligencia artificial",
-    "Desarrollo de software"
-   ],
-   "formato": [
-    "Charla o mesa redonda"
-   ],
-   "imagen": "https://secure.meetupstatic.com/photos/event/c/e/e/e/highres_537592974.jpeg",
-   "fuentes": [
-    "Awakatech",
-    "Meetup – Tecnología Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "Awakatech #31 | Lo que guardan los sistemas y las palabras",
-    "descripcion": "¡Cerramos 2026 por todo lo alto con la última edición de Awakatech del año! Y antes de las vacaciones, toca quedarse con lo que realmente merece la pena «guardar». El jueves 17 de diciembre cerramos temporada con «Lo que guardan los sistemas y las palabras»: dos charlas que parten de mundos muy distintos y llegan a la misma idea, que lo importante no debería depender de que alguien se acuerde."
-   },
-   "en": {
-    "titulo": "Awakatech #31 | What Systems and Words Keep",
-    "descripcion": "We're closing 2026 in style with the last Awakatech of the year! And before the holidays, it's time to hold on to what's really worth \"keeping\". On Thursday 17 December we end the season with \"What systems and words keep\": two talks that start from very different worlds and arrive at the same idea – what matters shouldn't depend on someone remembering it."
-   }
-  },
   {
    "id": "27550374865a",
    "titulo": "Founders Running Club :: Valencia",
@@ -446,7 +333,8 @@
    ],
    "imagen": "https://secure.meetupstatic.com/photos/event/2/7/9/highres_537420633.jpeg",
    "fuentes": [
-    "Alicante Tech Vibes"
+    "Alicante Tech Vibes",
+    "Meetup – Tecnología Alicante"
    ],
    "serie": null,
    "es": {
@@ -600,7 +488,8 @@
    ],
    "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197157276%2F2988715405789%2F1%2Foriginal.20261103-100103?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.983&fp-y=0.509&s=e47a893433df5a5f53e25e2661329794",
    "fuentes": [
-    "Eventbrite – Ciencia y tecnología Castellón"
+    "Eventbrite – Ciencia y tecnología Castellón",
+    "Eventbrite – Ciencia y tecnología Valencia"
    ],
    "serie": null,
    "es": {
