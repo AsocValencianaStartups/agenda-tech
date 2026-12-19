@@ -4,15 +4,6 @@ PRODID:-//Startup Valencia//Calendario tech Comunitat Valenciana//ES
 X-WR-CALNAME:Eventos tech · Comunitat Valenciana
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-SUMMARY:Founders Running Club :: Valencia
-DTSTART;TZID="UTC+01:00":20261219T090000
-DTEND;TZID="UTC+01:00":20261219T113000
-UID:27550374865a@startupvalencia.org
-DESCRIPTION:\n\nhttps://luma.com/founders-qty6
-LOCATION:Sam's Café\, Valencia
-URL:https://luma.com/founders-qty6
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Martes de puertas abiertas
 DTSTART;TZID="UTC+01:00":20261222T183000
 DTEND;TZID="UTC+01:00":20261222T203000
@@ -119,6 +110,21 @@ LOCATION:La Inocente - Gastrobar\, Valencia
 URL:https://www.meetup.com/valencia-entrepreneurs/events/317347244/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:AI Tinkerers Valencia January Demo Night
+DTSTART;TZID="UTC+01:00":20270114T180000
+DTEND;TZID="UTC+01:00":20270114T210000
+UID:107413a86e77@startupvalencia.org
+DESCRIPTION:We want to see the real stuff: the decisions that worked\, the
+  ones that didn't\, the side project you hacked together last weekend\, th
+ e production system that almost broke. If you're building/working with AI
+ \, this is your stage. Call for demos This is a community that runs on bui
+ lders showing their work. Just you\, your screen\, and 10 minutes to show 
+ us how it works under the hood.\n\nhttps://www.meetup.com/ai-tinkerers-val
+ encia/events/317875296/
+LOCATION:GoHub Ventures\, Valencia
+URL:https://www.meetup.com/ai-tinkerers-valencia/events/317875296/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Alicante Networking January 16 - 2027
 DTSTART;TZID="UTC+01:00":20270116T180000
 DTEND;TZID="UTC+01:00":20270116T210000
@@ -161,6 +167,24 @@ DESCRIPTION:Ven a descubrir cómo llevar tus proyectos AI desde la idea ha
 LOCATION:ULab\, Alicante
 URL:https://www.eventbrite.es/e/ai-native-sdlc-de-senales-a-prod-tickets-2
  004446539558
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Go-To-Market Teardown January — AI Tinkerers Valencia
+DTSTART;TZID="UTC+01:00":20270126T180000
+DTEND;TZID="UTC+01:00":20270126T210000
+UID:38e9aaf49f6b@startupvalencia.org
+DESCRIPTION:Nobody came. Let's fix that. Every builder in this room has th
+ e same dirty secret: the product works\, the landing page is live\, but pr
+ ompting Claude "bring me clients" doesn't work. Nobody teaches this part. 
+ AI Twitter sells you hype\, LinkedIn is full bots\, so we do teardowns. If
+  you want to start using agents to help you bring clients after you launch
+ ed something into the void\, this is your night. How it works One case stu
+ dy. A founder or operator who uses AI and automation to accelerate go-to-m
+ arket and growth functions with tangible results. Real dashboards\, it's p
+ ic or fake.\n\nhttps://www.meetup.com/ai-tinkerers-valencia/events/3178752
+ 76/
+LOCATION:GoHub Ventures\, Valencia
+URL:https://www.meetup.com/ai-tinkerers-valencia/events/317875276/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels

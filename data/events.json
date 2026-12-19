@@ -1,43 +1,7 @@
 {
- "generado": "2026-12-18T12:20:23.161632+01:00",
- "total": 41,
+ "generado": "2026-12-19T11:48:15.558419+01:00",
+ "total": 42,
  "eventos": [
-  {
-   "id": "27550374865a",
-   "titulo": "Founders Running Club :: Valencia",
-   "inicio": "2026-12-19T09:00:00+01:00",
-   "fin": "2026-12-19T11:30:00+01:00",
-   "todo_el_dia": false,
-   "sin_hora": false,
-   "url": "https://luma.com/founders-qty6",
-   "descripcion": "",
-   "organizador": "Founders Running Club",
-   "lugar": "Sam's Café",
-   "direccion": "Sam's Café, C/ del Cronista Carreres, 4, Ciutat Vella, 46003 València, Valencia, España",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": true,
-   "precio": null,
-   "idioma": "es",
-   "temas": [
-    "Startups e inversión"
-   ],
-   "formato": [],
-   "imagen": "https://images.lumacdn.com/uploads/n2/816ec883-0cae-4e01-aa9a-9ce32965715d.jpg",
-   "fuentes": [
-    "Luma – Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "Founders Running Club :: Valencia",
-    "descripcion": ""
-   },
-   "en": {
-    "titulo": "Founders Running Club :: Valencia",
-    "descripcion": ""
-   }
-  },
   {
    "id": "98a59b3a5a9a",
    "titulo": "Martes de puertas abiertas",
@@ -307,6 +271,45 @@
    }
   },
   {
+   "id": "107413a86e77",
+   "titulo": "AI Tinkerers Valencia January Demo Night",
+   "inicio": "2027-01-14T18:00:00+01:00",
+   "fin": "2027-01-14T21:00:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/ai-tinkerers-valencia/events/317875296/",
+   "descripcion": "We want to see the real stuff: the decisions that worked, the ones that didn't, the side project you hacked together last weekend, the production system that almost broke. If you're building/working with AI, this is your stage. Call for demos This is a community that runs on builders showing their work. Just you, your screen, and 10 minutes to show us how it works under the hood.",
+   "organizador": "AI Tinkerers - Valencia",
+   "lugar": "GoHub Ventures",
+   "direccion": "C/ d'Alvaro de Bazan, 10, El Pla del Real, 46010 València, Valencia, Spain",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Inteligencia artificial",
+    "Startups e inversión",
+    "Producto, diseño y marketing digital"
+   ],
+   "formato": [],
+   "imagen": "https://secure.meetupstatic.com/photos/event/7/6/9/5/highres_537630357.jpeg",
+   "fuentes": [
+    "AI Tinkerers Valencia",
+    "Meetup – Tecnología Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "AI Tinkerers Valencia January Demo Night",
+    "descripcion": "We want to see the real stuff: the decisions that worked, the ones that didn't, the side project you hacked together last weekend, the production system that almost broke. If you're building/working with AI, this is your stage. Call for demos This is a community that runs on builders showing their work. Just you, your screen, and 10 minutes to show us how it works under the hood."
+   },
+   "en": {
+    "titulo": "AI Tinkerers Valencia January Demo Night",
+    "descripcion": "We want to see the real stuff: the decisions that worked, the ones that didn't, the side project you hacked together last weekend, the production system that almost broke. If you're building/working with AI, this is your stage. Call for demos This is a community that runs on builders showing their work. Just you, your screen, and 10 minutes to show us how it works under the hood."
+   }
+  },
+  {
    "id": "41c58994f7ab",
    "titulo": "Alicante Networking January 16 - 2027",
    "inicio": "2027-01-16T18:00:00+01:00",
@@ -420,6 +423,43 @@
    "en": {
     "titulo": "AI-Native SDLC: From Signals to Production!",
     "descripcion": "Come and find out how to take your AI projects from idea to production without the hassle."
+   }
+  },
+  {
+   "id": "38e9aaf49f6b",
+   "titulo": "Go-To-Market Teardown January — AI Tinkerers Valencia",
+   "inicio": "2027-01-26T18:00:00+01:00",
+   "fin": "2027-01-26T21:00:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/ai-tinkerers-valencia/events/317875276/",
+   "descripcion": "Nobody came. Let's fix that. Every builder in this room has the same dirty secret: the product works, the landing page is live, but prompting Claude \"bring me clients\" doesn't work. Nobody teaches this part. AI Twitter sells you hype, LinkedIn is full bots, so we do teardowns. If you want to start using agents to help you bring clients after you launched something into the void, this is your night. How it works One case study. A founder or operator who uses AI and automation to accelerate go-to-market and growth functions with tangible results. Real dashboards, it's pic or fake.",
+   "organizador": "AI Tinkerers - Valencia",
+   "lugar": "GoHub Ventures",
+   "direccion": "C/ d'Alvaro de Bazan, 10, El Pla del Real, 46010 València, Valencia, Spain",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Inteligencia artificial",
+    "Producto, diseño y marketing digital"
+   ],
+   "formato": [],
+   "imagen": "https://secure.meetupstatic.com/photos/event/7/6/7/e/highres_537630334.jpeg",
+   "fuentes": [
+    "AI Tinkerers Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Go-To-Market Teardown January — AI Tinkerers Valencia",
+    "descripcion": "Nobody came. Let's fix that. Every builder in this room has the same dirty secret: the product works, the landing page is live, but prompting Claude \"bring me clients\" doesn't work. Nobody teaches this part. AI Twitter sells you hype, LinkedIn is full bots, so we do teardowns. If you want to start using agents to help you bring clients after you launched something into the void, this is your night. How it works One case study. A founder or operator who uses AI and automation to accelerate go-to-market and growth functions with tangible results. Real dashboards, it's pic or fake."
+   },
+   "en": {
+    "titulo": "Go-To-Market Teardown January — AI Tinkerers Valencia",
+    "descripcion": "Nobody came. Let's fix that. Every builder in this room has the same dirty secret: the product works, the landing page is live, but prompting Claude \"bring me clients\" doesn't work. Nobody teaches this part. AI Twitter sells you hype, LinkedIn is full bots, so we do teardowns. If you want to start using agents to help you bring clients after you launched something into the void, this is your night. How it works One case study. A founder or operator who uses AI and automation to accelerate go-to-market and growth functions with tangible results. Real dashboards, it's pic or fake."
    }
   },
   {
