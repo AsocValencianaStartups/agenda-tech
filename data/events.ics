@@ -559,4 +559,20 @@ DESCRIPTION:El gran encuentro de fundadores e inversores de capital riesgo
 LOCATION:Helsinki
 URL:https://slush.org/
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Foro de Inversión de Angels
+DTSTART;TZID="UTC+01:00":20271215T170000
+DTEND;TZID="UTC+01:00":20271215T183000
+UID:cbf2f42b7248@startupvalencia.org
+DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
+ ual y gratuita. Un comité de inversión profesional selecciona 5 startups
+  de Lanzadera para presentar sus empresas y necesidades. Se celebra el ter
+ cer miércoles de cada mes\, de 17 a 18:30 horas\, en formato online. Empe
+ zamos con una breve sesión formativa con temas de interés para inversore
+ s. Después\, los emprendedores seleccionados pitchean para presentar su s
+ tartup en 8 minutos con un Investor Deck.\n\nhttps://www.angelscapital.es/
+ foro-de-inversion-de-angels/
+LOCATION:Lanzadera\, Valencia
+URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
+END:VEVENT
 END:VCALENDAR

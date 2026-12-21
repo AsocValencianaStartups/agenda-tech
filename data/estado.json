@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-20T11:52:24.124955+01:00",
+ "generado": "2026-12-21T13:59:54.438509+01:00",
  "fuentes": [
   {
    "nombre": "Calendario de Startup Valencia",
    "tipo": "ical",
    "ok": true,
-   "eventos": 13,
+   "eventos": 14,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
-   "ultima_vez_con_eventos": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
+   "ultima_vez_con_eventos": "2026-12-21T13:59:54.438509+01:00",
    "primer_fallo": null
   },
   {
@@ -17,8 +17,8 @@
    "ok": true,
    "eventos": 2,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
-   "ultima_vez_con_eventos": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
+   "ultima_vez_con_eventos": "2026-12-21T13:59:54.438509+01:00",
    "primer_fallo": null
   },
   {
@@ -27,8 +27,8 @@
    "ok": true,
    "eventos": 3,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
-   "ultima_vez_con_eventos": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
+   "ultima_vez_con_eventos": "2026-12-21T13:59:54.438509+01:00",
    "primer_fallo": null
   },
   {
@@ -37,8 +37,8 @@
    "ok": true,
    "eventos": 1,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
-   "ultima_vez_con_eventos": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
+   "ultima_vez_con_eventos": "2026-12-21T13:59:54.438509+01:00",
    "primer_fallo": null
   },
   {
@@ -47,7 +47,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   },
@@ -57,18 +57,18 @@
    "ok": true,
    "eventos": 2,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
-   "ultima_vez_con_eventos": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
+   "ultima_vez_con_eventos": "2026-12-21T13:59:54.438509+01:00",
    "primer_fallo": null
   },
   {
    "nombre": "Meetup – Negocios Valencia",
    "tipo": "meetup_buscar",
    "ok": true,
-   "eventos": 11,
+   "eventos": 12,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
-   "ultima_vez_con_eventos": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
+   "ultima_vez_con_eventos": "2026-12-21T13:59:54.438509+01:00",
    "primer_fallo": null
   },
   {
@@ -77,17 +77,17 @@
    "ok": true,
    "eventos": 1,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
-   "ultima_vez_con_eventos": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
+   "ultima_vez_con_eventos": "2026-12-21T13:59:54.438509+01:00",
    "primer_fallo": null
   },
   {
    "nombre": "Meetup – Negocios Alicante",
    "tipo": "meetup_buscar",
    "ok": true,
-   "eventos": 2,
+   "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
    "ultima_vez_con_eventos": "2026-12-20T11:52:24.124955+01:00",
    "primer_fallo": null
   },
@@ -97,7 +97,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   },
@@ -107,7 +107,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   },
@@ -117,7 +117,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   },
@@ -127,8 +127,8 @@
    "ok": true,
    "eventos": 2,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
-   "ultima_vez_con_eventos": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
+   "ultima_vez_con_eventos": "2026-12-21T13:59:54.438509+01:00",
    "primer_fallo": null
   },
   {
@@ -137,7 +137,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   },
@@ -147,7 +147,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   },
@@ -157,7 +157,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   },
@@ -167,7 +167,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   },
@@ -177,7 +177,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
    "ultima_vez_con_eventos": "2026-12-17T12:42:00.990708+01:00",
    "primer_fallo": null
   },
@@ -187,8 +187,8 @@
    "ok": true,
    "eventos": 1,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
-   "ultima_vez_con_eventos": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
+   "ultima_vez_con_eventos": "2026-12-21T13:59:54.438509+01:00",
    "primer_fallo": null
   },
   {
@@ -197,8 +197,8 @@
    "ok": true,
    "eventos": 2,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
-   "ultima_vez_con_eventos": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
+   "ultima_vez_con_eventos": "2026-12-21T13:59:54.438509+01:00",
    "primer_fallo": null
   },
   {
@@ -207,8 +207,8 @@
    "ok": true,
    "eventos": 7,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
-   "ultima_vez_con_eventos": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
+   "ultima_vez_con_eventos": "2026-12-21T13:59:54.438509+01:00",
    "primer_fallo": null
   },
   {
@@ -217,28 +217,28 @@
    "ok": true,
    "eventos": 8,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
-   "ultima_vez_con_eventos": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
+   "ultima_vez_con_eventos": "2026-12-21T13:59:54.438509+01:00",
    "primer_fallo": null
   },
   {
    "nombre": "Eventbrite – Ciencia y tecnología Alicante",
    "tipo": "eventbrite",
    "ok": true,
-   "eventos": 6,
+   "eventos": 7,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
-   "ultima_vez_con_eventos": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
+   "ultima_vez_con_eventos": "2026-12-21T13:59:54.438509+01:00",
    "primer_fallo": null
   },
   {
    "nombre": "Eventbrite – Ciencia y tecnología Castellón",
    "tipo": "eventbrite",
    "ok": true,
-   "eventos": 7,
+   "eventos": 8,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
-   "ultima_vez_con_eventos": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
+   "ultima_vez_con_eventos": "2026-12-21T13:59:54.438509+01:00",
    "primer_fallo": null
   },
   {
@@ -247,7 +247,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "ultima_vez_ok": "2026-12-20T11:52:24.124955+01:00",
+   "ultima_vez_ok": "2026-12-21T13:59:54.438509+01:00",
    "ultima_vez_con_eventos": null,
    "primer_fallo": null
   }

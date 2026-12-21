@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-20T11:52:24.124955+01:00",
- "total": 42,
+ "generado": "2026-12-21T13:59:54.438509+01:00",
+ "total": 43,
  "eventos": [
   {
    "id": "98a59b3a5a9a",
@@ -66,7 +66,6 @@
    "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199343261%2F1170861657193%2F1%2Foriginal.20261207-163752?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=28e7377e8ed46b6c6c97e3d6df3bdfd4",
    "fuentes": [
     "Eventbrite – Ciencia y tecnología Alicante",
-    "Eventbrite – Ciencia y tecnología Castellón",
     "Eventbrite – Ciencia y tecnología Valencia"
    ],
    "serie": null,
@@ -528,8 +527,7 @@
    ],
    "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197157276%2F2988715405789%2F1%2Foriginal.20261103-100103?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.983&fp-y=0.509&s=e47a893433df5a5f53e25e2661329794",
    "fuentes": [
-    "Eventbrite – Ciencia y tecnología Castellón",
-    "Eventbrite – Ciencia y tecnología Valencia"
+    "Eventbrite – Ciencia y tecnología Castellón"
    ],
    "serie": null,
    "es": {
@@ -1606,6 +1604,45 @@
    "en": {
     "titulo": "Slush 2027",
     "descripcion": "The founder-focused startup and venture capital gathering in Helsinki."
+   }
+  },
+  {
+   "id": "cbf2f42b7248",
+   "titulo": "Foro de Inversión de Angels",
+   "inicio": "2027-12-15T17:00:00+01:00",
+   "fin": "2027-12-15T18:30:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.angelscapital.es/foro-de-inversion-de-angels/",
+   "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados pitchean para presentar su startup en 8 minutos con un Investor Deck.",
+   "organizador": null,
+   "lugar": "Lanzadera",
+   "direccion": "Lanzadera, La Marina de, Edificio Lanzadera, C. Mlle. de la Aduana, s/n, Poblados Marítimos, 46024 Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Charla o mesa redonda",
+    "Demo day o pitch"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": "ed183f3aec",
+   "es": {
+    "titulo": "Foro de Inversión de Angels",
+    "descripcion": "El Foro de Inversión de Angels es una cita de inversión mensual y gratuita. Un comité de inversión profesional selecciona 5 startups de Lanzadera para presentar sus empresas y necesidades. Se celebra el tercer miércoles de cada mes, de 17 a 18:30 horas, en formato online. Empezamos con una breve sesión formativa con temas de interés para inversores. Después, los emprendedores seleccionados presentan su startup en un pitch de 8 minutos con un Investor Deck."
+   },
+   "en": {
+    "titulo": "Angels Investment Forum",
+    "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and what they need. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short training session on topics of interest to investors. Then the selected founders pitch their startup in 8 minutes with an investor deck."
    }
   }
  ]
