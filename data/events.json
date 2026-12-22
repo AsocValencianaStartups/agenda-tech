@@ -1,7 +1,45 @@
 {
- "generado": "2026-12-21T13:59:54.438509+01:00",
- "total": 43,
+ "generado": "2026-12-22T13:42:51.636900+01:00",
+ "total": 51,
  "eventos": [
+  {
+   "id": "db07de0f17fc",
+   "titulo": "Speed Networking Online Valencia",
+   "inicio": "2026-12-22T12:00:00+01:00",
+   "fin": "2026-12-22T14:00:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://app.clubdenetworking.es/event/speednetworkingzonavalencia22dediciembre-qnn2f3j8/yess",
+   "descripcion": "¿Eres empresari@, emprendedor@ o profesional con un negocio en marcha? Entonces este evento es para ti.",
+   "organizador": null,
+   "lugar": "Evento online",
+   "direccion": "Evento online",
+   "ciudad": null,
+   "provincia": null,
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Networking"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Speed Networking Online Valencia",
+    "descripcion": "¿Eres empresari@, emprendedor@ o profesional con un negocio en marcha? Entonces este evento es para ti."
+   },
+   "en": {
+    "titulo": "Speed Networking Online Valencia",
+    "descripcion": "¿Eres empresari@, emprendedor@ o profesional con un negocio en marcha? Entonces este evento es para ti."
+   }
+  },
   {
    "id": "98a59b3a5a9a",
    "titulo": "Martes de puertas abiertas",
@@ -82,20 +120,20 @@
    "id": "7dd2669be846",
    "titulo": "Co-working Session for Entrepreneurs",
    "inicio": "2026-12-23T09:45:00+01:00",
-   "fin": null,
+   "fin": "2026-12-23T12:30:00+01:00",
    "todo_el_dia": false,
    "sin_hora": false,
-   "url": "https://www.meetup.com/valencia-entrepreneurs/events/317659970/",
-   "descripcion": "Welcome back to the most dynamic co-working session in Valencia for entrepreneurs! (OBS: This event is not for people trying to figure out what they want to do or want to become an entrepreneur) Working from home every day can get monotonous and isolating. That’s why we’ve created a weekly co-working session where you can break free from the home office, meet like-minded people and most importantly, get sh\\t done! Why join us? Connect and collaborate: Meet fellow entrepreneurs, share experiences and find potential collaborators.",
+   "url": "https://hacernetworking.com/evento/co-working-session-for-entrepreneurs-2026-12-2/",
+   "descripcion": "Mas info aqui! Esta sesión semanal de co-working está pensada para emprendedores y freelancers que buscan un espacio de trabajo productivo fuera de casa. Romperás con la rutina del teletrabajo y conocerás a otros profesionales con los que podrás colaborar. La dinámica incluye presentaciones breves donde compartirás quién eres, tus logros recientes y tus objetivos para la sesión, además de los desafíos que necesites resolver. Después, trabajarás de forma concentrada utilizando la técnica Pomodoro, con bloques de trabajo de 30 minutos y descansos cortos.",
    "organizador": "Valencia Entrepreneurs",
-   "lugar": "Edom Coworking",
-   "direccion": "Pça. del Xúquer, 4, Algirós, 46021 València, Valencia",
+   "lugar": "Edom Coworking | Alquiler de espacios de trabajo",
+   "direccion": "Edom Coworking | Alquiler de espacios de trabajo, eventos, salas de reuniones y oficina virtual, Pça. del Xúquer, 4, Algirós, 46021 València, Valencia, España",
    "ciudad": "Valencia",
    "provincia": "Valencia",
    "modalidad": "presencial",
    "gratis": true,
    "precio": null,
-   "idioma": "en",
+   "idioma": "es",
    "temas": [
     "Startups e inversión"
    ],
@@ -104,16 +142,17 @@
    ],
    "imagen": "https://secure.meetupstatic.com/photos/event/a/7/c/9/highres_535962953.jpeg",
    "fuentes": [
+    "Calendario de Startup Valencia",
     "Meetup – Negocios Valencia"
    ],
    "serie": null,
    "es": {
-    "titulo": "Sesión de coworking para emprendedores",
-    "descripcion": "¡Vuelve la sesión de coworking más dinámica de Valencia para emprendedores! (Ojo: no es un evento para quienes aún están pensando qué hacer o quieren llegar a emprender). Trabajar desde casa todos los días puede volverse monótono y solitario. Por eso hemos creado una sesión semanal de coworking para salir de casa, conocer a gente con tus mismas inquietudes y, sobre todo, sacar trabajo adelante. ¿Por qué venir? Para conectar y colaborar: conoce a otros emprendedores, comparte experiencias y encuentra posibles colaboradores."
+    "titulo": "Co-working Session for Entrepreneurs",
+    "descripcion": "Mas info aqui! Esta sesión semanal de co-working está pensada para emprendedores y freelancers que buscan un espacio de trabajo productivo fuera de casa. Romperás con la rutina del teletrabajo y conocerás a otros profesionales con los que podrás colaborar. La dinámica incluye presentaciones breves donde compartirás quién eres, tus logros recientes y tus objetivos para la sesión, además de los desafíos que necesites resolver. Después, trabajarás de forma concentrada utilizando la técnica Pomodoro, con bloques de trabajo de 30 minutos y descansos cortos."
    },
    "en": {
     "titulo": "Co-working Session for Entrepreneurs",
-    "descripcion": "Welcome back to the most dynamic co-working session in Valencia for entrepreneurs! (Note: this event is not for people still figuring out what they want to do or hoping to become entrepreneurs.) Working from home every day can get monotonous and isolating. That's why we've created a weekly co-working session where you can break free from the home office, meet like-minded people and, most importantly, get things done. Why join us? To connect and collaborate: meet fellow entrepreneurs, share experiences and find potential collaborators."
+    "descripcion": "Mas info aqui! Esta sesión semanal de co-working está pensada para emprendedores y freelancers que buscan un espacio de trabajo productivo fuera de casa. Romperás con la rutina del teletrabajo y conocerás a otros profesionales con los que podrás colaborar. La dinámica incluye presentaciones breves donde compartirás quién eres, tus logros recientes y tus objetivos para la sesión, además de los desafíos que necesites resolver. Después, trabajarás de forma concentrada utilizando la técnica Pomodoro, con bloques de trabajo de 30 minutos y descansos cortos."
    }
   },
   {
@@ -270,6 +309,45 @@
    }
   },
   {
+   "id": "00aba3418414",
+   "titulo": "Datos e IA en acción: nuevas capacidades para las organizaciones",
+   "inicio": "2027-01-12T10:00:00+01:00",
+   "fin": "2027-01-12T12:30:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://hacernetworking.com/evento/datos-e-ia-en-accion-nuevas-capacidades-para-las-organizaciones-2027-01/",
+   "descripcion": "Reserva tu plaza! Esta sesión abordará dos dimensiones complementarias de esta transformación: la gobernanza de datos como base para construir estrategias digitales sólidas y la aplicación práctica de la inteligencia artificial para mejorar procesos, reforzar la seguridad y facilitar la toma de decisiones.",
+   "organizador": null,
+   "lugar": "La Harinera",
+   "direccion": "La Harinera, C/ de Joan Verdeguer, 116, Poblats Marítims, 46024 València, Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Inteligencia artificial",
+    "Cloud y datos"
+   ],
+   "formato": [
+    "Taller o formación"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Datos e IA en acción: nuevas capacidades para las organizaciones",
+    "descripcion": "Reserva tu plaza! Esta sesión abordará dos dimensiones complementarias de esta transformación: la gobernanza de datos como base para construir estrategias digitales sólidas y la aplicación práctica de la inteligencia artificial para mejorar procesos, reforzar la seguridad y facilitar la toma de decisiones."
+   },
+   "en": {
+    "titulo": "Datos e IA en acción: nuevas capacidades para las organizaciones",
+    "descripcion": "Reserva tu plaza! Esta sesión abordará dos dimensiones complementarias de esta transformación: la gobernanza de datos como base para construir estrategias digitales sólidas y la aplicación práctica de la inteligencia artificial para mejorar procesos, reforzar la seguridad y facilitar la toma de decisiones."
+   }
+  },
+  {
    "id": "107413a86e77",
    "titulo": "AI Tinkerers Valencia January Demo Night",
    "inicio": "2027-01-14T18:00:00+01:00",
@@ -306,6 +384,43 @@
    "en": {
     "titulo": "AI Tinkerers Valencia January Demo Night",
     "descripcion": "We want to see the real stuff: the decisions that worked, the ones that didn't, the side project you hacked together last weekend, the production system that almost broke. If you're building/working with AI, this is your stage. Call for demos This is a community that runs on builders showing their work. Just you, your screen, and 10 minutes to show us how it works under the hood."
+   }
+  },
+  {
+   "id": "1ccc3132a352",
+   "titulo": "Emprender Sin Quemarse: Bienestar, Productividad, E Inteligencia Artificial",
+   "inicio": "2027-01-15T10:00:00+01:00",
+   "fin": "2027-01-15T14:00:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://oapvalencia.com/es/eventos/emprender-sin-quemarse-bienestar-productividad-e-inteligencia-artificial",
+   "descripcion": "Mas info aqui! En esta jornada práctica descubriremos cómo aplicar herramientas basadas en la psicología y aprovechar la inteligencia artificial para mejorar la organización del trabajo, prevenir el desgaste emocional y desarrollar hábitos profesionales más saludables. Abordaremos las señales tempranas del burnout, estrategias de gestión del estrés y la productividad sostenible, y aplicaciones accesibles de la IA que pueden ayudar a emprendedores y pequeños equipos a trabajar de manera más eficiente.",
+   "organizador": null,
+   "lugar": "Carrer de Santa Amàlia",
+   "direccion": "Carrer de Santa Amàlia, 2, La Saïdia, 46009 València, Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Inteligencia artificial",
+    "Startups e inversión"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Emprender Sin Quemarse: Bienestar, Productividad, E Inteligencia Artificial",
+    "descripcion": "Mas info aqui! En esta jornada práctica descubriremos cómo aplicar herramientas basadas en la psicología y aprovechar la inteligencia artificial para mejorar la organización del trabajo, prevenir el desgaste emocional y desarrollar hábitos profesionales más saludables. Abordaremos las señales tempranas del burnout, estrategias de gestión del estrés y la productividad sostenible, y aplicaciones accesibles de la IA que pueden ayudar a emprendedores y pequeños equipos a trabajar de manera más eficiente."
+   },
+   "en": {
+    "titulo": "Emprender Sin Quemarse: Bienestar, Productividad, E Inteligencia Artificial",
+    "descripcion": "Mas info aqui! En esta jornada práctica descubriremos cómo aplicar herramientas basadas en la psicología y aprovechar la inteligencia artificial para mejorar la organización del trabajo, prevenir el desgaste emocional y desarrollar hábitos profesionales más saludables. Abordaremos las señales tempranas del burnout, estrategias de gestión del estrés y la productividad sostenible, y aplicaciones accesibles de la IA que pueden ayudar a emprendedores y pequeños equipos a trabajar de manera más eficiente."
    }
   },
   {
@@ -349,6 +464,82 @@
    }
   },
   {
+   "id": "fbd2c38eb98c",
+   "titulo": "Factura electrónica 2027: tus preguntas respondidas por una experta",
+   "inicio": "2027-01-19T10:00:00+01:00",
+   "fin": "2027-01-19T10:40:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.opentix.es/webinario/facturacion-electronica-experta-2027/?utm_source=ceei&utm_medium=referral&utm_campaign=verifactu&utm_content=webinar",
+   "descripcion": "a este webinar! En el webinario del próximo 19 de enero, Sonia Díaz, experta en facturación electrónica, nos explicará de forma clara y práctica las principales novedades normativas, los plazos de aplicación y las obligaciones que deberán tener en cuenta empresas y profesionales. Además, podrás plantear tus preguntas en directo y resolverlas con nuestra experta para afrontar los próximos cambios con mayor seguridad.",
+   "organizador": null,
+   "lugar": null,
+   "direccion": "Online",
+   "ciudad": null,
+   "provincia": null,
+   "modalidad": "online",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Hardware, robótica e industria"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Factura electrónica 2027: tus preguntas respondidas por una experta",
+    "descripcion": "a este webinar! En el webinario del próximo 19 de enero, Sonia Díaz, experta en facturación electrónica, nos explicará de forma clara y práctica las principales novedades normativas, los plazos de aplicación y las obligaciones que deberán tener en cuenta empresas y profesionales. Además, podrás plantear tus preguntas en directo y resolverlas con nuestra experta para afrontar los próximos cambios con mayor seguridad."
+   },
+   "en": {
+    "titulo": "Factura electrónica 2027: tus preguntas respondidas por una experta",
+    "descripcion": "a este webinar! En el webinario del próximo 19 de enero, Sonia Díaz, experta en facturación electrónica, nos explicará de forma clara y práctica las principales novedades normativas, los plazos de aplicación y las obligaciones que deberán tener en cuenta empresas y profesionales. Además, podrás plantear tus preguntas en directo y resolverlas con nuestra experta para afrontar los próximos cambios con mayor seguridad."
+   }
+  },
+  {
+   "id": "2a668272c73d",
+   "titulo": "Demostrador de IA - Formacion B2G: cómo vender a la administración pública",
+   "inicio": "2027-01-20T16:00:00+01:00",
+   "fin": "2027-01-20T18:00:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.eventbrite.es/e/entradas-sesion-formativa-para-startups-2007068385570?aff=oddtdtcreator",
+   "descripcion": "Mas info aqui! Desde València Innovation Capital (VIC), junto con el apoyo de Startup Valencia, Lanzadera y el CEEI Valencia, y en el marco del Demostrador de IA, el programa del Ayuntamiento para acercar soluciones de inteligencia artificial a la administración pública, se impulsa esta sesión formativa que será el día 20 de enero de 16:00 a 18:00 en La Harinera. Se trata de una sesión enfocada en aportar valor a los emprendedores y startups y darles más conocimiento y contexto sobre la oportunidad de tener al sector público como cliente.",
+   "organizador": null,
+   "lugar": "Las Naves | Centro de innovación social y urbana",
+   "direccion": "Las Naves | Centro de innovación social y urbana, C/ de Joan Verdeguer, 16, Poblats Marítims, 46024 València, Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Inteligencia artificial",
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Taller o formación",
+    "Demo day o pitch"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Demostrador de IA - Formacion B2G: cómo vender a la administración pública",
+    "descripcion": "Mas info aqui! Desde València Innovation Capital (VIC), junto con el apoyo de Startup Valencia, Lanzadera y el CEEI Valencia, y en el marco del Demostrador de IA, el programa del Ayuntamiento para acercar soluciones de inteligencia artificial a la administración pública, se impulsa esta sesión formativa que será el día 20 de enero de 16:00 a 18:00 en La Harinera. Se trata de una sesión enfocada en aportar valor a los emprendedores y startups y darles más conocimiento y contexto sobre la oportunidad de tener al sector público como cliente."
+   },
+   "en": {
+    "titulo": "Demostrador de IA - Formacion B2G: cómo vender a la administración pública",
+    "descripcion": "Mas info aqui! Desde València Innovation Capital (VIC), junto con el apoyo de Startup Valencia, Lanzadera y el CEEI Valencia, y en el marco del Demostrador de IA, el programa del Ayuntamiento para acercar soluciones de inteligencia artificial a la administración pública, se impulsa esta sesión formativa que será el día 20 de enero de 16:00 a 18:00 en La Harinera. Se trata de una sesión enfocada en aportar valor a los emprendedores y startups y darles más conocimiento y contexto sobre la oportunidad de tener al sector público como cliente."
+   }
+  },
+  {
    "id": "2aa6e8e46e43",
    "titulo": "Foro de Inversión de Angels",
    "inicio": "2027-01-20T17:00:00+01:00",
@@ -388,6 +579,81 @@
    }
   },
   {
+   "id": "db8c38edb3df",
+   "titulo": "Build the Harness That Outlives the Agent",
+   "inicio": "2027-01-20T19:00:00+01:00",
+   "fin": null,
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/producttank-valencia/events/317715277/",
+   "descripcion": "New year, new insights! We’re kicking off 2027 at ProductTank Valencia with a returning speaker coming all the way from the US. Some of you may remember Jorge Alcántara from his vibe coding workshop. This January, Jorge is coming back to Valencia to share practical insights into building, managing, and improving AI agents that deliver reliable, repeatable results. The venue: We’ll be hosted by Deutsche Telekom IT About the talk Think of a job you’d gladly hand to an AI agent if you could trust the result and a teammate could run it too.",
+   "organizador": "ProductTank Valencia",
+   "lugar": "Av. del Marqués de Sotelo, 6",
+   "direccion": "Av. del Marqués de Sotelo, 6, Ciutat Vella, 46002 València, Valencia, Spain",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Inteligencia artificial",
+    "Desarrollo de software"
+   ],
+   "formato": [
+    "Taller o formación"
+   ],
+   "imagen": "https://secure.meetupstatic.com/photos/event/3/a/e/b/highres_537435083.jpeg",
+   "fuentes": [
+    "Meetup – Tecnología Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Build the Harness That Outlives the Agent",
+    "descripcion": "New year, new insights! We’re kicking off 2027 at ProductTank Valencia with a returning speaker coming all the way from the US. Some of you may remember Jorge Alcántara from his vibe coding workshop. This January, Jorge is coming back to Valencia to share practical insights into building, managing, and improving AI agents that deliver reliable, repeatable results. The venue: We’ll be hosted by Deutsche Telekom IT About the talk Think of a job you’d gladly hand to an AI agent if you could trust the result and a teammate could run it too."
+   },
+   "en": {
+    "titulo": "Build the Harness That Outlives the Agent",
+    "descripcion": "New year, new insights! We’re kicking off 2027 at ProductTank Valencia with a returning speaker coming all the way from the US. Some of you may remember Jorge Alcántara from his vibe coding workshop. This January, Jorge is coming back to Valencia to share practical insights into building, managing, and improving AI agents that deliver reliable, repeatable results. The venue: We’ll be hosted by Deutsche Telekom IT About the talk Think of a job you’d gladly hand to an AI agent if you could trust the result and a teammate could run it too."
+   }
+  },
+  {
+   "id": "ac6872f9aef9",
+   "titulo": "Go Rural: vende (más) desde un entorno rural",
+   "inicio": "2027-01-21T10:50:00+01:00",
+   "fin": "2027-01-21T13:00:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://ceeivalencia.emprenemjunts.es/?op=14&n=27753",
+   "descripcion": "Esta jornada, organizada por CEEI Valencia y Diputación de Valencia, unirá y generará potenciales sinergias entre personas emprendedoras, administraciones y entidades de apoyo al emprendimiento rural en el territorio de la provincia de Valencia.",
+   "organizador": null,
+   "lugar": "Ecomuseo de Bicorp",
+   "direccion": "Ecomuseo de Bicorp, C. San Roque, 11, 46825 Bicorp, Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Go Rural: vende (más) desde un entorno rural",
+    "descripcion": "Esta jornada, organizada por CEEI Valencia y Diputación de Valencia, unirá y generará potenciales sinergias entre personas emprendedoras, administraciones y entidades de apoyo al emprendimiento rural en el territorio de la provincia de Valencia."
+   },
+   "en": {
+    "titulo": "Go Rural: vende (más) desde un entorno rural",
+    "descripcion": "Esta jornada, organizada por CEEI Valencia y Diputación de Valencia, unirá y generará potenciales sinergias entre personas emprendedoras, administraciones y entidades de apoyo al emprendimiento rural en el territorio de la provincia de Valencia."
+   }
+  },
+  {
    "id": "6fa1c2079f5f",
    "titulo": "AI-Native SDLC: de señales a prod!",
    "inicio": "2027-01-25T18:30:00+01:00",
@@ -422,6 +688,44 @@
    "en": {
     "titulo": "AI-Native SDLC: From Signals to Production!",
     "descripcion": "Come and find out how to take your AI projects from idea to production without the hassle."
+   }
+  },
+  {
+   "id": "772ca88c25f9",
+   "titulo": "Mesa redonda. Casos prácticos: Cómo emprender y no morir en el intento.",
+   "inicio": "2027-01-26T12:00:00+01:00",
+   "fin": "2027-01-26T14:00:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://hacernetworking.com/evento/mesa-redonda-casos-practicos-como-emprender-y-no-morir-en-el-intento-2027-01/",
+   "descripcion": "Mas info aqui Jornada con casos prácticos sobre cómo emprender con éxito. Dirigida a emprendedores y autónomos.",
+   "organizador": null,
+   "lugar": "EGM Parc Tecnológico Paterna",
+   "direccion": "EGM Parc Tecnológico Paterna, Carrer de Charles Robert Darwin, 2, 46980 Paterna, Valencia, España",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": null,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Charla o mesa redonda"
+   ],
+   "imagen": null,
+   "fuentes": [
+    "Calendario de Startup Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Mesa redonda. Casos prácticos: Cómo emprender y no morir en el intento.",
+    "descripcion": "Mas info aqui Jornada con casos prácticos sobre cómo emprender con éxito. Dirigida a emprendedores y autónomos."
+   },
+   "en": {
+    "titulo": "Mesa redonda. Casos prácticos: Cómo emprender y no morir en el intento.",
+    "descripcion": "Mas info aqui Jornada con casos prácticos sobre cómo emprender con éxito. Dirigida a emprendedores y autónomos."
    }
   },
   {

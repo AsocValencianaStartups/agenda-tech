@@ -4,6 +4,18 @@ PRODID:-//Startup Valencia//Calendario tech Comunitat Valenciana//ES
 X-WR-CALNAME:Eventos tech · Comunitat Valenciana
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
+SUMMARY:Speed Networking Online Valencia
+DTSTART;TZID="UTC+01:00":20261222T120000
+DTEND;TZID="UTC+01:00":20261222T140000
+UID:db07de0f17fc@startupvalencia.org
+DESCRIPTION:¿Eres empresari@\, emprendedor@ o profesional con un negocio 
+ en marcha? Entonces este evento es para ti.\n\nhttps://app.clubdenetworkin
+ g.es/event/speednetworkingzonavalencia22dediciembre-qnn2f3j8/yess
+LOCATION:Evento online
+URL:https://app.clubdenetworking.es/event/speednetworkingzonavalencia22ded
+ iciembre-qnn2f3j8/yess
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Martes de puertas abiertas
 DTSTART;TZID="UTC+01:00":20261222T183000
 DTEND;TZID="UTC+01:00":20261222T203000
@@ -33,19 +45,21 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Co-working Session for Entrepreneurs
 DTSTART;TZID="UTC+01:00":20261223T094500
-DTEND;TZID="UTC+01:00":20261223T114500
+DTEND;TZID="UTC+01:00":20261223T123000
 UID:7dd2669be846@startupvalencia.org
-DESCRIPTION:Welcome back to the most dynamic co-working session in Valenci
- a for entrepreneurs! (OBS: This event is not for people trying to figure o
- ut what they want to do or want to become an entrepreneur) Working from ho
- me every day can get monotonous and isolating. That’s why we’ve create
- d a weekly co-working session where you can break free from the home offic
- e\, meet like-minded people and most importantly\, get sh\\t done! Why joi
- n us? Connect and collaborate: Meet fellow entrepreneurs\, share experienc
- es and find potential collaborators.\n\nhttps://www.meetup.com/valencia-en
- trepreneurs/events/317659970/
-LOCATION:Edom Coworking\, Valencia
-URL:https://www.meetup.com/valencia-entrepreneurs/events/317659970/
+DESCRIPTION:Mas info aqui! Esta sesión semanal de co-working está pensad
+ a para emprendedores y freelancers que buscan un espacio de trabajo produc
+ tivo fuera de casa. Romperás con la rutina del teletrabajo y conocerás a
+  otros profesionales con los que podrás colaborar. La dinámica incluye p
+ resentaciones breves donde compartirás quién eres\, tus logros recientes
+  y tus objetivos para la sesión\, además de los desafíos que necesites 
+ resolver. Después\, trabajarás de forma concentrada utilizando la técni
+ ca Pomodoro\, con bloques de trabajo de 30 minutos y descansos cortos.\n\n
+ https://hacernetworking.com/evento/co-working-session-for-entrepreneurs-20
+ 26-12-2/
+LOCATION:Edom Coworking | Alquiler de espacios de trabajo\, Valencia
+URL:https://hacernetworking.com/evento/co-working-session-for-entrepreneur
+ s-2026-12-2/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Entrepreneur Rooftop Bar Networking
@@ -110,6 +124,21 @@ LOCATION:La Inocente - Gastrobar\, Valencia
 URL:https://www.meetup.com/valencia-entrepreneurs/events/317347244/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Datos e IA en acción: nuevas capacidades para las organizaciones
+DTSTART;TZID="UTC+01:00":20270112T100000
+DTEND;TZID="UTC+01:00":20270112T123000
+UID:00aba3418414@startupvalencia.org
+DESCRIPTION:Reserva tu plaza! Esta sesión abordará dos dimensiones compl
+ ementarias de esta transformación: la gobernanza de datos como base para 
+ construir estrategias digitales sólidas y la aplicación práctica de la 
+ inteligencia artificial para mejorar procesos\, reforzar la seguridad y fa
+ cilitar la toma de decisiones.\n\nhttps://hacernetworking.com/evento/datos
+ -e-ia-en-accion-nuevas-capacidades-para-las-organizaciones-2027-01/
+LOCATION:La Harinera\, Valencia
+URL:https://hacernetworking.com/evento/datos-e-ia-en-accion-nuevas-capacid
+ ades-para-las-organizaciones-2027-01/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:AI Tinkerers Valencia January Demo Night
 DTSTART;TZID="UTC+01:00":20270114T180000
 DTEND;TZID="UTC+01:00":20270114T210000
@@ -123,6 +152,25 @@ DESCRIPTION:We want to see the real stuff: the decisions that worked\, the
  encia/events/317875296/
 LOCATION:GoHub Ventures\, Valencia
 URL:https://www.meetup.com/ai-tinkerers-valencia/events/317875296/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Emprender Sin Quemarse: Bienestar\, Productividad\, E Inteligencia
+  Artificial
+DTSTART;TZID="UTC+01:00":20270115T100000
+DTEND;TZID="UTC+01:00":20270115T140000
+UID:1ccc3132a352@startupvalencia.org
+DESCRIPTION:Mas info aqui! En esta jornada práctica descubriremos cómo a
+ plicar herramientas basadas en la psicología y aprovechar la inteligencia
+  artificial para mejorar la organización del trabajo\, prevenir el desgas
+ te emocional y desarrollar hábitos profesionales más saludables. Abordar
+ emos las señales tempranas del burnout\, estrategias de gestión del estr
+ és y la productividad sostenible\, y aplicaciones accesibles de la IA que
+  pueden ayudar a emprendedores y pequeños equipos a trabajar de manera m
+ ás eficiente.\n\nhttps://oapvalencia.com/es/eventos/emprender-sin-quemars
+ e-bienestar-productividad-e-inteligencia-artificial
+LOCATION:Carrer de Santa Amàlia\, Valencia
+URL:https://oapvalencia.com/es/eventos/emprender-sin-quemarse-bienestar-pr
+ oductividad-e-inteligencia-artificial
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Alicante Networking January 16 - 2027
@@ -141,6 +189,46 @@ LOCATION:Mala Mama Bar\, Alicante
 URL:https://www.meetup.com/alicante-tech-vibes/events/317702917/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Factura electrónica 2027: tus preguntas respondidas por una exper
+ ta
+DTSTART;TZID="UTC+01:00":20270119T100000
+DTEND;TZID="UTC+01:00":20270119T104000
+UID:fbd2c38eb98c@startupvalencia.org
+DESCRIPTION:a este webinar! En el webinario del próximo 19 de enero\, Son
+ ia Díaz\, experta en facturación electrónica\, nos explicará de forma 
+ clara y práctica las principales novedades normativas\, los plazos de apl
+ icación y las obligaciones que deberán tener en cuenta empresas y profes
+ ionales. Además\, podrás plantear tus preguntas en directo y resolverlas
+  con nuestra experta para afrontar los próximos cambios con mayor segurid
+ ad.\n\nhttps://www.opentix.es/webinario/facturacion-electronica-experta-20
+ 27/?utm_source=ceei&utm_medium=referral&utm_campaign=verifactu&utm_content
+ =webinar
+LOCATION:Online
+URL:https://www.opentix.es/webinario/facturacion-electronica-experta-2027/
+ ?utm_source=ceei&utm_medium=referral&utm_campaign=verifactu&utm_content=we
+ binar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Demostrador de IA - Formacion B2G: cómo vender a la administraci
+ ón pública
+DTSTART;TZID="UTC+01:00":20270120T160000
+DTEND;TZID="UTC+01:00":20270120T180000
+UID:2a668272c73d@startupvalencia.org
+DESCRIPTION:Mas info aqui! Desde València Innovation Capital (VIC)\, junt
+ o con el apoyo de Startup Valencia\, Lanzadera y el CEEI Valencia\, y en e
+ l marco del Demostrador de IA\, el programa del Ayuntamiento para acercar 
+ soluciones de inteligencia artificial a la administración pública\, se i
+ mpulsa esta sesión formativa que será el día 20 de enero de 16:00 a 18:
+ 00 en La Harinera. Se trata de una sesión enfocada en aportar valor a los
+  emprendedores y startups y darles más conocimiento y contexto sobre la o
+ portunidad de tener al sector público como cliente.\n\nhttps://www.eventb
+ rite.es/e/entradas-sesion-formativa-para-startups-2007068385570?aff=oddtdt
+ creator
+LOCATION:Las Naves | Centro de innovación social y urbana\, Valencia
+URL:https://www.eventbrite.es/e/entradas-sesion-formativa-para-startups-20
+ 07068385570?aff=oddtdtcreator
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels
 DTSTART;TZID="UTC+01:00":20270120T170000
 DTEND;TZID="UTC+01:00":20270120T183000
@@ -157,6 +245,36 @@ LOCATION:Lanzadera\, Valencia
 URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Build the Harness That Outlives the Agent
+DTSTART;TZID="UTC+01:00":20270120T190000
+DTEND;TZID="UTC+01:00":20270120T210000
+UID:db8c38edb3df@startupvalencia.org
+DESCRIPTION:New year\, new insights! We’re kicking off 2027 at ProductTa
+ nk Valencia with a returning speaker coming all the way from the US. Some 
+ of you may remember Jorge Alcántara from his vibe coding workshop. This J
+ anuary\, Jorge is coming back to Valencia to share practical insights into
+  building\, managing\, and improving AI agents that deliver reliable\, rep
+ eatable results. The venue: We’ll be hosted by Deutsche Telekom IT About
+  the talk Think of a job you’d gladly hand to an AI agent if you could t
+ rust the result and a teammate could run it too.\n\nhttps://www.meetup.com
+ /producttank-valencia/events/317715277/
+LOCATION:Av. del Marqués de Sotelo\, 6\, Valencia
+URL:https://www.meetup.com/producttank-valencia/events/317715277/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Go Rural: vende (más) desde un entorno rural
+DTSTART;TZID="UTC+01:00":20270121T105000
+DTEND;TZID="UTC+01:00":20270121T130000
+UID:ac6872f9aef9@startupvalencia.org
+DESCRIPTION:Esta jornada\, organizada por CEEI Valencia y Diputación de V
+ alencia\, unirá y generará potenciales sinergias entre personas emprende
+ doras\, administraciones y entidades de apoyo al emprendimiento rural en e
+ l territorio de la provincia de Valencia.\n\nhttps://ceeivalencia.emprenem
+ junts.es/?op=14&n=27753
+LOCATION:Ecomuseo de Bicorp\, Valencia
+URL:https://ceeivalencia.emprenemjunts.es/?op=14&n=27753
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:AI-Native SDLC: de señales a prod!
 DTSTART;TZID="UTC+01:00":20270125T183000
 DTEND;TZID="UTC+01:00":20270125T203000
@@ -167,6 +285,20 @@ DESCRIPTION:Ven a descubrir cómo llevar tus proyectos AI desde la idea ha
 LOCATION:ULab\, Alicante
 URL:https://www.eventbrite.es/e/ai-native-sdlc-de-senales-a-prod-tickets-2
  004446539558
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mesa redonda. Casos prácticos: Cómo emprender y no morir en el i
+ ntento.
+DTSTART;TZID="UTC+01:00":20270126T120000
+DTEND;TZID="UTC+01:00":20270126T140000
+UID:772ca88c25f9@startupvalencia.org
+DESCRIPTION:Mas info aqui Jornada con casos prácticos sobre cómo emprend
+ er con éxito. Dirigida a emprendedores y autónomos.\n\nhttps://hacernetw
+ orking.com/evento/mesa-redonda-casos-practicos-como-emprender-y-no-morir-e
+ n-el-intento-2027-01/
+LOCATION:EGM Parc Tecnológico Paterna\, Valencia
+URL:https://hacernetworking.com/evento/mesa-redonda-casos-practicos-como-e
+ mprender-y-no-morir-en-el-intento-2027-01/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Go-To-Market Teardown January — AI Tinkerers Valencia
