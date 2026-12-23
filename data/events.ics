@@ -4,64 +4,6 @@ PRODID:-//Startup Valencia//Calendario tech Comunitat Valenciana//ES
 X-WR-CALNAME:Eventos tech · Comunitat Valenciana
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-SUMMARY:Speed Networking Online Valencia
-DTSTART;TZID="UTC+01:00":20261222T120000
-DTEND;TZID="UTC+01:00":20261222T140000
-UID:db07de0f17fc@startupvalencia.org
-DESCRIPTION:¿Eres empresari@\, emprendedor@ o profesional con un negocio 
- en marcha? Entonces este evento es para ti.\n\nhttps://app.clubdenetworkin
- g.es/event/speednetworkingzonavalencia22dediciembre-qnn2f3j8/yess
-LOCATION:Evento online
-URL:https://app.clubdenetworking.es/event/speednetworkingzonavalencia22ded
- iciembre-qnn2f3j8/yess
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Martes de puertas abiertas
-DTSTART;TZID="UTC+01:00":20261222T183000
-DTEND;TZID="UTC+01:00":20261222T203000
-UID:98a59b3a5a9a@startupvalencia.org
-DESCRIPTION:Los martes cada 2 semanas\, el Hackerspace Valencia celebra su
-  jornada de puertas abiertas donde l@s soci@s se reúnen para trabajar en 
- diferentes proyectos. Además\, tod@s l@s no soci@s son bienvenid@s para c
- onocer el espacio\, la Asociación y en lo que estamos trabajando. El hora
- rio de apertura es de 18:30 hasta las 20:30 En caso de que el martes sea f
- estivo\, el local no abrirá.\n\nhttps://www.meetup.com/hackerspace-valenc
- ia/events/317726388/
-LOCATION:Hackerspace Valencia\, Valencia
-URL:https://www.meetup.com/hackerspace-valencia/events/317726388/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tuesday Artificial Intelligence Talks for Digital Nomads & Expats
-DTSTART;TZID="UTC+01:00":20261222T193000
-DTEND;TZID="UTC+01:00":20261222T210000
-UID:844115c17f73@startupvalencia.org
-DESCRIPTION:Chill with fellow digital nomads and expats while diving into 
- the latest AI trends and ideas.\n\nhttps://www.eventbrite.es/e/tuesday-art
- ificial-intelligence-talks-for-digital-nomads-expats-tickets-2006071345396
-LOCATION:MR Cafe\, Valencia
-URL:https://www.eventbrite.es/e/tuesday-artificial-intelligence-talks-for-
- digital-nomads-expats-tickets-2006071345396
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Co-working Session for Entrepreneurs
-DTSTART;TZID="UTC+01:00":20261223T094500
-DTEND;TZID="UTC+01:00":20261223T123000
-UID:7dd2669be846@startupvalencia.org
-DESCRIPTION:Mas info aqui! Esta sesión semanal de co-working está pensad
- a para emprendedores y freelancers que buscan un espacio de trabajo produc
- tivo fuera de casa. Romperás con la rutina del teletrabajo y conocerás a
-  otros profesionales con los que podrás colaborar. La dinámica incluye p
- resentaciones breves donde compartirás quién eres\, tus logros recientes
-  y tus objetivos para la sesión\, además de los desafíos que necesites 
- resolver. Después\, trabajarás de forma concentrada utilizando la técni
- ca Pomodoro\, con bloques de trabajo de 30 minutos y descansos cortos.\n\n
- https://hacernetworking.com/evento/co-working-session-for-entrepreneurs-20
- 26-12-2/
-LOCATION:Edom Coworking | Alquiler de espacios de trabajo\, Valencia
-URL:https://hacernetworking.com/evento/co-working-session-for-entrepreneur
- s-2026-12-2/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Entrepreneur Rooftop Bar Networking
 DTSTART;TZID="UTC+01:00":20261223T200000
 DTEND;TZID="UTC+01:00":20261223T220000
@@ -94,6 +36,35 @@ DESCRIPTION:Valencia Founders Brunch is an intimate monthly brunch for fou
  .meetup.com/valencia-entrepreneurs/events/317604968/
 LOCATION:La Inocente - Healthy Restaurant\, Valencia
 URL:https://www.meetup.com/valencia-entrepreneurs/events/317604968/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tuesday Artificial Intelligence Talks for Digital Nomads & Expats
+DTSTART;TZID="UTC+01:00":20261229T193000
+DTEND;TZID="UTC+01:00":20261229T210000
+UID:02acfbf11cd1@startupvalencia.org
+DESCRIPTION:Chill with fellow digital nomads and expats while diving into 
+ the latest AI trends and ideas.\n\nhttps://www.eventbrite.es/e/tuesday-art
+ ificial-intelligence-talks-for-digital-nomads-expats-tickets-2006071346399
+LOCATION:MR Cafe\, Valencia
+URL:https://www.eventbrite.es/e/tuesday-artificial-intelligence-talks-for-
+ digital-nomads-expats-tickets-2006071346399
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Co-working Session for Entrepreneurs
+DTSTART;TZID="UTC+01:00":20261230T094500
+DTEND;TZID="UTC+01:00":20261230T114500
+UID:f9269e754480@startupvalencia.org
+DESCRIPTION:Welcome back to the most dynamic co-working session in Valenci
+ a for entrepreneurs! (OBS: This event is not for people trying to figure o
+ ut what they want to do or want to become an entrepreneur) Working from ho
+ me every day can get monotonous and isolating. That’s why we’ve create
+ d a weekly co-working session where you can break free from the home offic
+ e\, meet like-minded people and most importantly\, get sh\\t done! Why joi
+ n us? Connect and collaborate: Meet fellow entrepreneurs\, share experienc
+ es and find potential collaborators.\n\nhttps://www.meetup.com/valencia-en
+ trepreneurs/events/317772678/
+LOCATION:Edom Coworking\, Valencia
+URL:https://www.meetup.com/valencia-entrepreneurs/events/317772678/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HUSTLE Valencia Entrepreneur Networking Event
@@ -173,6 +144,24 @@ URL:https://oapvalencia.com/es/eventos/emprender-sin-quemarse-bienestar-pr
  oductividad-e-inteligencia-artificial
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:AI WORKSHOP - Taller de Inteligencia Artificial
+DTSTART;TZID="UTC+01:00":20270115T180000
+DTEND;TZID="UTC+01:00":20270115T200000
+UID:89bc3bf80207@startupvalencia.org
+DESCRIPTION:Taller de IA en Bworking\, El Campello (Alicante) Empezamos el
+  viernes 15 de enero a las 18:00 Presencial: 10 € por sesión Online: gr
+ atis ¿Agobiado con la IA? Normal. Cada día te venden que necesitas un ej
+ ército de 20 agentes trabajando para ti. Spoiler: seguramente no lo neces
+ itas. En este taller aprendes a distinguir lo que funciona de lo que es hu
+ mo\, y montas un sistema sencillo: Un proyecto\, donde tú piensas y decid
+ es. Unos pocos agentes\, que repiten tareas a la hora que tú elijas. Skil
+ ls compartidas: lo explicas una vez y lo usan todos. Soy Sergio\, informá
+ tico y consultor en Alicante.\n\nhttps://www.meetup.com/ai-workshops-alica
+ nte/events/317919116/
+LOCATION:Bworking\, el Campello
+URL:https://www.meetup.com/ai-workshops-alicante/events/317919116/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Alicante Networking January 16 - 2027
 DTSTART;TZID="UTC+01:00":20270116T180000
 DTEND;TZID="UTC+01:00":20270116T210000
@@ -227,6 +216,23 @@ DESCRIPTION:Mas info aqui! Desde València Innovation Capital (VIC)\, junt
 LOCATION:Las Naves | Centro de innovación social y urbana\, Valencia
 URL:https://www.eventbrite.es/e/entradas-sesion-formativa-para-startups-20
  07068385570?aff=oddtdtcreator
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Connect: Valencia
+DTSTART;TZID="UTC+01:00":20270120T163000
+DTEND;TZID="UTC+01:00":20270120T183000
+UID:22aa3cd4c99f@startupvalencia.org
+DESCRIPTION:Tu startup tiene una historia que contar. Nosotros te conectam
+ os con quienes pueden escucharla. Connect Valencia es un encuentro que con
+ ecta startups con periodistas de los principales medios de comunicación p
+ ara dar visibilidad a proyectos innovadores y acercarlos a nuevas audienci
+ as. Durante el evento\, las startups tendrán tres minutos para presentar 
+ su empresa\, compartir qué las hace diferentes y explicar el problema que
+  resuelven. Después\, responderán preguntas y recibirán feedback sobre 
+ el potencial de su historia desde una perspectiva mediática.\n\nhttps://w
+ ww.meetup.com/nomadwayapp/events/317883452/
+LOCATION:Valencia\, Valencia
+URL:https://www.meetup.com/nomadwayapp/events/317883452/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels
