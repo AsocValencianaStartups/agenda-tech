@@ -1,45 +1,7 @@
 {
- "generado": "2026-12-23T13:20:16.313266+01:00",
- "total": 51,
+ "generado": "2026-12-24T13:29:05.639554+01:00",
+ "total": 52,
  "eventos": [
-  {
-   "id": "df349987e34e",
-   "titulo": "Entrepreneur Rooftop Bar Networking",
-   "inicio": "2026-12-23T20:00:00+01:00",
-   "fin": null,
-   "todo_el_dia": false,
-   "sin_hora": false,
-   "url": "https://www.meetup.com/valencia-entrepreneurs/events/317691737/",
-   "descripcion": "Hello fellow Valencia Entrepreneurs! We will be hosting a networking event this week at the amazing Palau Alameda. For those of you who have not been there, it has a great (and huge) rooftop bar with a view of the park. Come for drinks and to hang out with other entrepreneurs and business owners living in Valencia. The format: Every second Wednesday of the month a bunch of us meet at a bar and hang out. Don't drink? That's ok, I don't either! Come hang out. Why have a group about entrepreneurs and business owners?",
-   "organizador": "Valencia Entrepreneurs",
-   "lugar": "Palau Alameda",
-   "direccion": "Carrer de Muñoz Seca, 2",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": true,
-   "precio": null,
-   "idioma": "en",
-   "temas": [
-    "Startups e inversión"
-   ],
-   "formato": [
-    "Networking"
-   ],
-   "imagen": "https://secure.meetupstatic.com/photos/event/3/4/9/a/highres_506053466.jpeg",
-   "fuentes": [
-    "Meetup – Negocios Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "Networking de emprendedores en una azotea",
-    "descripcion": "¡Hola, emprendedores de Valencia! Esta semana organizamos un evento de networking en el increíble Palau Alameda. Para quien no lo conozca, tiene una gran terraza en la azotea con vistas al parque. Ven a tomar algo y a pasar un rato con otros emprendedores y empresarios que viven en Valencia. El formato: el segundo miércoles de cada mes nos juntamos en un bar a charlar. ¿No bebes alcohol? No pasa nada, yo tampoco. ¡Vente igualmente!"
-   },
-   "en": {
-    "titulo": "Entrepreneur Rooftop Bar Networking",
-    "descripcion": "Hello fellow Valencia entrepreneurs! This week we're hosting a networking event at the amazing Palau Alameda. For those who haven't been, it has a great (and huge) rooftop bar overlooking the park. Come for drinks and to hang out with other entrepreneurs and business owners living in Valencia. The format: every second Wednesday of the month, a group of us meets at a bar to hang out. Don't drink? That's fine, neither do I! Come along anyway."
-   }
-  },
   {
    "id": "8ab0f03e86c0",
    "titulo": "Valencia Founders Brunch",
@@ -153,6 +115,44 @@
    "en": {
     "titulo": "Co-working Session for Entrepreneurs",
     "descripcion": "Welcome back to the most dynamic co-working session in Valencia for entrepreneurs! (Note: this event is not for people still figuring out what they want to do or hoping to become entrepreneurs.) Working from home every day can get monotonous and isolating. That's why we've created a weekly co-working session where you can break free from the home office, meet like-minded people and, most importantly, get things done. Why join us? To connect and collaborate: meet fellow entrepreneurs, share experiences and find potential collaborators."
+   }
+  },
+  {
+   "id": "d2585989a5dc",
+   "titulo": "Entrepreneur Rooftop Bar Networking",
+   "inicio": "2026-12-30T20:00:00+01:00",
+   "fin": null,
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/valencia-entrepreneurs/events/317779289/",
+   "descripcion": "Hello fellow Valencia Entrepreneurs! We will be hosting a networking event this week at the amazing Palau Alameda. For those of you who have not been there, it has a great (and huge) rooftop bar with a view of the park. Come for drinks and to hang out with other entrepreneurs and business owners living in Valencia. The format: Every second Wednesday of the month a bunch of us meet at a bar and hang out. Don't drink? That's ok, I don't either! Come hang out. Why have a group about entrepreneurs and business owners?",
+   "organizador": "Valencia Entrepreneurs",
+   "lugar": "Palau Alameda",
+   "direccion": "Carrer de Muñoz Seca, 2",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Networking"
+   ],
+   "imagen": "https://secure.meetupstatic.com/photos/event/3/4/9/a/highres_506053466.jpeg",
+   "fuentes": [
+    "Meetup – Negocios Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Networking de emprendedores en una azotea",
+    "descripcion": "¡Hola, emprendedores de Valencia! Esta semana organizamos un evento de networking en el increíble Palau Alameda. Para quien no lo conozca, tiene una gran terraza en la azotea con vistas al parque. Ven a tomar algo y a pasar un rato con otros emprendedores y empresarios que viven en Valencia. El formato: el segundo miércoles de cada mes nos juntamos en un bar a charlar. ¿No bebes alcohol? No pasa nada, yo tampoco. ¡Vente igualmente!"
+   },
+   "en": {
+    "titulo": "Entrepreneur Rooftop Bar Networking",
+    "descripcion": "Hello fellow Valencia entrepreneurs! This week we're hosting a networking event at the amazing Palau Alameda. For those who haven't been, it has a great (and huge) rooftop bar overlooking the park. Come for drinks and to hang out with other entrepreneurs and business owners living in Valencia. The format: every second Wednesday of the month, a group of us meets at a bar to hang out. Don't drink? That's fine, neither do I! Come along anyway."
    }
   },
   {
@@ -272,6 +272,44 @@
    }
   },
   {
+   "id": "bfa64802fb91",
+   "titulo": "Cata con maridaje | Un encuentro con Rafael Cambra",
+   "inicio": "2027-01-13T21:00:00+01:00",
+   "fin": "2027-01-13T23:00:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://luma.com/vciggkq5",
+   "descripcion": "",
+   "organizador": "Bellver Blue Tech Zone",
+   "lugar": "El Patio de la Masía",
+   "direccion": "El Patio de la Masía, Carrer Bayer, 59, 12560 Benicàssim, Castelló, España",
+   "ciudad": "Benicàssim",
+   "provincia": "Castellón",
+   "modalidad": "presencial",
+   "gratis": false,
+   "precio": "50 EUR",
+   "idioma": "es",
+   "temas": [
+    "Tecnología e innovación"
+   ],
+   "formato": [
+    "Networking"
+   ],
+   "imagen": "https://images.lumacdn.com/uploads/ev/b91fb280-cd4a-46d0-a72b-eebc97e8df6a.jpg",
+   "fuentes": [
+    "Luma – Castellón"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Cata con maridaje | Un encuentro con Rafael Cambra",
+    "descripcion": ""
+   },
+   "en": {
+    "titulo": "Cata con maridaje | Un encuentro con Rafael Cambra",
+    "descripcion": ""
+   }
+  },
+  {
    "id": "107413a86e77",
    "titulo": "AI Tinkerers Valencia January Demo Night",
    "inicio": "2027-01-14T18:00:00+01:00",
@@ -371,7 +409,7 @@
    "formato": [
     "Taller o formación"
    ],
-   "imagen": "https://secure.meetupstatic.com/photos/event/5/e/8/2/highres_537684194.jpeg",
+   "imagen": "https://secure.meetupstatic.com/photos/event/5/e/7/e/highres_537684190.jpeg",
    "fuentes": [
     "Meetup – Tecnología Alicante"
    ],

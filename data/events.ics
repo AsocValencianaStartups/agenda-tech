@@ -4,23 +4,6 @@ PRODID:-//Startup Valencia//Calendario tech Comunitat Valenciana//ES
 X-WR-CALNAME:Eventos tech · Comunitat Valenciana
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-SUMMARY:Entrepreneur Rooftop Bar Networking
-DTSTART;TZID="UTC+01:00":20261223T200000
-DTEND;TZID="UTC+01:00":20261223T220000
-UID:df349987e34e@startupvalencia.org
-DESCRIPTION:Hello fellow Valencia Entrepreneurs! We will be hosting a netw
- orking event this week at the amazing Palau Alameda. For those of you who 
- have not been there\, it has a great (and huge) rooftop bar with a view of
-  the park. Come for drinks and to hang out with other entrepreneurs and bu
- siness owners living in Valencia. The format: Every second Wednesday of th
- e month a bunch of us meet at a bar and hang out. Don't drink? That's ok\,
-  I don't either! Come hang out. Why have a group about entrepreneurs and b
- usiness owners?\n\nhttps://www.meetup.com/valencia-entrepreneurs/events/31
- 7691737/
-LOCATION:Palau Alameda\, Valencia
-URL:https://www.meetup.com/valencia-entrepreneurs/events/317691737/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Valencia Founders Brunch
 DTSTART;TZID="UTC+01:00":20261226T110000
 DTEND;TZID="UTC+01:00":20261226T130000
@@ -67,6 +50,23 @@ LOCATION:Edom Coworking\, Valencia
 URL:https://www.meetup.com/valencia-entrepreneurs/events/317772678/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Entrepreneur Rooftop Bar Networking
+DTSTART;TZID="UTC+01:00":20261230T200000
+DTEND;TZID="UTC+01:00":20261230T220000
+UID:d2585989a5dc@startupvalencia.org
+DESCRIPTION:Hello fellow Valencia Entrepreneurs! We will be hosting a netw
+ orking event this week at the amazing Palau Alameda. For those of you who 
+ have not been there\, it has a great (and huge) rooftop bar with a view of
+  the park. Come for drinks and to hang out with other entrepreneurs and bu
+ siness owners living in Valencia. The format: Every second Wednesday of th
+ e month a bunch of us meet at a bar and hang out. Don't drink? That's ok\,
+  I don't either! Come hang out. Why have a group about entrepreneurs and b
+ usiness owners?\n\nhttps://www.meetup.com/valencia-entrepreneurs/events/31
+ 7779289/
+LOCATION:Palau Alameda\, Valencia
+URL:https://www.meetup.com/valencia-entrepreneurs/events/317779289/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:HUSTLE Valencia Entrepreneur Networking Event
 DTSTART;TZID="UTC+01:00":20270107T170000
 DTEND;TZID="UTC+01:00":20270107T200000
@@ -108,6 +108,15 @@ DESCRIPTION:Reserva tu plaza! Esta sesión abordará dos dimensiones compl
 LOCATION:La Harinera\, Valencia
 URL:https://hacernetworking.com/evento/datos-e-ia-en-accion-nuevas-capacid
  ades-para-las-organizaciones-2027-01/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cata con maridaje | Un encuentro con Rafael Cambra
+DTSTART;TZID="UTC+01:00":20270113T210000
+DTEND;TZID="UTC+01:00":20270113T230000
+UID:bfa64802fb91@startupvalencia.org
+DESCRIPTION:\n\nhttps://luma.com/vciggkq5
+LOCATION:El Patio de la Masía\, Benicàssim
+URL:https://luma.com/vciggkq5
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AI Tinkerers Valencia January Demo Night
