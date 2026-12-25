@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T13:29:05.639554+01:00",
+ "generado": "2026-12-25T13:14:47.621637+01:00",
  "total": 52,
  "eventos": [
   {
@@ -890,7 +890,7 @@
    "todo_el_dia": false,
    "sin_hora": false,
    "url": "https://luma.com/spacexai-yc1v",
-   "descripcion": "Grok Build Hackathon Alicante Builders, devs and makers in Alicante, come build with Grok Build for an afternoon. Bring your laptop and your ideas, team up with other builders and ship something real.",
+   "descripcion": "",
    "organizador": "SpaceXSI for Alicante, Spain",
    "lugar": "ULab",
    "direccion": "ULab, Plaça de San Cristóbal, 14, 03002 Alacant, Alicante, España",
@@ -901,25 +901,23 @@
    "precio": null,
    "idioma": "es",
    "temas": [
-    "Hardware, robótica e industria",
-    "Tecnología e innovación"
+    "Hardware, robótica e industria"
    ],
    "formato": [
     "Hackathon"
    ],
    "imagen": "https://images.lumacdn.com/api-uploads/53/4a7476b6-a9a2-4d1d-a36f-7b50b4060a11.png",
    "fuentes": [
-    "Alicante Tech Vibes",
     "Luma – Alicante"
    ],
    "serie": null,
    "es": {
     "titulo": "Grok Build Hackathon Alicante",
-    "descripcion": "Builders, developers y makers de Alicante: venid a construir con Grok Build durante una tarde. Trae tu portátil y tus ideas, forma equipo con otros builders y lanza algo real."
+    "descripcion": ""
    },
    "en": {
     "titulo": "Grok Build Hackathon Alicante",
-    "descripcion": "Builders, devs and makers in Alicante, come and build with Grok Build for an afternoon. Bring your laptop and your ideas, team up with other builders and ship something real."
+    "descripcion": ""
    }
   },
   {
