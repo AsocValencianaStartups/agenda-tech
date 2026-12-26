@@ -1,45 +1,7 @@
 {
- "generado": "2026-12-25T13:14:47.621637+01:00",
- "total": 52,
+ "generado": "2026-12-26T12:42:52.224223+01:00",
+ "total": 50,
  "eventos": [
-  {
-   "id": "8ab0f03e86c0",
-   "titulo": "Valencia Founders Brunch",
-   "inicio": "2026-12-26T11:00:00+01:00",
-   "fin": null,
-   "todo_el_dia": false,
-   "sin_hora": false,
-   "url": "https://www.meetup.com/valencia-entrepreneurs/events/317604968/",
-   "descripcion": "Valencia Founders Brunch is an intimate monthly brunch for founders who are actively building and growing a business. (OBS: This event is not for people trying to figure out what they want to do or want to become an entrepreneur - it's for current founders) This is not a co-working session, a lecture or a room for random business-card networking. It is a small, practical peer roundtable where founders come together over great food to discuss one relevant business topic, exchange real experiences, get useful perspectives and leave with a clearer next step.",
-   "organizador": "Valencia Entrepreneurs",
-   "lugar": "La Inocente - Healthy Restaurant",
-   "direccion": "Pg. de l'Albereda, 15, El Pla del Real, 46010 València, Valencia, Spain",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": true,
-   "precio": null,
-   "idioma": "en",
-   "temas": [
-    "Startups e inversión"
-   ],
-   "formato": [
-    "Networking"
-   ],
-   "imagen": "https://secure.meetupstatic.com/photos/event/b/9/e/7/highres_536267591.jpeg",
-   "fuentes": [
-    "Meetup – Negocios Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "Valencia Founders Brunch",
-    "descripcion": "Valencia Founders Brunch es un brunch mensual y en grupo reducido para fundadores que están construyendo y haciendo crecer su empresa. (Ojo: no es para quienes aún están pensando qué hacer o quieren llegar a emprender, sino para fundadores en activo). No es una sesión de coworking, ni una charla, ni un intercambio de tarjetas al azar. Es una mesa redonda práctica y pequeña en la que los fundadores se reúnen en torno a buena comida para tratar un tema de negocio relevante, compartir experiencias reales, recibir perspectivas útiles y salir con un siguiente paso más claro."
-   },
-   "en": {
-    "titulo": "Valencia Founders Brunch",
-    "descripcion": "Valencia Founders Brunch is an intimate monthly brunch for founders who are actively building and growing a business. (Note: this event is not for people still figuring out what they want to do or hoping to become entrepreneurs – it's for current founders.) It isn't a co-working session, a lecture or a room for random business-card swapping. It's a small, practical peer roundtable where founders come together over great food to discuss one relevant business topic, exchange real experiences, get useful perspectives and leave with a clearer next step."
-   }
-  },
   {
    "id": "02acfbf11cd1",
    "titulo": "Tuesday Artificial Intelligence Talks for Digital Nomads & Expats",
@@ -67,6 +29,7 @@
    "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199343261%2F1170861657193%2F1%2Foriginal.20261207-163752?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=28e7377e8ed46b6c6c97e3d6df3bdfd4",
    "fuentes": [
     "Eventbrite – Ciencia y tecnología Alicante",
+    "Eventbrite – Ciencia y tecnología Castellón",
     "Eventbrite – Ciencia y tecnología Valencia"
    ],
    "serie": null,
@@ -540,45 +503,6 @@
    }
   },
   {
-   "id": "22aa3cd4c99f",
-   "titulo": "Connect: Valencia",
-   "inicio": "2027-01-20T16:30:00+01:00",
-   "fin": null,
-   "todo_el_dia": false,
-   "sin_hora": false,
-   "url": "https://www.meetup.com/nomadwayapp/events/317883452/",
-   "descripcion": "Tu startup tiene una historia que contar. Nosotros te conectamos con quienes pueden escucharla. Connect Valencia es un encuentro que conecta startups con periodistas de los principales medios de comunicación para dar visibilidad a proyectos innovadores y acercarlos a nuevas audiencias. Durante el evento, las startups tendrán tres minutos para presentar su empresa, compartir qué las hace diferentes y explicar el problema que resuelven. Después, responderán preguntas y recibirán feedback sobre el potencial de su historia desde una perspectiva mediática.",
-   "organizador": "Valencia Digital Nomads & Remote Workers",
-   "lugar": "Valencia",
-   "direccion": "València, Valencia, Spain",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": true,
-   "precio": null,
-   "idioma": "es",
-   "temas": [
-    "Startups e inversión"
-   ],
-   "formato": [
-    "Networking",
-    "Charla o mesa redonda"
-   ],
-   "imagen": "https://secure.meetupstatic.com/photos/event/9/3/7/5/highres_537637749.jpeg",
-   "fuentes": [
-    "Meetup – Negocios Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "Connect: Valencia",
-    "descripcion": "Tu startup tiene una historia que contar. Nosotros te conectamos con quienes pueden escucharla. Connect Valencia es un encuentro que conecta startups con periodistas de los principales medios de comunicación para dar visibilidad a proyectos innovadores y acercarlos a nuevas audiencias. Durante el evento, las startups tendrán tres minutos para presentar su empresa, compartir qué las hace diferentes y explicar el problema que resuelven. Después, responderán preguntas y recibirán feedback sobre el potencial de su historia desde una perspectiva mediática."
-   },
-   "en": {
-    "titulo": "Connect: Valencia",
-    "descripcion": "Tu startup tiene una historia que contar. Nosotros te conectamos con quienes pueden escucharla. Connect Valencia es un encuentro que conecta startups con periodistas de los principales medios de comunicación para dar visibilidad a proyectos innovadores y acercarlos a nuevas audiencias. Durante el evento, las startups tendrán tres minutos para presentar su empresa, compartir qué las hace diferentes y explicar el problema que resuelven. Después, responderán preguntas y recibirán feedback sobre el potencial de su historia desde una perspectiva mediática."
-   }
-  },
-  {
    "id": "2aa6e8e46e43",
    "titulo": "Foro de Inversión de Angels",
    "inicio": "2027-01-20T17:00:00+01:00",
@@ -693,40 +617,41 @@
    }
   },
   {
-   "id": "6fa1c2079f5f",
-   "titulo": "AI-Native SDLC: de señales a prod!",
-   "inicio": "2027-01-25T18:30:00+01:00",
-   "fin": "2027-01-25T20:30:00+01:00",
+   "id": "a97d6cb54ca5",
+   "titulo": "Valencia Founders Brunch",
+   "inicio": "2027-01-23T11:00:00+01:00",
+   "fin": null,
    "todo_el_dia": false,
    "sin_hora": false,
-   "url": "https://www.eventbrite.es/e/ai-native-sdlc-de-senales-a-prod-tickets-2004446539558",
-   "descripcion": "Ven a descubrir cómo llevar tus proyectos AI desde la idea hasta la producción sin complicaciones.",
-   "organizador": null,
-   "lugar": "ULab",
-   "direccion": "14 Plaça de San Cristóbal, 03002, Alacant",
-   "ciudad": "Alicante",
-   "provincia": "Alicante",
+   "url": "https://www.meetup.com/valencia-entrepreneurs/events/317063161/",
+   "descripcion": "Valencia Founders Brunch is an intimate monthly brunch for founders who are actively building and growing a business. (OBS: This event is not for people trying to figure out what they want to do or want to become an entrepreneur - it's for current founders) This is not a co-working session, a lecture or a room for random business-card networking. It is a small, practical peer roundtable where founders come together over great food to discuss one relevant business topic, exchange real experiences, get useful perspectives and leave with a clearer next step.",
+   "organizador": "Valencia Entrepreneurs",
+   "lugar": "La Inocente - Healthy Restaurant",
+   "direccion": "Pg. de l'Albereda, 15, El Pla del Real, 46010 València, Valencia, Spain",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
    "modalidad": "presencial",
    "gratis": true,
    "precio": null,
-   "idioma": "es",
+   "idioma": "en",
    "temas": [
-    "Inteligencia artificial",
-    "Desarrollo de software"
+    "Startups e inversión"
    ],
-   "formato": [],
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197371824%2F382886207445%2F1%2Foriginal.20261105-192122?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.08&fp-y=0.48&s=47d95afebe22d08d3d00cf1a72d49fff",
+   "formato": [
+    "Networking"
+   ],
+   "imagen": "https://secure.meetupstatic.com/photos/event/b/9/e/7/highres_536267591.jpeg",
    "fuentes": [
-    "Eventbrite – Ciencia y tecnología Alicante"
+    "Meetup – Negocios Valencia"
    ],
    "serie": null,
    "es": {
-    "titulo": "AI-Native SDLC: ¡de las señales a producción!",
-    "descripcion": "Ven a descubrir cómo llevar tus proyectos de IA de la idea a producción sin complicaciones."
+    "titulo": "Valencia Founders Brunch",
+    "descripcion": "Valencia Founders Brunch es un brunch mensual y en grupo reducido para fundadores que están construyendo y haciendo crecer su empresa. (Ojo: no es para quienes aún están pensando qué hacer o quieren llegar a emprender, sino para fundadores en activo). No es una sesión de coworking, ni una charla, ni un intercambio de tarjetas al azar. Es una mesa redonda práctica y pequeña en la que los fundadores se reúnen en torno a buena comida para tratar un tema de negocio relevante, compartir experiencias reales, recibir perspectivas útiles y salir con un siguiente paso más claro."
    },
    "en": {
-    "titulo": "AI-Native SDLC: From Signals to Production!",
-    "descripcion": "Come and find out how to take your AI projects from idea to production without the hassle."
+    "titulo": "Valencia Founders Brunch",
+    "descripcion": "Valencia Founders Brunch is an intimate monthly brunch for founders who are actively building and growing a business. (Note: this event is not for people still figuring out what they want to do or hoping to become entrepreneurs – it's for current founders.) It isn't a co-working session, a lecture or a room for random business-card swapping. It's a small, practical peer roundtable where founders come together over great food to discuss one relevant business topic, exchange real experiences, get useful perspectives and leave with a clearer next step."
    }
   },
   {
@@ -870,7 +795,8 @@
    ],
    "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197157276%2F2988715405789%2F1%2Foriginal.20261103-100103?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.983&fp-y=0.509&s=e47a893433df5a5f53e25e2661329794",
    "fuentes": [
-    "Eventbrite – Ciencia y tecnología Castellón"
+    "Eventbrite – Ciencia y tecnología Castellón",
+    "Eventbrite – Ciencia y tecnología Valencia"
    ],
    "serie": null,
    "es": {

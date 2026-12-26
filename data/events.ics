@@ -4,23 +4,6 @@ PRODID:-//Startup Valencia//Calendario tech Comunitat Valenciana//ES
 X-WR-CALNAME:Eventos tech · Comunitat Valenciana
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-SUMMARY:Valencia Founders Brunch
-DTSTART;TZID="UTC+01:00":20261226T110000
-DTEND;TZID="UTC+01:00":20261226T130000
-UID:8ab0f03e86c0@startupvalencia.org
-DESCRIPTION:Valencia Founders Brunch is an intimate monthly brunch for fou
- nders who are actively building and growing a business. (OBS: This event i
- s not for people trying to figure out what they want to do or want to beco
- me an entrepreneur - it's for current founders) This is not a co-working s
- ession\, a lecture or a room for random business-card networking. It is a 
- small\, practical peer roundtable where founders come together over great 
- food to discuss one relevant business topic\, exchange real experiences\, 
- get useful perspectives and leave with a clearer next step.\n\nhttps://www
- .meetup.com/valencia-entrepreneurs/events/317604968/
-LOCATION:La Inocente - Healthy Restaurant\, Valencia
-URL:https://www.meetup.com/valencia-entrepreneurs/events/317604968/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Tuesday Artificial Intelligence Talks for Digital Nomads & Expats
 DTSTART;TZID="UTC+01:00":20261229T193000
 DTEND;TZID="UTC+01:00":20261229T210000
@@ -227,23 +210,6 @@ URL:https://www.eventbrite.es/e/entradas-sesion-formativa-para-startups-20
  07068385570?aff=oddtdtcreator
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Connect: Valencia
-DTSTART;TZID="UTC+01:00":20270120T163000
-DTEND;TZID="UTC+01:00":20270120T183000
-UID:22aa3cd4c99f@startupvalencia.org
-DESCRIPTION:Tu startup tiene una historia que contar. Nosotros te conectam
- os con quienes pueden escucharla. Connect Valencia es un encuentro que con
- ecta startups con periodistas de los principales medios de comunicación p
- ara dar visibilidad a proyectos innovadores y acercarlos a nuevas audienci
- as. Durante el evento\, las startups tendrán tres minutos para presentar 
- su empresa\, compartir qué las hace diferentes y explicar el problema que
-  resuelven. Después\, responderán preguntas y recibirán feedback sobre 
- el potencial de su historia desde una perspectiva mediática.\n\nhttps://w
- ww.meetup.com/nomadwayapp/events/317883452/
-LOCATION:Valencia\, Valencia
-URL:https://www.meetup.com/nomadwayapp/events/317883452/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels
 DTSTART;TZID="UTC+01:00":20270120T170000
 DTEND;TZID="UTC+01:00":20270120T183000
@@ -290,16 +256,21 @@ LOCATION:Ecomuseo de Bicorp\, Valencia
 URL:https://ceeivalencia.emprenemjunts.es/?op=14&n=27753
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:AI-Native SDLC: de señales a prod!
-DTSTART;TZID="UTC+01:00":20270125T183000
-DTEND;TZID="UTC+01:00":20270125T203000
-UID:6fa1c2079f5f@startupvalencia.org
-DESCRIPTION:Ven a descubrir cómo llevar tus proyectos AI desde la idea ha
- sta la producción sin complicaciones.\n\nhttps://www.eventbrite.es/e/ai-n
- ative-sdlc-de-senales-a-prod-tickets-2004446539558
-LOCATION:ULab\, Alicante
-URL:https://www.eventbrite.es/e/ai-native-sdlc-de-senales-a-prod-tickets-2
- 004446539558
+SUMMARY:Valencia Founders Brunch
+DTSTART;TZID="UTC+01:00":20270123T110000
+DTEND;TZID="UTC+01:00":20270123T130000
+UID:a97d6cb54ca5@startupvalencia.org
+DESCRIPTION:Valencia Founders Brunch is an intimate monthly brunch for fou
+ nders who are actively building and growing a business. (OBS: This event i
+ s not for people trying to figure out what they want to do or want to beco
+ me an entrepreneur - it's for current founders) This is not a co-working s
+ ession\, a lecture or a room for random business-card networking. It is a 
+ small\, practical peer roundtable where founders come together over great 
+ food to discuss one relevant business topic\, exchange real experiences\, 
+ get useful perspectives and leave with a clearer next step.\n\nhttps://www
+ .meetup.com/valencia-entrepreneurs/events/317063161/
+LOCATION:La Inocente - Healthy Restaurant\, Valencia
+URL:https://www.meetup.com/valencia-entrepreneurs/events/317063161/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mesa redonda. Casos prácticos: Cómo emprender y no morir en el i
