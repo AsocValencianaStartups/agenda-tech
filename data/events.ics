@@ -210,23 +210,6 @@ URL:https://www.eventbrite.es/e/entradas-sesion-formativa-para-startups-20
  07068385570?aff=oddtdtcreator
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Connect: Valencia
-DTSTART;TZID="UTC+01:00":20270120T163000
-DTEND;TZID="UTC+01:00":20270120T183000
-UID:22aa3cd4c99f@startupvalencia.org
-DESCRIPTION:Tu startup tiene una historia que contar. Nosotros te conectam
- os con quienes pueden escucharla. Connect Valencia es un encuentro que con
- ecta startups con periodistas de los principales medios de comunicación p
- ara dar visibilidad a proyectos innovadores y acercarlos a nuevas audienci
- as. Durante el evento\, las startups tendrán tres minutos para presentar 
- su empresa\, compartir qué las hace diferentes y explicar el problema que
-  resuelven. Después\, responderán preguntas y recibirán feedback sobre 
- el potencial de su historia desde una perspectiva mediática.\n\nhttps://w
- ww.meetup.com/nomadwayapp/events/317883452/
-LOCATION:Valencia\, Valencia
-URL:https://www.meetup.com/nomadwayapp/events/317883452/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels
 DTSTART;TZID="UTC+01:00":20270120T170000
 DTEND;TZID="UTC+01:00":20270120T183000
