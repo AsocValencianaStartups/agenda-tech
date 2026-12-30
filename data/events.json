@@ -1,85 +1,7 @@
 {
- "generado": "2026-12-29T14:33:06.164588+01:00",
+ "generado": "2026-12-30T13:52:11.061977+01:00",
  "total": 50,
  "eventos": [
-  {
-   "id": "02acfbf11cd1",
-   "titulo": "Tuesday Artificial Intelligence Talks for Digital Nomads & Expats",
-   "inicio": "2026-12-29T19:30:00+01:00",
-   "fin": "2026-12-29T21:00:00+01:00",
-   "todo_el_dia": false,
-   "sin_hora": false,
-   "url": "https://www.eventbrite.es/e/tuesday-artificial-intelligence-talks-for-digital-nomads-expats-tickets-2006071346399",
-   "descripcion": "Chill with fellow digital nomads and expats while diving into the latest AI trends and ideas.",
-   "organizador": null,
-   "lugar": "MR Cafe",
-   "direccion": "6 Plaça d'Espanya, 46007, València",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": true,
-   "precio": null,
-   "idioma": "en",
-   "temas": [
-    "Inteligencia artificial"
-   ],
-   "formato": [
-    "Charla o mesa redonda"
-   ],
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199343261%2F1170861657193%2F1%2Foriginal.20261207-163752?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=28e7377e8ed46b6c6c97e3d6df3bdfd4",
-   "fuentes": [
-    "Eventbrite – Ciencia y tecnología Alicante",
-    "Eventbrite – Ciencia y tecnología Castellón",
-    "Eventbrite – Ciencia y tecnología Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "Charlas de IA de los martes para nómadas digitales y expats",
-    "descripcion": "Relájate con otros nómadas digitales y expats mientras exploráis las últimas tendencias e ideas en inteligencia artificial."
-   },
-   "en": {
-    "titulo": "Tuesday Artificial Intelligence Talks for Digital Nomads & Expats",
-    "descripcion": "Chill with fellow digital nomads and expats while diving into the latest AI trends and ideas."
-   }
-  },
-  {
-   "id": "f9269e754480",
-   "titulo": "Co-working Session for Entrepreneurs",
-   "inicio": "2026-12-30T09:45:00+01:00",
-   "fin": null,
-   "todo_el_dia": false,
-   "sin_hora": false,
-   "url": "https://www.meetup.com/valencia-entrepreneurs/events/317772678/",
-   "descripcion": "Welcome back to the most dynamic co-working session in Valencia for entrepreneurs! (OBS: This event is not for people trying to figure out what they want to do or want to become an entrepreneur) Working from home every day can get monotonous and isolating. That’s why we’ve created a weekly co-working session where you can break free from the home office, meet like-minded people and most importantly, get sh\\t done! Why join us? Connect and collaborate: Meet fellow entrepreneurs, share experiences and find potential collaborators.",
-   "organizador": "Valencia Entrepreneurs",
-   "lugar": "Edom Coworking",
-   "direccion": "Pça. del Xúquer, 4, Algirós, 46021 València, Valencia",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": true,
-   "precio": null,
-   "idioma": "en",
-   "temas": [
-    "Startups e inversión"
-   ],
-   "formato": [
-    "Congreso o feria"
-   ],
-   "imagen": "https://secure.meetupstatic.com/photos/event/a/7/c/9/highres_535962953.jpeg",
-   "fuentes": [
-    "Meetup – Negocios Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "Sesión de coworking para emprendedores",
-    "descripcion": "¡Vuelve la sesión de coworking más dinámica de Valencia para emprendedores! (Ojo: no es un evento para quienes aún están pensando qué hacer o quieren llegar a emprender). Trabajar desde casa todos los días puede volverse monótono y solitario. Por eso hemos creado una sesión semanal de coworking para salir de casa, conocer a gente con tus mismas inquietudes y, sobre todo, sacar trabajo adelante. ¿Por qué venir? Para conectar y colaborar: conoce a otros emprendedores, comparte experiencias y encuentra posibles colaboradores."
-   },
-   "en": {
-    "titulo": "Co-working Session for Entrepreneurs",
-    "descripcion": "Welcome back to the most dynamic co-working session in Valencia for entrepreneurs! (Note: this event is not for people still figuring out what they want to do or hoping to become entrepreneurs.) Working from home every day can get monotonous and isolating. That's why we've created a weekly co-working session where you can break free from the home office, meet like-minded people and, most importantly, get things done. Why join us? To connect and collaborate: meet fellow entrepreneurs, share experiences and find potential collaborators."
-   }
-  },
   {
    "id": "d2585989a5dc",
    "titulo": "Entrepreneur Rooftop Bar Networking",
@@ -116,6 +38,46 @@
    "en": {
     "titulo": "Entrepreneur Rooftop Bar Networking",
     "descripcion": "Hello fellow Valencia entrepreneurs! This week we're hosting a networking event at the amazing Palau Alameda. For those who haven't been, it has a great (and huge) rooftop bar overlooking the park. Come for drinks and to hang out with other entrepreneurs and business owners living in Valencia. The format: every second Wednesday of the month, a group of us meets at a bar to hang out. Don't drink? That's fine, neither do I! Come along anyway."
+   }
+  },
+  {
+   "id": "512f154aeb02",
+   "titulo": "Tuesday Artificial Intelligence Talks for Digital Nomads & Expats",
+   "inicio": "2027-01-05T19:30:00+01:00",
+   "fin": "2027-01-05T21:00:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.eventbrite.es/e/tuesday-artificial-intelligence-talks-for-digital-nomads-expats-tickets-2006071347402",
+   "descripcion": "Chill with fellow digital nomads and expats while diving into the latest AI trends and ideas.",
+   "organizador": null,
+   "lugar": "MR Cafe",
+   "direccion": "6 Plaça d'Espanya, 46007, València",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Inteligencia artificial"
+   ],
+   "formato": [
+    "Charla o mesa redonda"
+   ],
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199343261%2F1170861657193%2F1%2Foriginal.20261207-163752?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=28e7377e8ed46b6c6c97e3d6df3bdfd4",
+   "fuentes": [
+    "Eventbrite – Ciencia y tecnología Alicante",
+    "Eventbrite – Ciencia y tecnología Castellón",
+    "Eventbrite – Ciencia y tecnología Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Charlas de IA de los martes para nómadas digitales y expats",
+    "descripcion": "Relájate con otros nómadas digitales y expats mientras exploráis las últimas tendencias e ideas en inteligencia artificial."
+   },
+   "en": {
+    "titulo": "Tuesday Artificial Intelligence Talks for Digital Nomads & Expats",
+    "descripcion": "Chill with fellow digital nomads and expats while diving into the latest AI trends and ideas."
    }
   },
   {
@@ -731,6 +693,45 @@
    }
   },
   {
+   "id": "d122d81f8ec8",
+   "titulo": "WordPress 2030, el futuro de los profesionales de WordPress",
+   "inicio": "2027-01-28T18:30:00+01:00",
+   "fin": null,
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/wordpress-valencia-meetup/events/317906105/",
+   "descripcion": "¿Tiene sentido seguir aprendiendo a programar o diseñar para WordPress cuando la inteligencia artificial ya escribe funciones, maquetaciones y soluciona errores? ¿Tiene sentido seguir trabajando con WordPress cuando Claude es capaz de generar un sitio en minutos sin ninguna dependencia? La respuesta corta es sí, pero el camino está cambiando radicalmente.",
+   "organizador": "WordPress Valencia",
+   "lugar": "Las Naves | Centro de innovación social y urbana",
+   "direccion": "C/ de Joan Verdeguer, 16, Poblats Marítims, 46024 València, Valencia, Spain",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Inteligencia artificial",
+    "Desarrollo de software"
+   ],
+   "formato": [
+    "Charla o mesa redonda"
+   ],
+   "imagen": "https://secure.meetupstatic.com/photos/event/2/e/f/2/highres_537672018.jpeg",
+   "fuentes": [
+    "Meetup – Tecnología Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "WordPress 2030, el futuro de los profesionales de WordPress",
+    "descripcion": "¿Tiene sentido seguir aprendiendo a programar o diseñar para WordPress cuando la inteligencia artificial ya escribe funciones, maquetaciones y soluciona errores? ¿Tiene sentido seguir trabajando con WordPress cuando Claude es capaz de generar un sitio en minutos sin ninguna dependencia? La respuesta corta es sí, pero el camino está cambiando radicalmente."
+   },
+   "en": {
+    "titulo": "WordPress 2030, el futuro de los profesionales de WordPress",
+    "descripcion": "¿Tiene sentido seguir aprendiendo a programar o diseñar para WordPress cuando la inteligencia artificial ya escribe funciones, maquetaciones y soluciona errores? ¿Tiene sentido seguir trabajando con WordPress cuando Claude es capaz de generar un sitio en minutos sin ninguna dependencia? La respuesta corta es sí, pero el camino está cambiando radicalmente."
+   }
+  },
+  {
    "id": "2bacae9491e9",
    "titulo": "Foro de Inversión de Angels",
    "inicio": "2027-02-17T17:00:00+01:00",
@@ -796,8 +797,7 @@
    ],
    "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197157276%2F2988715405789%2F1%2Foriginal.20261103-100103?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.983&fp-y=0.509&s=e47a893433df5a5f53e25e2661329794",
    "fuentes": [
-    "Eventbrite – Ciencia y tecnología Castellón",
-    "Eventbrite – Ciencia y tecnología Valencia"
+    "Eventbrite – Ciencia y tecnología Castellón"
    ],
    "serie": null,
    "es": {

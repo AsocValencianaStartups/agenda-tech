@@ -4,35 +4,6 @@ PRODID:-//Startup Valencia//Calendario tech Comunitat Valenciana//ES
 X-WR-CALNAME:Eventos tech · Comunitat Valenciana
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-SUMMARY:Tuesday Artificial Intelligence Talks for Digital Nomads & Expats
-DTSTART;TZID="UTC+01:00":20261229T193000
-DTEND;TZID="UTC+01:00":20261229T210000
-UID:02acfbf11cd1@startupvalencia.org
-DESCRIPTION:Chill with fellow digital nomads and expats while diving into 
- the latest AI trends and ideas.\n\nhttps://www.eventbrite.es/e/tuesday-art
- ificial-intelligence-talks-for-digital-nomads-expats-tickets-2006071346399
-LOCATION:MR Cafe\, Valencia
-URL:https://www.eventbrite.es/e/tuesday-artificial-intelligence-talks-for-
- digital-nomads-expats-tickets-2006071346399
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Co-working Session for Entrepreneurs
-DTSTART;TZID="UTC+01:00":20261230T094500
-DTEND;TZID="UTC+01:00":20261230T114500
-UID:f9269e754480@startupvalencia.org
-DESCRIPTION:Welcome back to the most dynamic co-working session in Valenci
- a for entrepreneurs! (OBS: This event is not for people trying to figure o
- ut what they want to do or want to become an entrepreneur) Working from ho
- me every day can get monotonous and isolating. That’s why we’ve create
- d a weekly co-working session where you can break free from the home offic
- e\, meet like-minded people and most importantly\, get sh\\t done! Why joi
- n us? Connect and collaborate: Meet fellow entrepreneurs\, share experienc
- es and find potential collaborators.\n\nhttps://www.meetup.com/valencia-en
- trepreneurs/events/317772678/
-LOCATION:Edom Coworking\, Valencia
-URL:https://www.meetup.com/valencia-entrepreneurs/events/317772678/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Entrepreneur Rooftop Bar Networking
 DTSTART;TZID="UTC+01:00":20261230T200000
 DTEND;TZID="UTC+01:00":20261230T220000
@@ -48,6 +19,18 @@ DESCRIPTION:Hello fellow Valencia Entrepreneurs! We will be hosting a netw
  7779289/
 LOCATION:Palau Alameda\, Valencia
 URL:https://www.meetup.com/valencia-entrepreneurs/events/317779289/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tuesday Artificial Intelligence Talks for Digital Nomads & Expats
+DTSTART;TZID="UTC+01:00":20270105T193000
+DTEND;TZID="UTC+01:00":20270105T210000
+UID:512f154aeb02@startupvalencia.org
+DESCRIPTION:Chill with fellow digital nomads and expats while diving into 
+ the latest AI trends and ideas.\n\nhttps://www.eventbrite.es/e/tuesday-art
+ ificial-intelligence-talks-for-digital-nomads-expats-tickets-2006071347402
+LOCATION:MR Cafe\, Valencia
+URL:https://www.eventbrite.es/e/tuesday-artificial-intelligence-talks-for-
+ digital-nomads-expats-tickets-2006071347402
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HUSTLE Valencia Entrepreneur Networking Event
@@ -303,6 +286,21 @@ DESCRIPTION:Nobody came. Let's fix that. Every builder in this room has th
  76/
 LOCATION:GoHub Ventures\, Valencia
 URL:https://www.meetup.com/ai-tinkerers-valencia/events/317875276/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WordPress 2030\, el futuro de los profesionales de WordPress
+DTSTART;TZID="UTC+01:00":20270128T183000
+DTEND;TZID="UTC+01:00":20270128T203000
+UID:d122d81f8ec8@startupvalencia.org
+DESCRIPTION:¿Tiene sentido seguir aprendiendo a programar o diseñar para
+  WordPress cuando la inteligencia artificial ya escribe funciones\, maquet
+ aciones y soluciona errores? ¿Tiene sentido seguir trabajando con WordPre
+ ss cuando Claude es capaz de generar un sitio en minutos sin ninguna depen
+ dencia? La respuesta corta es sí\, pero el camino está cambiando radical
+ mente.\n\nhttps://www.meetup.com/wordpress-valencia-meetup/events/31790610
+ 5/
+LOCATION:Las Naves | Centro de innovación social y urbana\, Valencia
+URL:https://www.meetup.com/wordpress-valencia-meetup/events/317906105/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels
