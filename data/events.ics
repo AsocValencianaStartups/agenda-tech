@@ -4,23 +4,6 @@ PRODID:-//Startup Valencia//Calendario tech Comunitat Valenciana//ES
 X-WR-CALNAME:Eventos tech · Comunitat Valenciana
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-SUMMARY:Entrepreneur Rooftop Bar Networking
-DTSTART;TZID="UTC+01:00":20261230T200000
-DTEND;TZID="UTC+01:00":20261230T220000
-UID:d2585989a5dc@startupvalencia.org
-DESCRIPTION:Hello fellow Valencia Entrepreneurs! We will be hosting a netw
- orking event this week at the amazing Palau Alameda. For those of you who 
- have not been there\, it has a great (and huge) rooftop bar with a view of
-  the park. Come for drinks and to hang out with other entrepreneurs and bu
- siness owners living in Valencia. The format: Every second Wednesday of th
- e month a bunch of us meet at a bar and hang out. Don't drink? That's ok\,
-  I don't either! Come hang out. Why have a group about entrepreneurs and b
- usiness owners?\n\nhttps://www.meetup.com/valencia-entrepreneurs/events/31
- 7779289/
-LOCATION:Palau Alameda\, Valencia
-URL:https://www.meetup.com/valencia-entrepreneurs/events/317779289/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Tuesday Artificial Intelligence Talks for Digital Nomads & Expats
 DTSTART;TZID="UTC+01:00":20270105T193000
 DTEND;TZID="UTC+01:00":20270105T210000
@@ -44,6 +27,21 @@ URL:https://www.eventbrite.co.uk/e/hustle-valencia-entrepreneur-networking
  -event-tickets-2000057226003
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Freelancers and Founders - Padel Games (Beginner & Intermediate)
+DTSTART;TZID="UTC+01:00":20270108T160000
+DTEND;TZID="UTC+01:00":20270108T180000
+UID:82e4c979998d@startupvalencia.org
+DESCRIPTION:Club members play for free. Not a member yet? Padel + Networki
+ ng We have 2 fields booked. 8 people and networking after that. Beginner &
+  Intermediate level If you need a padel racquet you can inform me in priva
+ te earlier. You can also rent from the padel center. \\WhatsApp Group\\ - 
+ Fri 8 Jan Padel @ 16:00–18:00 Valencia Tennis Center Beginner & Intermed
+ iate Friday 16:00–18:00: Padel + Networking Tendremos 2 pistas.\n\nhttps
+ ://www.meetup.com/meetup-group-qicklgzs/events/318018421/
+LOCATION:Valencia Tennis center\, Valencia
+URL:https://www.meetup.com/meetup-group-qicklgzs/events/318018421/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Co-working Brunch for Founders
 DTSTART;TZID="UTC+01:00":20270109T110000
 DTEND;TZID="UTC+01:00":20270109T130000
@@ -61,6 +59,15 @@ LOCATION:La Inocente - Gastrobar\, Valencia
 URL:https://www.meetup.com/valencia-entrepreneurs/events/317347244/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Primera gran quedada de drones 2027 · Torre de l’Aguiló
+DTSTART;TZID="UTC+01:00":20270110T093000
+DTEND;TZID="UTC+01:00":20270110T123000
+UID:dea20a42f36a@startupvalencia.org
+DESCRIPTION:\n\nhttps://luma.com/2ibjoqj8
+LOCATION:Ruta Torre vigía Del Aguiló. (Inicio)\, la Vila Joiosa
+URL:https://luma.com/2ibjoqj8
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Datos e IA en acción: nuevas capacidades para las organizaciones
 DTSTART;TZID="UTC+01:00":20270112T100000
 DTEND;TZID="UTC+01:00":20270112T123000
@@ -74,6 +81,22 @@ DESCRIPTION:Reserva tu plaza! Esta sesión abordará dos dimensiones compl
 LOCATION:La Harinera\, Valencia
 URL:https://hacernetworking.com/evento/datos-e-ia-en-accion-nuevas-capacid
  ades-para-las-organizaciones-2027-01/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Women Entrepreneurs Networking
+DTSTART;TZID="UTC+01:00":20270112T170000
+DTEND;TZID="UTC+01:00":20270112T190000
+UID:359a71cb303b@startupvalencia.org
+DESCRIPTION:We’re gathering a group of driven\, curious\, and authentic 
+ women entrepreneurs to share stories\, goals\, challenges\, and insights 
+ — not just what we do\, but who we are behind the business. This event i
+ s about community\, support\, collaboration\, and real conversations... No
+  competition and no rehearsed introductions... What to Expect Guided intro
+ duction. Everyone will have time to share about themselves. It's super imp
+ ortant to arrive on time!\n\nhttps://www.meetup.com/valencia-entrepreneurs
+ /events/318004018/
+LOCATION:Mercader cabanyal\, Valencia
+URL:https://www.meetup.com/valencia-entrepreneurs/events/318004018/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cata con maridaje | Un encuentro con Rafael Cambra
@@ -239,6 +262,24 @@ LOCATION:Ecomuseo de Bicorp\, Valencia
 URL:https://ceeivalencia.emprenemjunts.es/?op=14&n=27753
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Freelance & Founders Friday - Happy Hour Networking with Free Drin
+ ks for members
+DTSTART;TZID="UTC+01:00":20270122T190000
+DTEND;TZID="UTC+01:00":20270122T210000
+UID:52c50148a4b7@startupvalencia.org
+DESCRIPTION:Join by clicking the link above. Join us for a fun evening of 
+ a mixture of social drinks and professional networking. This event is perf
+ ect for those looking to relax\, make new friends\, and connect with like-
+ minded individuals in a casual and friendly environment. Whether you're a 
+ founder of a business or a freelancer just starting out\, this is a great 
+ opportunity to share experiences\, exchange ideas\, and build valuable rel
+ ationships. Come unwind\, enjoy some drinks\, food and expand your profess
+ ional network while having a great time.\n\nhttps://www.meetup.com/meetup-
+ group-qicklgzs/events/318018367/
+LOCATION:Bricks and Buns\, Valencia
+URL:https://www.meetup.com/meetup-group-qicklgzs/events/318018367/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Valencia Founders Brunch
 DTSTART;TZID="UTC+01:00":20270123T110000
 DTEND;TZID="UTC+01:00":20270123T130000
@@ -301,6 +342,38 @@ DESCRIPTION:¿Tiene sentido seguir aprendiendo a programar o diseñar para
  5/
 LOCATION:Las Naves | Centro de innovación social y urbana\, Valencia
 URL:https://www.meetup.com/wordpress-valencia-meetup/events/317906105/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Freelancers and Founders - Padel Games (Beginner & Intermediate)
+DTSTART;TZID="UTC+01:00":20270129T160000
+DTEND;TZID="UTC+01:00":20270129T180000
+UID:87b30c83821f@startupvalencia.org
+DESCRIPTION:Club members play for free. Not a member yet? Padel + Networki
+ ng We have 2 fields booked. 8 people and networking after that. Beginner &
+  Intermediate level If you need a padel racquet you can inform me in priva
+ te earlier. You can also rent from the padel center. \\WhatsApp Group\\ - 
+ Fri 29 Jan Padel @ 16:00–18:00 Valencia Tennis Center Beginner & Interme
+ diate Friday 16:00–18:00: Padel + Networking Tendremos 2 pistas.\n\nhttp
+ s://www.meetup.com/meetup-group-qicklgzs/events/318018434/
+LOCATION:Valencia Tennis center\, Valencia
+URL:https://www.meetup.com/meetup-group-qicklgzs/events/318018434/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Startup Networking Event
+DTSTART;TZID="UTC+01:00":20270130T110000
+DTEND;TZID="UTC+01:00":20270130T130000
+UID:251f04eb37d1@startupvalencia.org
+DESCRIPTION:Fed up of your job? Got replaced by AI? Got an awesome idea fo
+ r a new business? Brainstorm your ideas at Alicante Startups and meet like
+ -minded entrepreneurs\, digital nomads and small business owners. All whil
+ e taking in the sumptuous sea views from the Ocean Race Club on Alicante p
+ ort. Furthermore\, there are opportunities for businesses to advertise to 
+ our select audience at this event: 1 x Speaker Slot: €50 (15 minute talk
+ ) 3 x Exhibitor Tables: €50 each\, located on the terrace\, where you ca
+ n bring your product demos and marketing banners.\n\nhttps://www.meetup.co
+ m/alicante-startups/events/317965171/
+LOCATION:Ocean Race Club Volvo\, Alicante
+URL:https://www.meetup.com/alicante-startups/events/317965171/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels

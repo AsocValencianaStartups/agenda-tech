@@ -1,45 +1,7 @@
 {
- "generado": "2026-12-30T13:52:11.061977+01:00",
- "total": 50,
+ "generado": "2026-12-31T14:07:59.889751+01:00",
+ "total": 55,
  "eventos": [
-  {
-   "id": "d2585989a5dc",
-   "titulo": "Entrepreneur Rooftop Bar Networking",
-   "inicio": "2026-12-30T20:00:00+01:00",
-   "fin": null,
-   "todo_el_dia": false,
-   "sin_hora": false,
-   "url": "https://www.meetup.com/valencia-entrepreneurs/events/317779289/",
-   "descripcion": "Hello fellow Valencia Entrepreneurs! We will be hosting a networking event this week at the amazing Palau Alameda. For those of you who have not been there, it has a great (and huge) rooftop bar with a view of the park. Come for drinks and to hang out with other entrepreneurs and business owners living in Valencia. The format: Every second Wednesday of the month a bunch of us meet at a bar and hang out. Don't drink? That's ok, I don't either! Come hang out. Why have a group about entrepreneurs and business owners?",
-   "organizador": "Valencia Entrepreneurs",
-   "lugar": "Palau Alameda",
-   "direccion": "Carrer de Muñoz Seca, 2",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": true,
-   "precio": null,
-   "idioma": "en",
-   "temas": [
-    "Startups e inversión"
-   ],
-   "formato": [
-    "Networking"
-   ],
-   "imagen": "https://secure.meetupstatic.com/photos/event/3/4/9/a/highres_506053466.jpeg",
-   "fuentes": [
-    "Meetup – Negocios Valencia"
-   ],
-   "serie": null,
-   "es": {
-    "titulo": "Networking de emprendedores en una azotea",
-    "descripcion": "¡Hola, emprendedores de Valencia! Esta semana organizamos un evento de networking en el increíble Palau Alameda. Para quien no lo conozca, tiene una gran terraza en la azotea con vistas al parque. Ven a tomar algo y a pasar un rato con otros emprendedores y empresarios que viven en Valencia. El formato: el segundo miércoles de cada mes nos juntamos en un bar a charlar. ¿No bebes alcohol? No pasa nada, yo tampoco. ¡Vente igualmente!"
-   },
-   "en": {
-    "titulo": "Entrepreneur Rooftop Bar Networking",
-    "descripcion": "Hello fellow Valencia entrepreneurs! This week we're hosting a networking event at the amazing Palau Alameda. For those who haven't been, it has a great (and huge) rooftop bar overlooking the park. Come for drinks and to hang out with other entrepreneurs and business owners living in Valencia. The format: every second Wednesday of the month, a group of us meets at a bar to hang out. Don't drink? That's fine, neither do I! Come along anyway."
-   }
-  },
   {
    "id": "512f154aeb02",
    "titulo": "Tuesday Artificial Intelligence Talks for Digital Nomads & Expats",
@@ -67,7 +29,6 @@
    "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199343261%2F1170861657193%2F1%2Foriginal.20261207-163752?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=28e7377e8ed46b6c6c97e3d6df3bdfd4",
    "fuentes": [
     "Eventbrite – Ciencia y tecnología Alicante",
-    "Eventbrite – Ciencia y tecnología Castellón",
     "Eventbrite – Ciencia y tecnología Valencia"
    ],
    "serie": null,
@@ -119,6 +80,44 @@
    }
   },
   {
+   "id": "82e4c979998d",
+   "titulo": "Freelancers and Founders - Padel Games (Beginner & Intermediate)",
+   "inicio": "2027-01-08T16:00:00+01:00",
+   "fin": null,
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/meetup-group-qicklgzs/events/318018421/",
+   "descripcion": "Club members play for free. Not a member yet? Padel + Networking We have 2 fields booked. 8 people and networking after that. Beginner & Intermediate level If you need a padel racquet you can inform me in private earlier. You can also rent from the padel center. \\WhatsApp Group\\ - Fri 8 Jan Padel @ 16:00–18:00 Valencia Tennis Center Beginner & Intermediate Friday 16:00–18:00: Padel + Networking Tendremos 2 pistas.",
+   "organizador": "Valencia Freelancers & Founders",
+   "lugar": "Valencia Tennis center",
+   "direccion": "Calle de Vicente la Roda, Poblats Marítims",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": false,
+   "precio": "10 EUR",
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Networking"
+   ],
+   "imagen": "https://secure.meetupstatic.com/photos/event/4/8/e/8/highres_535878664.jpeg",
+   "fuentes": [
+    "Meetup – Negocios Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Freelancers and Founders - Padel Games (Beginner & Intermediate)",
+    "descripcion": "Club members play for free. Not a member yet? Padel + Networking We have 2 fields booked. 8 people and networking after that. Beginner & Intermediate level If you need a padel racquet you can inform me in private earlier. You can also rent from the padel center. \\WhatsApp Group\\ - Fri 8 Jan Padel @ 16:00–18:00 Valencia Tennis Center Beginner & Intermediate Friday 16:00–18:00: Padel + Networking Tendremos 2 pistas."
+   },
+   "en": {
+    "titulo": "Freelancers and Founders - Padel Games (Beginner & Intermediate)",
+    "descripcion": "Club members play for free. Not a member yet? Padel + Networking We have 2 fields booked. 8 people and networking after that. Beginner & Intermediate level If you need a padel racquet you can inform me in private earlier. You can also rent from the padel center. \\WhatsApp Group\\ - Fri 8 Jan Padel @ 16:00–18:00 Valencia Tennis Center Beginner & Intermediate Friday 16:00–18:00: Padel + Networking Tendremos 2 pistas."
+   }
+  },
+  {
    "id": "aa1f69f1a598",
    "titulo": "Co-working Brunch for Founders",
    "inicio": "2027-01-09T11:00:00+01:00",
@@ -158,6 +157,42 @@
    }
   },
   {
+   "id": "dea20a42f36a",
+   "titulo": "Primera gran quedada de drones 2027 · Torre de l’Aguiló",
+   "inicio": "2027-01-10T09:30:00+01:00",
+   "fin": "2027-01-10T12:30:00+01:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://luma.com/2ibjoqj8",
+   "descripcion": "",
+   "organizador": "Droneros Costa Blanca",
+   "lugar": "Ruta Torre vigía Del Aguiló. (Inicio)",
+   "direccion": "Ruta Torre vigía Del Aguiló. (Inicio), Polígon Cales Atalayes, 13Z, 03570 La Vila Joiosa, Alicante, España",
+   "ciudad": "la Vila Joiosa",
+   "provincia": "Alicante",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "es",
+   "temas": [
+    "Hardware, robótica e industria"
+   ],
+   "formato": [],
+   "imagen": "https://images.lumacdn.com/uploads/17/46556fde-045d-4fa8-90d4-448328a3ff5c.png",
+   "fuentes": [
+    "Luma – Alicante"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Primera gran quedada de drones 2027 · Torre de l’Aguiló",
+    "descripcion": ""
+   },
+   "en": {
+    "titulo": "Primera gran quedada de drones 2027 · Torre de l’Aguiló",
+    "descripcion": ""
+   }
+  },
+  {
    "id": "00aba3418414",
    "titulo": "Datos e IA en acción: nuevas capacidades para las organizaciones",
    "inicio": "2027-01-12T10:00:00+01:00",
@@ -194,6 +229,45 @@
    "en": {
     "titulo": "Datos e IA en acción: nuevas capacidades para las organizaciones",
     "descripcion": "Reserva tu plaza! Esta sesión abordará dos dimensiones complementarias de esta transformación: la gobernanza de datos como base para construir estrategias digitales sólidas y la aplicación práctica de la inteligencia artificial para mejorar procesos, reforzar la seguridad y facilitar la toma de decisiones."
+   }
+  },
+  {
+   "id": "359a71cb303b",
+   "titulo": "Women Entrepreneurs Networking",
+   "inicio": "2027-01-12T17:00:00+01:00",
+   "fin": null,
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/valencia-entrepreneurs/events/318004018/",
+   "descripcion": "We’re gathering a group of driven, curious, and authentic women entrepreneurs to share stories, goals, challenges, and insights — not just what we do, but who we are behind the business. This event is about community, support, collaboration, and real conversations... No competition and no rehearsed introductions... What to Expect Guided introduction. Everyone will have time to share about themselves. It's super important to arrive on time!",
+   "organizador": "Valencia Entrepreneurs",
+   "lugar": "Mercader cabanyal",
+   "direccion": "Calle de Joan mercader 16,",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Networking",
+    "Charla o mesa redonda"
+   ],
+   "imagen": "https://secure.meetupstatic.com/photos/event/6/c/e/c/highres_531627884.jpeg",
+   "fuentes": [
+    "Meetup – Negocios Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Women Entrepreneurs Networking",
+    "descripcion": "We’re gathering a group of driven, curious, and authentic women entrepreneurs to share stories, goals, challenges, and insights — not just what we do, but who we are behind the business. This event is about community, support, collaboration, and real conversations... No competition and no rehearsed introductions... What to Expect Guided introduction. Everyone will have time to share about themselves. It's super important to arrive on time!"
+   },
+   "en": {
+    "titulo": "Women Entrepreneurs Networking",
+    "descripcion": "We’re gathering a group of driven, curious, and authentic women entrepreneurs to share stories, goals, challenges, and insights — not just what we do, but who we are behind the business. This event is about community, support, collaboration, and real conversations... No competition and no rehearsed introductions... What to Expect Guided introduction. Everyone will have time to share about themselves. It's super important to arrive on time!"
    }
   },
   {
@@ -579,6 +653,44 @@
    }
   },
   {
+   "id": "52c50148a4b7",
+   "titulo": "Freelance & Founders Friday - Happy Hour Networking with Free Drinks for members",
+   "inicio": "2027-01-22T19:00:00+01:00",
+   "fin": null,
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/meetup-group-qicklgzs/events/318018367/",
+   "descripcion": "Join by clicking the link above. Join us for a fun evening of a mixture of social drinks and professional networking. This event is perfect for those looking to relax, make new friends, and connect with like-minded individuals in a casual and friendly environment. Whether you're a founder of a business or a freelancer just starting out, this is a great opportunity to share experiences, exchange ideas, and build valuable relationships. Come unwind, enjoy some drinks, food and expand your professional network while having a great time.",
+   "organizador": "Valencia Freelancers & Founders",
+   "lugar": "Bricks and Buns",
+   "direccion": "C/ del Pare Tomàs de Montañana, 4, Camins al Grau, 46023 València",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Networking"
+   ],
+   "imagen": "https://secure.meetupstatic.com/photos/event/9/b/f/7/highres_524919927.jpeg",
+   "fuentes": [
+    "Meetup – Negocios Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Freelance & Founders Friday - Happy Hour Networking with Free Drinks for members",
+    "descripcion": "Join by clicking the link above. Join us for a fun evening of a mixture of social drinks and professional networking. This event is perfect for those looking to relax, make new friends, and connect with like-minded individuals in a casual and friendly environment. Whether you're a founder of a business or a freelancer just starting out, this is a great opportunity to share experiences, exchange ideas, and build valuable relationships. Come unwind, enjoy some drinks, food and expand your professional network while having a great time."
+   },
+   "en": {
+    "titulo": "Freelance & Founders Friday - Happy Hour Networking with Free Drinks for members",
+    "descripcion": "Join by clicking the link above. Join us for a fun evening of a mixture of social drinks and professional networking. This event is perfect for those looking to relax, make new friends, and connect with like-minded individuals in a casual and friendly environment. Whether you're a founder of a business or a freelancer just starting out, this is a great opportunity to share experiences, exchange ideas, and build valuable relationships. Come unwind, enjoy some drinks, food and expand your professional network while having a great time."
+   }
+  },
+  {
    "id": "a97d6cb54ca5",
    "titulo": "Valencia Founders Brunch",
    "inicio": "2027-01-23T11:00:00+01:00",
@@ -729,6 +841,82 @@
    "en": {
     "titulo": "WordPress 2030, el futuro de los profesionales de WordPress",
     "descripcion": "¿Tiene sentido seguir aprendiendo a programar o diseñar para WordPress cuando la inteligencia artificial ya escribe funciones, maquetaciones y soluciona errores? ¿Tiene sentido seguir trabajando con WordPress cuando Claude es capaz de generar un sitio en minutos sin ninguna dependencia? La respuesta corta es sí, pero el camino está cambiando radicalmente."
+   }
+  },
+  {
+   "id": "87b30c83821f",
+   "titulo": "Freelancers and Founders - Padel Games (Beginner & Intermediate)",
+   "inicio": "2027-01-29T16:00:00+01:00",
+   "fin": null,
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/meetup-group-qicklgzs/events/318018434/",
+   "descripcion": "Club members play for free. Not a member yet? Padel + Networking We have 2 fields booked. 8 people and networking after that. Beginner & Intermediate level If you need a padel racquet you can inform me in private earlier. You can also rent from the padel center. \\WhatsApp Group\\ - Fri 29 Jan Padel @ 16:00–18:00 Valencia Tennis Center Beginner & Intermediate Friday 16:00–18:00: Padel + Networking Tendremos 2 pistas.",
+   "organizador": "Valencia Freelancers & Founders",
+   "lugar": "Valencia Tennis center",
+   "direccion": "Calle de Vicente la Roda, Poblats Marítims",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": false,
+   "precio": "10 EUR",
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Networking"
+   ],
+   "imagen": "https://secure.meetupstatic.com/photos/event/4/8/e/8/highres_535878664.jpeg",
+   "fuentes": [
+    "Meetup – Negocios Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Freelancers and Founders - Padel Games (Beginner & Intermediate)",
+    "descripcion": "Club members play for free. Not a member yet? Padel + Networking We have 2 fields booked. 8 people and networking after that. Beginner & Intermediate level If you need a padel racquet you can inform me in private earlier. You can also rent from the padel center. \\WhatsApp Group\\ - Fri 29 Jan Padel @ 16:00–18:00 Valencia Tennis Center Beginner & Intermediate Friday 16:00–18:00: Padel + Networking Tendremos 2 pistas."
+   },
+   "en": {
+    "titulo": "Freelancers and Founders - Padel Games (Beginner & Intermediate)",
+    "descripcion": "Club members play for free. Not a member yet? Padel + Networking We have 2 fields booked. 8 people and networking after that. Beginner & Intermediate level If you need a padel racquet you can inform me in private earlier. You can also rent from the padel center. \\WhatsApp Group\\ - Fri 29 Jan Padel @ 16:00–18:00 Valencia Tennis Center Beginner & Intermediate Friday 16:00–18:00: Padel + Networking Tendremos 2 pistas."
+   }
+  },
+  {
+   "id": "251f04eb37d1",
+   "titulo": "Startup Networking Event",
+   "inicio": "2027-01-30T11:00:00+01:00",
+   "fin": null,
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/alicante-startups/events/317965171/",
+   "descripcion": "Fed up of your job? Got replaced by AI? Got an awesome idea for a new business? Brainstorm your ideas at Alicante Startups and meet like-minded entrepreneurs, digital nomads and small business owners. All while taking in the sumptuous sea views from the Ocean Race Club on Alicante port. Furthermore, there are opportunities for businesses to advertise to our select audience at this event: 1 x Speaker Slot: €50 (15 minute talk) 3 x Exhibitor Tables: €50 each, located on the terrace, where you can bring your product demos and marketing banners.",
+   "organizador": "Alicante Startups",
+   "lugar": "Ocean Race Club Volvo",
+   "direccion": "Mlle. Levante, 10",
+   "ciudad": "Alicante",
+   "provincia": "Alicante",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Networking"
+   ],
+   "imagen": "https://secure.meetupstatic.com/photos/event/6/b/e/9/highres_512907625.jpeg",
+   "fuentes": [
+    "Meetup – Tecnología Alicante"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Startup Networking Event",
+    "descripcion": "Fed up of your job? Got replaced by AI? Got an awesome idea for a new business? Brainstorm your ideas at Alicante Startups and meet like-minded entrepreneurs, digital nomads and small business owners. All while taking in the sumptuous sea views from the Ocean Race Club on Alicante port. Furthermore, there are opportunities for businesses to advertise to our select audience at this event: 1 x Speaker Slot: €50 (15 minute talk) 3 x Exhibitor Tables: €50 each, located on the terrace, where you can bring your product demos and marketing banners."
+   },
+   "en": {
+    "titulo": "Startup Networking Event",
+    "descripcion": "Fed up of your job? Got replaced by AI? Got an awesome idea for a new business? Brainstorm your ideas at Alicante Startups and meet like-minded entrepreneurs, digital nomads and small business owners. All while taking in the sumptuous sea views from the Ocean Race Club on Alicante port. Furthermore, there are opportunities for businesses to advertise to our select audience at this event: 1 x Speaker Slot: €50 (15 minute talk) 3 x Exhibitor Tables: €50 each, located on the terrace, where you can bring your product demos and marketing banners."
    }
   },
   {
