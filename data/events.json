@@ -1,6 +1,6 @@
 {
- "generado": "2027-01-01T14:41:35.018933+01:00",
- "total": 55,
+ "generado": "2027-01-02T13:15:20.795589+01:00",
+ "total": 57,
  "eventos": [
   {
    "id": "512f154aeb02",
@@ -29,6 +29,7 @@
    "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199343261%2F1170861657193%2F1%2Foriginal.20261207-163752?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=28e7377e8ed46b6c6c97e3d6df3bdfd4",
    "fuentes": [
     "Eventbrite – Ciencia y tecnología Alicante",
+    "Eventbrite – Ciencia y tecnología Castellón",
     "Eventbrite – Ciencia y tecnología Valencia"
    ],
    "serie": null,
@@ -39,6 +40,44 @@
    "en": {
     "titulo": "Tuesday Artificial Intelligence Talks for Digital Nomads & Expats",
     "descripcion": "Chill with fellow digital nomads and expats while diving into the latest AI trends and ideas."
+   }
+  },
+  {
+   "id": "08ffce49970b",
+   "titulo": "Co-working Session for Entrepreneurs",
+   "inicio": "2027-01-06T09:45:00+01:00",
+   "fin": null,
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://www.meetup.com/valencia-entrepreneurs/events/317176842/",
+   "descripcion": "Welcome back to the most dynamic co-working session in Valencia for entrepreneurs! (OBS: This event is not for people trying to figure out what they want to do or want to become an entrepreneur) Working from home every day can get monotonous and isolating. That’s why we’ve created a weekly co-working session where you can break free from the home office, meet like-minded people and most importantly, get sh\\t done! Why join us? Connect and collaborate: Meet fellow entrepreneurs, share experiences and find potential collaborators.",
+   "organizador": "Valencia Entrepreneurs",
+   "lugar": "Edom Coworking",
+   "direccion": "Pça. del Xúquer, 4, Algirós, 46021 València, Valencia",
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "modalidad": "presencial",
+   "gratis": true,
+   "precio": null,
+   "idioma": "en",
+   "temas": [
+    "Startups e inversión"
+   ],
+   "formato": [
+    "Congreso o feria"
+   ],
+   "imagen": "https://secure.meetupstatic.com/photos/event/a/7/c/9/highres_535962953.jpeg",
+   "fuentes": [
+    "Meetup – Negocios Valencia"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Sesión de coworking para emprendedores",
+    "descripcion": "¡Vuelve la sesión de coworking más dinámica de Valencia para emprendedores! (Ojo: no es un evento para quienes aún están pensando qué hacer o quieren llegar a emprender). Trabajar desde casa todos los días puede volverse monótono y solitario. Por eso hemos creado una sesión semanal de coworking para salir de casa, conocer a gente con tus mismas inquietudes y, sobre todo, sacar trabajo adelante. ¿Por qué venir? Para conectar y colaborar: conoce a otros emprendedores, comparte experiencias y encuentra posibles colaboradores."
+   },
+   "en": {
+    "titulo": "Co-working Session for Entrepreneurs",
+    "descripcion": "Welcome back to the most dynamic co-working session in Valencia for entrepreneurs! (Note: this event is not for people still figuring out what they want to do or hoping to become entrepreneurs.) Working from home every day can get monotonous and isolating. That's why we've created a weekly co-working session where you can break free from the home office, meet like-minded people and, most importantly, get things done. Why join us? To connect and collaborate: meet fellow entrepreneurs, share experiences and find potential collaborators."
    }
   },
   {
@@ -392,15 +431,15 @@
    "todo_el_dia": false,
    "sin_hora": false,
    "url": "https://www.meetup.com/ai-workshops-alicante/events/317919116/",
-   "descripcion": "Taller de IA en Bworking, El Campello (Alicante) Empezamos el viernes 15 de enero a las 18:00 Presencial: 10 € por sesión Online: gratis ¿Agobiado con la IA? Normal. Cada día te venden que necesitas un ejército de 20 agentes trabajando para ti. Spoiler: seguramente no lo necesitas. En este taller aprendes a distinguir lo que funciona de lo que es humo, y montas un sistema sencillo: Un proyecto, donde tú piensas y decides. Unos pocos agentes, que repiten tareas a la hora que tú elijas. Skills compartidas: lo explicas una vez y lo usan todos. Soy Sergio, informático y consultor en Alicante.",
+   "descripcion": "Taller de IA en Bworking, El Campello (Alicante) Empezamos el viernes 15 de enero a las 18:00 Presencial: 10 € por sesión (Primera vez gratis) Online: gratis ¿Agobiado con la IA? Normal. Cada día te venden que necesitas un ejército de 20 agentes trabajando para ti. Spoiler: seguramente no lo necesitas. En este taller aprendes a distinguir lo que funciona de lo que es humo, y montas un sistema sencillo: Un proyecto, donde tú piensas y decides. Unos pocos agentes, que repiten tareas a la hora que tú elijas. Skills compartidas: lo explicas una vez y lo usan todos.",
    "organizador": "AI WORKSHOPS ALICANTE",
    "lugar": "Bworking",
    "direccion": "Carrer 25 d'Abril de 1707, 2, 03560 El Campello, Alicante, Spain",
    "ciudad": "el Campello",
    "provincia": "Alicante",
    "modalidad": "presencial",
-   "gratis": false,
-   "precio": "10 EUR",
+   "gratis": true,
+   "precio": null,
    "idioma": "es",
    "temas": [
     "Inteligencia artificial"
@@ -408,18 +447,18 @@
    "formato": [
     "Taller o formación"
    ],
-   "imagen": "https://secure.meetupstatic.com/photos/event/5/e/7/e/highres_537684190.jpeg",
+   "imagen": "https://secure.meetupstatic.com/photos/event/5/7/5/0/highres_537802352.jpeg",
    "fuentes": [
     "Meetup – Tecnología Alicante"
    ],
    "serie": null,
    "es": {
     "titulo": "AI WORKSHOP - Taller de Inteligencia Artificial",
-    "descripcion": "Taller de IA en Bworking, El Campello (Alicante) Empezamos el viernes 15 de enero a las 18:00 Presencial: 10 € por sesión Online: gratis ¿Agobiado con la IA? Normal. Cada día te venden que necesitas un ejército de 20 agentes trabajando para ti. Spoiler: seguramente no lo necesitas. En este taller aprendes a distinguir lo que funciona de lo que es humo, y montas un sistema sencillo: Un proyecto, donde tú piensas y decides. Unos pocos agentes, que repiten tareas a la hora que tú elijas. Skills compartidas: lo explicas una vez y lo usan todos. Soy Sergio, informático y consultor en Alicante."
+    "descripcion": "Taller de IA en Bworking, El Campello (Alicante) Empezamos el viernes 15 de enero a las 18:00 Presencial: 10 € por sesión (Primera vez gratis) Online: gratis ¿Agobiado con la IA? Normal. Cada día te venden que necesitas un ejército de 20 agentes trabajando para ti. Spoiler: seguramente no lo necesitas. En este taller aprendes a distinguir lo que funciona de lo que es humo, y montas un sistema sencillo: Un proyecto, donde tú piensas y decides. Unos pocos agentes, que repiten tareas a la hora que tú elijas. Skills compartidas: lo explicas una vez y lo usan todos."
    },
    "en": {
     "titulo": "AI WORKSHOP - Taller de Inteligencia Artificial",
-    "descripcion": "Taller de IA en Bworking, El Campello (Alicante) Empezamos el viernes 15 de enero a las 18:00 Presencial: 10 € por sesión Online: gratis ¿Agobiado con la IA? Normal. Cada día te venden que necesitas un ejército de 20 agentes trabajando para ti. Spoiler: seguramente no lo necesitas. En este taller aprendes a distinguir lo que funciona de lo que es humo, y montas un sistema sencillo: Un proyecto, donde tú piensas y decides. Unos pocos agentes, que repiten tareas a la hora que tú elijas. Skills compartidas: lo explicas una vez y lo usan todos. Soy Sergio, informático y consultor en Alicante."
+    "descripcion": "Taller de IA en Bworking, El Campello (Alicante) Empezamos el viernes 15 de enero a las 18:00 Presencial: 10 € por sesión (Primera vez gratis) Online: gratis ¿Agobiado con la IA? Normal. Cada día te venden que necesitas un ejército de 20 agentes trabajando para ti. Spoiler: seguramente no lo necesitas. En este taller aprendes a distinguir lo que funciona de lo que es humo, y montas un sistema sencillo: Un proyecto, donde tú piensas y decides. Unos pocos agentes, que repiten tareas a la hora que tú elijas. Skills compartidas: lo explicas una vez y lo usan todos."
    }
   },
   {
@@ -985,7 +1024,8 @@
    ],
    "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197157276%2F2988715405789%2F1%2Foriginal.20261103-100103?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.983&fp-y=0.509&s=e47a893433df5a5f53e25e2661329794",
    "fuentes": [
-    "Eventbrite – Ciencia y tecnología Castellón"
+    "Eventbrite – Ciencia y tecnología Castellón",
+    "Eventbrite – Ciencia y tecnología Valencia"
    ],
    "serie": null,
    "es": {
@@ -1338,6 +1378,44 @@
    "en": {
     "titulo": "Angels Investment Forum",
     "descripcion": "The Angels Investment Forum is a free monthly investment event. A professional investment committee selects 5 Lanzadera startups to present their companies and what they need. It takes place on the third Wednesday of every month, from 17:00 to 18:30, online. We start with a short training session on topics of interest to investors. Then the selected founders pitch their startup in 8 minutes with an investor deck."
+   }
+  },
+  {
+   "id": "fe38b01b195b",
+   "titulo": "Blue Wellness Festival",
+   "inicio": "2027-05-22T08:00:00+02:00",
+   "fin": "2027-05-22T19:00:00+02:00",
+   "todo_el_dia": false,
+   "sin_hora": false,
+   "url": "https://luma.com/m9mdlmbf",
+   "descripcion": "",
+   "organizador": "Bellver Blue Tech Zone",
+   "lugar": "Bellver Blue Tech Zone",
+   "direccion": "Bellver Blue Tech Zone, Carrer El Castanyer, 2A, 12594 Oropesa del Mar, Castellón, España",
+   "ciudad": "Oropesa",
+   "provincia": "Castellón",
+   "modalidad": "presencial",
+   "gratis": false,
+   "precio": "121 EUR",
+   "idioma": "es",
+   "temas": [
+    "Tecnología e innovación"
+   ],
+   "formato": [
+    "Congreso o feria"
+   ],
+   "imagen": "https://images.lumacdn.com/uploads/ft/ed98ad67-bae7-4391-9260-d3ad7ff5a142.png",
+   "fuentes": [
+    "Luma – Castellón"
+   ],
+   "serie": null,
+   "es": {
+    "titulo": "Blue Wellness Festival",
+    "descripcion": ""
+   },
+   "en": {
+    "titulo": "Blue Wellness Festival",
+    "descripcion": ""
    }
   },
   {

@@ -16,6 +16,23 @@ URL:https://www.eventbrite.es/e/tuesday-artificial-intelligence-talks-for-
  digital-nomads-expats-tickets-2006071347402
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Co-working Session for Entrepreneurs
+DTSTART;TZID="UTC+01:00":20270106T094500
+DTEND;TZID="UTC+01:00":20270106T114500
+UID:08ffce49970b@startupvalencia.org
+DESCRIPTION:Welcome back to the most dynamic co-working session in Valenci
+ a for entrepreneurs! (OBS: This event is not for people trying to figure o
+ ut what they want to do or want to become an entrepreneur) Working from ho
+ me every day can get monotonous and isolating. That’s why we’ve create
+ d a weekly co-working session where you can break free from the home offic
+ e\, meet like-minded people and most importantly\, get sh\\t done! Why joi
+ n us? Connect and collaborate: Meet fellow entrepreneurs\, share experienc
+ es and find potential collaborators.\n\nhttps://www.meetup.com/valencia-en
+ trepreneurs/events/317176842/
+LOCATION:Edom Coworking\, Valencia
+URL:https://www.meetup.com/valencia-entrepreneurs/events/317176842/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:HUSTLE Valencia Entrepreneur Networking Event
 DTSTART;TZID="UTC+01:00":20270107T170000
 DTEND;TZID="UTC+01:00":20270107T200000
@@ -147,15 +164,14 @@ DTSTART;TZID="UTC+01:00":20270115T180000
 DTEND;TZID="UTC+01:00":20270115T200000
 UID:89bc3bf80207@startupvalencia.org
 DESCRIPTION:Taller de IA en Bworking\, El Campello (Alicante) Empezamos el
-  viernes 15 de enero a las 18:00 Presencial: 10 € por sesión Online: gr
- atis ¿Agobiado con la IA? Normal. Cada día te venden que necesitas un ej
- ército de 20 agentes trabajando para ti. Spoiler: seguramente no lo neces
- itas. En este taller aprendes a distinguir lo que funciona de lo que es hu
- mo\, y montas un sistema sencillo: Un proyecto\, donde tú piensas y decid
- es. Unos pocos agentes\, que repiten tareas a la hora que tú elijas. Skil
- ls compartidas: lo explicas una vez y lo usan todos. Soy Sergio\, informá
- tico y consultor en Alicante.\n\nhttps://www.meetup.com/ai-workshops-alica
- nte/events/317919116/
+  viernes 15 de enero a las 18:00 Presencial: 10 € por sesión (Primera v
+ ez gratis) Online: gratis ¿Agobiado con la IA? Normal. Cada día te vende
+ n que necesitas un ejército de 20 agentes trabajando para ti. Spoiler: se
+ guramente no lo necesitas. En este taller aprendes a distinguir lo que fun
+ ciona de lo que es humo\, y montas un sistema sencillo: Un proyecto\, dond
+ e tú piensas y decides. Unos pocos agentes\, que repiten tareas a la hora
+  que tú elijas. Skills compartidas: lo explicas una vez y lo usan todos.
+ \n\nhttps://www.meetup.com/ai-workshops-alicante/events/317919116/
 LOCATION:Bworking\, el Campello
 URL:https://www.meetup.com/ai-workshops-alicante/events/317919116/
 END:VEVENT
@@ -516,6 +532,15 @@ DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
  foro-de-inversion-de-angels/
 LOCATION:Lanzadera\, Valencia
 URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blue Wellness Festival
+DTSTART;TZID="UTC+02:00":20270522T080000
+DTEND;TZID="UTC+02:00":20270522T190000
+UID:fe38b01b195b@startupvalencia.org
+DESCRIPTION:\n\nhttps://luma.com/m9mdlmbf
+LOCATION:Bellver Blue Tech Zone\, Oropesa
+URL:https://luma.com/m9mdlmbf
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:South Summit Madrid 2027
